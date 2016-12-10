@@ -1,0 +1,23 @@
+# [libsodium](https://github.com/charonn0/RB-libcURL/wiki/libsodium).GenericHashDigest
+
+##Class Declaration
+```vbnet
+ Protected Class GenericHashDigest
+```
+
+##Remarks
+This class computes a fixed-length fingerprint for an arbitrarily long message. Usage is similar to the built-in MD5Digest class but uses the much faster and more secure [BLAKE2b](https://www.rfc-editor.org/rfc/rfc7693.txt) algorithm. You may optionally use a secret key when hashing the data.
+
+Note: This class is not suitable for password hashing. Use the [Password](https://github.com/charonn0/RB-libcURL/wiki/libsodium.Password) class instead.
+
+##Methods
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libsodium.GenericHashDigest.Constructor)
+* [Process](https://github.com/charonn0/RB-libcURL/wiki/libsodium.GenericHashDigest.Process)
+* [Reset](https://github.com/charonn0/RB-libcURL/wiki/libsodium.GenericHashDigest.Reset)
+* [Value](https://github.com/charonn0/RB-libcURL/wiki/libsodium.GenericHashDigest.Value)
+
+##Shared methods
+* [RandomKey](https://github.com/charonn0/RB-libcURL/wiki/libsodium.GenericHashDigest.RandomKey)
+
+##See also
+* [GenericHash](https://github.com/charonn0/RB-libcURL/wiki/libsodium.GenericHash) method
