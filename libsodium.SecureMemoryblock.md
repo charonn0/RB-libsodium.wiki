@@ -1,0 +1,40 @@
+# [libsodium](https://github.com/charonn0/RB-libcURL/wiki/libsodium).SecureMemoryblock
+
+##Class Declaration
+```vbnet
+ Protected Class SecureMemoryblock
+```
+
+##Remarks
+This class provides guarded memory allocations and memory protection. Guarded allocations are surrounded by guard pages meaning any buffer overruns will immediately terminate the application. In addition, the memory can be marked as non-readable, non-writeable,  and/or non-swapable.
+
+##Methods
+* [BooleanValue](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.BooleanValue)
+* [ByteValue](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.ByteValue)
+* [ColorValue](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.ColorValue)
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.Constructor)
+* [CString](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.CString)
+* [CurrencyValue](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.CurrencyValue)
+* [DoubleValue](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.DoubleValue)
+* [Int16Value](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.Int16Value)
+* [Int32Value](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.Int32Value)
+* [Int64Value](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.Int64Value)
+* [Long](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.Long)
+* [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.Operator_Compare)
+* [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.Operator_Convert)
+* [PString](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.PString)
+* [SingleValue](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.SingleValue)
+* [Size](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.Size)
+* [StringValue](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.StringValue)
+* [TruePtr](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.TruePtr)
+* [UInt16Value](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.UInt16Value)
+* [UInt32Value](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.UInt32Value)
+* [UInt64Value](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.UInt64Value)
+* [UInt8Value](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.UInt8Value)
+* [UShortValue](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.UShortValue)
+* [WString](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.WString)
+* [ZeroFill](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.ZeroFill)
+
+#Properties
+* [AllowSwap As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.AllowSwap)
+* [ProtectionLevel As libsodium.ProtectionLevel](https://github.com/charonn0/RB-libcURL/wiki/libsodium.SecureMemoryblock.ProtectionLevel)
