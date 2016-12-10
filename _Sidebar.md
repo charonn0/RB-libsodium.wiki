@@ -1,7 +1,6 @@
 ##[Overview](https://github.com/charonn0/RB-libsodium/wiki)
 * [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium)
     * [PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI)
-      * [cURLClient](https://github.com/charonn0/RB-libsodium/wiki/libsodium.cURLClient)
       * [KeyPair](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair)
         * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)
         * [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey)
