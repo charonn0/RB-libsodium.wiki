@@ -1,0 +1,27 @@
+# [libsodium](https://github.com/charonn0/RB-libcURL/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI).EncryptionKey
+
+##Class Declaration
+```vbnet
+ Protected Class EncryptionKey
+```
+
+##Remarks
+This class contains a curve25519 key pair for use with authenticated public key encryption. 
+
+To generate a brand new key pair use the Generate() shared method, optionally passing in some seed data.
+
+To derive a key pair from a [Password](https://github.com/charonn0/RB-libcURL/wiki/libsodium.Password) use the [Constructor(Password)](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey.Constructor) method.
+
+##Methods
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey.Constructor)
+* [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey.Operator_Compare)
+
+##Shared methods
+* [Derive](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey.Derive)
+* [Generate](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey.Generate)
+* [RandomNonce](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey.RandomNonce)
+* [RandomPrivateKey](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey.RandomPrivateKey)
+* [RandomSeed](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey.RandomSeed)
+
+##See also
+* [SigningKey](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SigningKey) class
