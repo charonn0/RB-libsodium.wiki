@@ -29,4 +29,5 @@ The decrypted `CipherText`, or `Nil` on error.
 Decrypts the `CipherText` using the XSalsa20 stream cipher with a shared key and a Nonce. This key is either computed from the `SenderPublicKey` and `RecipientPrivateKey` or precomputed as a `SharedSecret` object. A Poly1305 message authentication code is prepended by the `EncryptData` method and will be validated by *this* method. An authentic message is decrypted and returned. If the `CipherText` is inauthentic, failed to decrypt, or any other error occurs then this method returns `Nil`.
 
 ##See also
+* [EncryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptData)
 * [Authenticated encryption](https://download.libsodium.org/doc/public-key_cryptography/authenticated_encryption.html) in the libsodium documentation.
