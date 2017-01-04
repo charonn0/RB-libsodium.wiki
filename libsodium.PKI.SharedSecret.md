@@ -1,0 +1,21 @@
+# [libsodium](https://github.com/charonn0/RB-libcURL/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI).SharedSecret
+
+##Class Declaration
+```vbnet
+ Protected Class SharedSecret
+```
+
+##Remarks
+This class contains a curve25519 shared key derived from one user's public key and the other user's private key. This shared key is ordinarily re-computed every time a user encrypts or decrypts a message, so pre-computing it can be more efficient.
+
+To derive a shared key pass the public key of one user and the private key of the other user to the [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SharedSecret.Constructor) method.
+
+##Methods
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SharedSecret.Constructor)
+* [Value](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SharedSecret.Value)
+
+##Shared methods
+* [DeriveSharedSecret](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SharedSecret.DeriveSharedSecret)
+
+##See also
+* [EncryptionKey](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey) class
