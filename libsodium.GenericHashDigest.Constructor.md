@@ -7,12 +7,12 @@
 ```
 
 ##Parameters
-###`Constructor(libsodium.HashType)`
+####`Constructor(libsodium.HashType)`
 |Name|Type|Comment|
 |----|----|-------|
 |Type|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|The type of hash.|
 
-###`Constructor(MemoryBlock, UInt32)`
+####`Constructor(MemoryBlock, UInt32)`
 |Name|Type|Comment|
 |----|----|-------|
 |KeyData|MemoryBlock|The key for keyed hashing.|
