@@ -24,6 +24,8 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 * [IsAvailable](https://github.com/charonn0/RB-libsodium/wiki/libsodium.IsAvailable)
 * [RandomBytes](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomBytes)
 * [RandomUInt32](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomUInt32)
+* [SHA256](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SHA256)
+* [SHA512](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SHA512)
 * [ShortHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ShortHash)
 * [StrComp](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StrComp)
 
