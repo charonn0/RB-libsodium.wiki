@@ -1,0 +1,27 @@
+# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI).[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey).Constructor
+
+##Method Signatures
+```vbnet
+Sub Constructor(PasswordData As libsodium.Password, Optional Salt As MemoryBlock, Limits As libsodium.ResourceLimits = libsodium.ResourceLimits.Interactive)
+Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
+```
+
+##Parameters
+####`Constructor(libsodium.Password, MemoryBlock, libsodium.ResourceLimits)`
+
+|Name|Type|Comment|
+|----|----|-------|
+|PasswordData|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|The password from which to derive a keypair.|
+|Salt|MemoryBlock|Optional. A random salt for the key derivation algorithm.|
+|Limits|ResourceLimits|Optional. A member of the ResourceLimits enumeration.|
+
+####`Constructor(libsodium.PKI.SigningKey)`
+
+|Name|Type|Comment|
+|----|----|-------|
+|FromSigningKey|SigningKey|An Ed25519 signing key pair to convert into a curve25519 encryption key pair.|
+
+##Remarks
+Generates a key pair either by deriving it from a [password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) or by converting an existing [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey).
+
+If libsodium is not available at runtime, a `PlatformNotSupportedException` will be raised.
