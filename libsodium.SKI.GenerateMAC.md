@@ -15,7 +15,7 @@
 The message authentication code. On error returns `Nil`.
 
 ##Remarks
-Digitally signs the `Message` using the private half of the specified Ed25519 key pair. By default, the message and signature are returned concatenated. To get the signature only specify the `Detatched` parameter.
+Generates a HMAC-SHA512256 authentication code for the `Message` using the the specified `SecretKey`.
 
 ##See also
 * [VerifyMAC](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.VerifyMAC)
