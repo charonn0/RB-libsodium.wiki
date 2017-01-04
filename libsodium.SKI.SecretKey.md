@@ -1,0 +1,23 @@
+# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).SecretKey
+
+##Class Declaration
+```vbnet
+ Protected Class SecretKey
+```
+
+##Remarks
+This class contains an XSalsa20 symmetric cipher key for use with secret key encryption and Poly1305 message authentication. Encryption, decryption, and MAC generation/validation use the same key, so it must be kept secret at all times.
+
+To generate a brand new secret key use the `Generate()` shared method. To derive a secret key from a [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) use the [Constructor(Password)](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Constructor) method. Derivation requires a random salt, which you should get from the `SecretKey.RandomSalt()` shared method.
+
+Encryption/decryption needs a Nonce value to work. Use the `SecretKey.RandomNonce` shared method to generate securely random nonces.
+
+
+##Methods
+* [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Constructor)
+* [Operator_Compare](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Operator_Compare)
+
+##Shared methods
+* [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Generate)
+* [RandomNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.RandomNonce)
+* [RandomSalt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.RandomSalt)
