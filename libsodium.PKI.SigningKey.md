@@ -22,4 +22,6 @@ To derive a key pair from a [Password](https://github.com/charonn0/RB-libsodium/
 * [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Generate)
 
 ##See also
+* [libsodium.PKI.SignData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SignData) method
+* [libsodium.PKI.VerifyData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.VerifyData) method
 * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) class
