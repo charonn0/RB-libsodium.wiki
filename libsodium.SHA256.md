@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Protected Function GenericHash(InputData As MemoryBlock) As String
+ Protected Function SHA512(InputData As MemoryBlock) As String
 ```
 
 ##Parameters
