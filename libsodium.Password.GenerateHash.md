@@ -17,6 +17,6 @@ A fixed-length hash of the password.
 ##Remarks
 This method computes a computationally-intensive salted hash (either Argon2 or scrypt) of the password. The resulting hash value is suitable for storage (e.g. in a database). 
 
-The salt is selected at random and is included as part of the output. As such, _calling this method with the same password will produce different output each time_. Use the [VerifyHash](https://github.com/charonn0/RB-libcURL/wiki/libsodium.Password.VerifyHash) method to validate a password.
+The salt is selected at random and is included as part of the output. As such, _calling this method with the same password will produce different output each time_. Use the [VerifyHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.VerifyHash) method to validate a password.
 
 You can fine-tune how resource-intensive the hash operation is by changing the `Limits` parameter. The default is `Interactive`, which is the least intensive (i.e. suitable for interactive desktop programs.) Beware that this method may fail if the `Limits` are so intensive that the system can't or won't satisfy them.

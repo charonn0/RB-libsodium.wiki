@@ -57,4 +57,4 @@ libsodium is not ordinarily installed by default on most operating systems, you 
 RB-libsodium will raise a PlatformNotSupportedException when used if all required DLLs/SOs/DyLibs are not available at runtime. 
 
 ##Examples
-* [Secure memory](https://github.com/charonn0/RB-libcURL/wiki/Secure-Memory-Example)
+* [Secure memory](https://github.com/charonn0/RB-libsodium/wiki/Secure-Memory-Example)

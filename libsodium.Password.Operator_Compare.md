@@ -18,4 +18,4 @@ This method returns `0` if `OtherPassword` and `Self` are identical.
 ##Remarks
 This method overloads the comparison operator (`=`) allowing direct comparisons between instances of `Password` or instances of `Password` and Strings. 
 
-The comparison operation itself is a [constant-time binary comparison](https://github.com/charonn0/RB-libcURL/wiki/libsodium.StrComp) of password strings.
+The comparison operation itself is a [constant-time binary comparison](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StrComp) of password strings.

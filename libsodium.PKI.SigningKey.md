@@ -1,4 +1,4 @@
-# [libsodium](https://github.com/charonn0/RB-libcURL/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI).SigningKey
+# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).SigningKey
 
 ##Class Declaration
 ```vbnet
@@ -10,16 +10,16 @@ This class contains a Ed25519 key pair for use with public key signatures.
 
 To generate a brand new key pair use the Generate() shared method, optionally passing in some seed data.
 
-To derive a key pair from a [Password](https://github.com/charonn0/RB-libcURL/wiki/libsodium.Password) use the [Constructor(Password)](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SigningKey.Constructor) method.
+To derive a key pair from a [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) use the [Constructor(Password)](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Constructor) method.
 
 ##Methods
-* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SigningKey.Constructor)
-* [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SigningKey.Operator_Compare)
-* [Seed](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SigningKey.Seed)
+* [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Constructor)
+* [Operator_Compare](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Operator_Compare)
+* [Seed](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Seed)
 
 ##Shared methods
-* [Derive](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SigningKey.Derive)
-* [Generate](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.SigningKey.Generate)
+* [Derive](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Derive)
+* [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Generate)
 
 ##See also
-* [EncryptionKey](https://github.com/charonn0/RB-libcURL/wiki/libsodium.PKI.EncryptionKey) class
+* [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) class
