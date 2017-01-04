@@ -7,7 +7,7 @@
 ```
 
 ##Parameters
-###`EncryptData(MemoryBlock, MemoryBlock, libsodium.PKI.EncryptionKey, MemoryBlock) As MemoryBlock`
+####`EncryptData(MemoryBlock, MemoryBlock, libsodium.PKI.EncryptionKey, MemoryBlock) As MemoryBlock`
 |Name|Type|Comment|
 |----|----|-------|
 |ClearText|MemoryBlock|The data to be encrypted.|
@@ -15,7 +15,7 @@
 |SenderPrivateKey|[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)|The sender's key pair.|
 |Nonce|MemoryBlock|The random nonce to be used.|
 
-###`DecryptData(MemoryBlock, libsodium.PKI.SharedSecret, MemoryBlock) As MemoryBlock`
+####`DecryptData(MemoryBlock, libsodium.PKI.SharedSecret, MemoryBlock) As MemoryBlock`
 |Name|Type|Comment|
 |----|----|-------|
 |ClearText|MemoryBlock|The data to be encrypted.|
