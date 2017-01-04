@@ -9,8 +9,8 @@
 |Name|Type|Comment|
 |----|----|-------|
 |KeyLength|Int32|The length, in bytes, of the requested key.|
-|Salt|MemoryBlock|Optional. A random salt for the key derivation algorithm.|
-|Limits|ResourceLimits|Optional. A member of the ResourceLimits enumeration.|
+|Salt|MemoryBlock|A random salt for the key derivation algorithm.|
+|Limits|ResourceLimits|A member of the ResourceLimits enumeration.|
 |HashAlgorithm|Int32|Optional. Either `ALG_ARGON2` (default) or `ALG_SCRYPT`.|
 
 ##Return value
