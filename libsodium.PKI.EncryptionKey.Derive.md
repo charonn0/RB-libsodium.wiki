@@ -1,0 +1,17 @@
+# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey).Derive
+
+##Method Signature
+```vbnet
+ Shared Function Derive(PrivateKeyData As MemoryBlock) As libsodium.PKI.EncryptionKey
+```
+
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|PrivateKeyData|MemoryBlock|The user's private key (exactly `crypto_scalarmult_BYTES` long).|
+
+##Return value
+An instance of [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) containing the derived key pair, or `Nil` on error.
+
+##Remarks
+Given a user's private key, this method derives an `EncryptionKey` pair
