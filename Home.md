@@ -37,7 +37,7 @@ RB-libsodium will raise a PlatformNotSupportedException when used if all require
 
 ##Examples
 * [Secure memory](https://github.com/charonn0/RB-libsodium/wiki/Secure-Memory-Example)
-* [Password hashing](https://github.com/charonn0/RB-libsodium/wiki/Password-Example#hashing)
+* [Password hashing](https://github.com/charonn0/RB-libsodium/wiki/Password-Example#generate-a-hash)
 * [Generic hashing](https://github.com/charonn0/RB-libsodium/wiki/Generic-Hash-Example)
 * PKI
   * [Generate an encryption key](https://github.com/charonn0/RB-libsodium/wiki/PKI-Encryption-Examples#KeyGeneration)
