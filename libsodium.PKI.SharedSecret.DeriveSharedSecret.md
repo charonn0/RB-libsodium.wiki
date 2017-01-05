@@ -5,6 +5,12 @@
   Shared Function DeriveSharedSecret(RecipientPublicKey As MemoryBlock, SenderPrivateKey As libsodium.PKI.EncryptionKey) As MemoryBlock
 ```
 
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|RecipientPublicKey|MemoryBlock|The public half of the recipient's key pair..|
+|SenderPrivateKey|[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)|The sender's key pair.|
+
 ##Return value
 The shared secret data.
 
