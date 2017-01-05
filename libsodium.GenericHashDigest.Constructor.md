@@ -2,7 +2,7 @@
 
 ##Method Signatures
 ```vbnet
- Sub Constructor(Type As libsodium.HashType)
+ Sub Constructor(Type As libsodium.HashType = libsodium.HashType.Generic)
  Sub Constructor(KeyData As MemoryBlock, HashSize As UInt32)
 ```
 
@@ -10,7 +10,7 @@
 ####`Constructor(libsodium.HashType)`
 |Name|Type|Comment|
 |----|----|-------|
-|Type|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|The type of hash.|
+|Type|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. The type of hash (Default is BLAKE2b)|
 
 ####`Constructor(MemoryBlock, UInt32)`
 |Name|Type|Comment|
