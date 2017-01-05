@@ -15,4 +15,4 @@ For this reason, instead of directly using the return value as a shared key, it 
 ```vbnet
   GenericHash(return value + RecipientPublicKey + SenderPrivateKey)
 ```
-Or just call the Constructor.
+Or just use the [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.Constructor) method.
