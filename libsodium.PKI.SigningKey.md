@@ -14,11 +14,13 @@ To derive a key pair from a [Password](https://github.com/charonn0/RB-libsodium/
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Constructor)
+* [Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Export)
 * [Operator_Compare](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Operator_Compare)
 * [Seed](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Seed)
 
 ##Shared methods
 * [Derive](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Derive)
+* [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Import)
 * [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Generate)
 
 ##See also
