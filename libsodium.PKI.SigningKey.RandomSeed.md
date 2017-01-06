@@ -1,0 +1,9 @@
+# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey).RandomSeed
+
+##Method Signature
+```vbnet
+ Shared Function RandomSeed() As MemoryBlock
+```
+
+##Return value
+Returns random bytes that are suitable to be used as a seed for [SigningKey.Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Generate) method.
