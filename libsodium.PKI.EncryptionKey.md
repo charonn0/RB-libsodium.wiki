@@ -14,11 +14,13 @@ To derive a key pair from a [Password](https://github.com/charonn0/RB-libsodium/
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Constructor)
+* [Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Export)
 * [Operator_Compare](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Operator_Compare)
 
 ##Shared methods
 * [Derive](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Derive)
 * [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Generate)
+* [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Import)
 * [RandomNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.RandomNonce)
 * [RandomPrivateKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.RandomPrivateKey)
 * [RandomSeed](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.RandomSeed)
