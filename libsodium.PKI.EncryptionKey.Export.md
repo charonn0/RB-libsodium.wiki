@@ -1,4 +1,4 @@
-# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).[SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey).Export
+# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey).Export
 
 ##Method Signature
 ```vbnet
@@ -9,4 +9,4 @@
 The exported key pair.
 
 ##Remarks
-This method exports the `SecretKey` in a format that is understood by [SecretKey.Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Import).
+This method exports the `EncryptionKey` in a format that is understood by [EncryptionKey.Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Import).
