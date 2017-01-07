@@ -11,6 +11,8 @@ Contains all methods, properties, classes, etc. relating to public key cryptogra
 
 ## Classes
 * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)
+* [ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)
+* [KeyPair](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair)
 * [SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret)
 * [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey)
 
