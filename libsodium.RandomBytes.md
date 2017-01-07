@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Count|UInt64|The number of random bytes to generate.|
+|Count|UInt64|The number of unpredictable bytes to generate.|
 
 ##Return value
 A MemoryBlock containing exactly `Count` unpredictable bytes, or `Nil` on error.
