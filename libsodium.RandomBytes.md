@@ -11,10 +11,10 @@
 |Count|UInt64|The number of random bytes to generate.|
 
 ##Return value
-A MemoryBlock containing exactly `Count` random bytes, or `Nil` on error.
+A MemoryBlock containing exactly `Count` unpredictable bytes, or `Nil` on error.
 
 ##Remarks
-Generates a MemoryBlock filled with the requested number of bytes of cryptographically random data. Data returned from this function is suitable for use as a random key, nonce, or salt.
+Generates a MemoryBlock filled with the requested number of unpredictable bytes. Data returned from this function is suitable for use as a random key, nonce, or salt.
 
 ##See also
 * [RandomUInt32](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomUInt32)
