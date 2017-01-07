@@ -18,5 +18,5 @@ The decoded data, or `Nil` on error.
 This method decodes an ASCII string of hexadecimal values. 
 
 ##See also
-* [DecodeHex](https://github.com/charonn0/RB-libsodium/wiki/libsodium.DecodeHex)
+* [EncodeHex](https://github.com/charonn0/RB-libsodium/wiki/libsodium.EncodeHex)
 * [Hexadecimal encoding](https://download.libsodium.org/doc/helpers/#hexadecimal-encodingdecoding) in the libsodium documentation.
