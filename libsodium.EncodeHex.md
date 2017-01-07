@@ -19,3 +19,4 @@ This method encodes the `BinaryData` as an ASCII string of hexadecimal values.
 
 ##See also
 * [DecodeHex](https://github.com/charonn0/RB-libsodium/wiki/libsodium.DecodeHex)
+* [Hexadecimal encoding](https://download.libsodium.org/doc/helpers/#hexadecimal-encodingdecoding) in the libsodium documentation.
