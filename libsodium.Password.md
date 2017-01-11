@@ -6,9 +6,11 @@
 ```
 
 ##Remarks
-This class provides secure storage, hashing, and comparisons for passwords. The password data is [encrypted](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.EncryptData) in [secured memory](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock) to provide maximum obfuscation, but not airtight security. 
+This class provides secure storage, hashing, and comparisons for passwords. The password data is [encrypted](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.EncryptData) in [secured memory](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock) to protect against accidental disclosure. 
 
-Use this class to hold the user's input, and verify against a stored hash.
+Do not use this class to hold actual passwords. Instead use this class to _temporarily store the user's input_, while you [verify](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.VerifyHash) it against a [hash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.GenerateHash). 
+
+You can also use this class to [derive](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.DeriveKey) strong cryptographic keys from arbitrarily long passwords.
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.Constructor)
