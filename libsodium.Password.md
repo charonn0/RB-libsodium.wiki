@@ -10,7 +10,7 @@ This class provides secure storage, hashing, and comparisons for passwords. The 
 
 Do not use this class to hold actual passwords. Instead use this class to _temporarily store the user's input_, while you [verify](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.VerifyHash) it against a [hash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.GenerateHash). 
 
-You can also use this class to [derive](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.DeriveKey) strong cryptographic keys from arbitrarily long passwords.
+You can also use this class to [derive](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.DeriveKey) arbitrarily long cryptographic keys from arbitrarily long passwords.
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.Constructor)
