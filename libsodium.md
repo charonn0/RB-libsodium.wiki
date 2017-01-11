@@ -18,9 +18,13 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 
 ## Methods
 
+* [Argon2](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Argon2)
+* [CombineNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.CombineNonce)
+* [CompareNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.CompareNonce)
 * [DecodeHex](https://github.com/charonn0/RB-libsodium/wiki/libsodium.DecodeHex)
 * [EncodeHex](https://github.com/charonn0/RB-libsodium/wiki/libsodium.EncodeHex)
 * [GenericHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHash)
+* [IncrementNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.IncrementNonce)
 * [IsAvailable](https://github.com/charonn0/RB-libsodium/wiki/libsodium.IsAvailable)
 * [RandomBytes](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomBytes)
 * [RandomUInt32](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomUInt32)
@@ -28,6 +32,11 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 * [SHA512](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SHA512)
 * [ShortHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ShortHash)
 * [StrComp](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StrComp)
+
+## Enumerations
+* [HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)
+* [ProtectionLevel](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ProtectionLevel)
+* [ResourceLimits](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ResourceLimits)n)
 
 ## Modules
 * [PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI)
