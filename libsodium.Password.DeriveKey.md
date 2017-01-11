@@ -17,4 +17,4 @@
 Unpredictable bytes suitable to be used as a cryptographic key of the requested size.
 
 ##Remarks
-Computes a key of the specified `KeySize` using the `Password`, `Salt`, and other parameters.
+Computes a key of the specified `KeySize` using the `Password`, `Salt`, and `HashAlgorithm`.
