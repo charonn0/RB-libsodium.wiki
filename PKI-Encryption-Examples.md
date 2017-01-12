@@ -17,10 +17,10 @@ Use the same seed to generate the same key
 ```
 
 ###Generate a new encryption key from a password (PBKDF2)
-Use the same seed to generate the same key
+Use the same password, salt, and resource limits to generate the same key
 ```vbnet
   Dim passwd As New libsodium.Password("seekritpassword")
-  Dim key As New libsodium.PKI.EncryptionKey(passwd)
+  Dim key As New libsodium.PKI.EncryptionKey(passwd, passwd.RandomSalt, libsodium.ResourceLimits.Interactive)
 ```
 
 ###Encrypt data
