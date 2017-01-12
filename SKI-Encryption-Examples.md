@@ -22,7 +22,7 @@ Use the same password, salt, and resource limits to generate the same key
   Dim ciphertext As MemoryBlock = libsodium.SKI.EncryptData("Hello, world!", key, nonce)
 ```
 
-###Verify data
+###Decrypt data
 ```vbnet
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate() ' random key for example
