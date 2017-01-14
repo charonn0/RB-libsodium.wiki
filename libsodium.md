@@ -11,6 +11,7 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 
 ## Classes
 * [GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest)
+* [KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream)
 * [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)
 * [SecureArray](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureArray)
 * [SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock)
@@ -19,6 +20,7 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 ## Methods
 
 * [Argon2](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Argon2)
+* [Argon2Verify](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Argon2Verify)
 * [CombineNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.CombineNonce)
 * [CompareNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.CompareNonce)
 * [DecodeHex](https://github.com/charonn0/RB-libsodium/wiki/libsodium.DecodeHex)
@@ -28,6 +30,8 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 * [IsAvailable](https://github.com/charonn0/RB-libsodium/wiki/libsodium.IsAvailable)
 * [RandomBytes](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomBytes)
 * [RandomUInt32](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomUInt32)
+* [Scrypt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Scrypt)
+* [ScryptVerify](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ScryptVerify)
 * [SHA256](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SHA256)
 * [SHA512](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SHA512)
 * [ShortHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ShortHash)
