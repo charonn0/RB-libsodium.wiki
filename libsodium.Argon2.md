@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Protected Function Argon2(InputData As MemoryBlock, InputData As MemoryBlock, Limits As libsodium.ResourceLimits = libsodium.ResourceLimits.Interactive) As String
+ Protected Function Argon2(InputData As MemoryBlock, Limits As libsodium.ResourceLimits = libsodium.ResourceLimits.Interactive) As String
 ```
 
 ##Parameters
