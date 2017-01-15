@@ -15,7 +15,7 @@
 Returns `True` if the `HashValue` verifies the `InputData`.
 
 ##Remarks
-This method verifies an scrypt digest.
+This method verifies a [scrypt](https://en.wikipedia.org/wiki/Scrypt) digest.
 
 ##See also
 * [Password.VerifyHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.VerifyHash)
