@@ -7,7 +7,7 @@
 ```
 
 ##Parameters
-####`Constructor(FolderItem, libsodium.Password, Boolean)`
+####`Export(FolderItem, libsodium.Password, Boolean) As Boolean`
 
 |Name|Type|Comment|
 |----|----|-------|
@@ -15,7 +15,7 @@
 |Passwd|libsodium.Password|Optional. The password with which to encrypt the key before exporting.|
 |Overwrite|Boolean|Optional. If `True`, existing files are overwritten.|
 
-####`Constructor(libsodium.Password)`
+####`Export(libsodium.Password) As MemoryBlock`
 
 |Name|Type|Comment|
 |----|----|-------|
