@@ -11,7 +11,7 @@ This class computes a fixed-length fingerprint for an arbitrarily long message. 
 This class also supports keyed and un-keyed SHA256 and SHA512 digestion.
 
 ###Note
-This class is **not suitable** for password hashing. Use the [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) class instead.
+This class is **not suitable** for password hashing or password-based key derivation. Use the [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) class instead.
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest.Constructor)
