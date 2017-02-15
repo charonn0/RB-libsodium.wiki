@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |ClearText|MemoryBlock|The data to be encrypted.|
-|RecipientPublicKey|ForeignKey|The public half of the recipient's encryption key pair.|
+|RecipientPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the recipient's encryption key pair.|
 
 
 ##Return value
