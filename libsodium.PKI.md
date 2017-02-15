@@ -20,5 +20,7 @@ Contains all methods, properties, classes, etc. relating to public key cryptogra
 
 * [DecryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.DecryptData)
 * [EncryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptData)
+* [SealData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SealData)
 * [SignData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SignData)
+* [UnsealData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.UnsealData)
 * [VerifyData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.VerifyData)
