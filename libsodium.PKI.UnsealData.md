@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |SealedBox|MemoryBlock|The data to be decrypted.|
-|RecipientPrivateKey|EncryptionKey|The private half of the recipient's encryption key pair.|
+|RecipientPrivateKey|[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)|The private half of the recipient's encryption key pair.|
 
 
 ##Return value
