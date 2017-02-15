@@ -22,7 +22,6 @@ To derive a key pair from a [Password](https://github.com/charonn0/RB-libsodium/
 * [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Generate)
 * [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Import)
 * [RandomNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.RandomNonce)
-* [RandomPrivateKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.RandomPrivateKey)
 * [RandomSeed](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.RandomSeed)
 
 ##See also
