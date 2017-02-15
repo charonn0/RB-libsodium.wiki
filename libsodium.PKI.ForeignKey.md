@@ -10,7 +10,6 @@ This class contains the public half of a PKI key pair.
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Constructor)
-* [ConvertSigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.ConvertSigningKey)
 * [Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Export)
 * [Length](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Length)
 * [Operator_Compare](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Operator_Compare)
