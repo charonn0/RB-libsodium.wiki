@@ -21,10 +21,10 @@
 
 ##Return value
 ####`Export(Password) As MemoryBlock`
-The exported key pair.
+The exported key.
 
 ####`Export(FolderItem, Password, Boolean) As Boolean`
 Returns `True` if the operation succeeded.
 
 ##Remarks
-This method exports the `SecretKey` in a format that is understood by [SecretKey.Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Import). Pass a [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) to encrypt the private half of the key before exporting.
+This method exports the `SecretKey` in a format that is understood by [SecretKey.Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Import). Pass a [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) to encrypt the key before exporting.
