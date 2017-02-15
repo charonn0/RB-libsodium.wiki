@@ -2,7 +2,7 @@
 
 ##Property declaration
 ```vbnet
- Dim AllowSwap As Boolean
+ Dim AllowSwap As Boolean = True
 ```
 
 ##Remarks
