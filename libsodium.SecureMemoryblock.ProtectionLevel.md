@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-Gets and sets the current [ProtectionLevel](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ProtectionLevel) of the SecureMemoryBlock.
+Gets and sets the current [ProtectionLevel](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ProtectionLevel) of the SecureMemoryBlock. The default is `ProtectionLevel.ReadWrite`.
