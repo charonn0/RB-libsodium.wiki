@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
-Function Operator_Compare(OtherKey As libsodium.SKI.SecretKey) As Integer
+Function Operator_Compare(OtherKey As libsodium.SKI.SecretKey) As Int32
 ```
 
 ##Parameters
