@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-Returns key data.
+Returns the key data.
