@@ -8,7 +8,7 @@
 ##Remarks
 This class computes a fixed-length fingerprint for an arbitrarily long message. Usage is similar to the built-in MD5Digest class but uses the much faster and more secure [BLAKE2b](https://www.rfc-editor.org/rfc/rfc7693.txt) algorithm. You may optionally use a secret key when hashing the data.
 
-This class also supports un-keyed SHA256 and SHA512 digestion.
+This class also supports keyed and un-keyed SHA256 and SHA512 digestion.
 
 ###Note
 This class is **not suitable** for password hashing. Use the [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) class instead.
