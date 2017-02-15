@@ -26,7 +26,6 @@ This class provides guarded memory allocations and memory protection. Guarded al
 * [SingleValue](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.SingleValue)
 * [Size](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.Size)
 * [StringValue](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.StringValue)
-* [TruePtr](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.TruePtr)
 * [UInt16Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.UInt16Value)
 * [UInt32Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.UInt32Value)
 * [UInt64Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.UInt64Value)
