@@ -21,6 +21,9 @@ This class contains the public half of a PKI key pair.
 ##Shared methods
 * [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Import)
 
+##Enumerations
+* [KeyType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.KeyType)
+
 ##See also
 * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) class
 * [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) class
