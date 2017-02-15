@@ -20,4 +20,4 @@
 |FromKey|[SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey)|The signing key pair whose public key is to be used.|
 
 ##Remarks
-Instantiates the `ForeignKey` using the public half of the specified key pair.
+Instantiates the `ForeignKey` using the public half of the specified key pair. To construct an instance of `ForeignKey` from the public half of a key pair, use [ForeignKey.Operator_Convert(String)](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Operator_Convert).
