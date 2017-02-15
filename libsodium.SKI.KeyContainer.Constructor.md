@@ -11,4 +11,4 @@
 |KeyData|MemoryBlock|The data to be protected.|
 
 ##Remarks
-Creates a container for the `KeyData`. 
+Creates a container and stores a copy of `KeyData`. 
