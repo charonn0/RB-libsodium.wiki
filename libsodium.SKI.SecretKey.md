@@ -22,4 +22,3 @@ Encryption/decryption needs a Nonce value to work. Use the `SecretKey.RandomNonc
 * [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Generate)
 * [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Import)
 * [RandomNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.RandomNonce)
-* [RandomSalt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.RandomSalt)
