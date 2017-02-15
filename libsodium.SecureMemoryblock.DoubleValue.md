@@ -12,7 +12,7 @@
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a Double at.|
 
-####`DoubleValue(UInt64, Assigns WString)`
+####`DoubleValue(UInt64, Assigns Double)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Double at.|
