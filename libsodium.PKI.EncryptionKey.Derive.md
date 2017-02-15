@@ -14,4 +14,4 @@
 An instance of [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) containing the derived key pair, or `Nil` on error.
 
 ##Remarks
-Given a user's private key, this method derives an `EncryptionKey` pair
+Given a user's private key, this method derives an `EncryptionKey` pair. The `PrivateKeyData` is assumed to be high-entropy and is used directly as the private key. As such DO NOT use this method to derive a key pair from low-entropy data like a password: use [EncryptionKey.Constructor(Password)](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Constructor) instead.
