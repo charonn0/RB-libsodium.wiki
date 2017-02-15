@@ -2,16 +2,16 @@
 
 ##Method Signatures
 ```vbnet
- Protected Function EncryptData(ClearText As MemoryBlock, RecipientPublicKey As MemoryBlock, SenderPrivateKey As libsodium.PKI.EncryptionKey, Nonce As MemoryBlock) As MemoryBlock
+ Protected Function EncryptData(ClearText As MemoryBlock, RecipientPublicKey As libsodium.PKI.ForeignKey, SenderPrivateKey As libsodium.PKI.EncryptionKey, Nonce As MemoryBlock) As MemoryBlock
  Protected Function EncryptData(ClearText As MemoryBlock, SharedKey As libsodium.PKI.SharedSecret, Nonce As MemoryBlock) As MemoryBlock
 ```
 
 ##Parameters
-####`EncryptData(MemoryBlock, MemoryBlock, libsodium.PKI.EncryptionKey, MemoryBlock) As MemoryBlock`
+####`EncryptData(MemoryBlock, libsodium.PKI.ForeignKey, libsodium.PKI.EncryptionKey, MemoryBlock) As MemoryBlock`
 |Name|Type|Comment|
 |----|----|-------|
 |ClearText|MemoryBlock|The data to be encrypted.|
-|RecipientPublicKey|MemoryBlock|The public half of the recipient's key pair.|
+|RecipientPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the recipient's key pair.|
 |SenderPrivateKey|[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)|The sender's key pair.|
 |Nonce|MemoryBlock|The random nonce to be used.|
 
