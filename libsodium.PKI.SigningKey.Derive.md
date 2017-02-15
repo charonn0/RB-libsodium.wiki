@@ -14,4 +14,4 @@
 An instance of [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) containing the derived key pair, or `Nil` on error.
 
 ##Remarks
-Given a user's private key, this method derives an `SigningKey` pair. The `PrivateKeyData` is assumed to be high-entropy and is used directly as the private key. As such DO NOT use this method to derive a key pair from low-entropy data like a password: use [SigningKey.Constructor(Password)](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Constructor) instead.
+Given a user's private key, this method derives a `SigningKey` pair. The `PrivateKeyData` is assumed to be high-entropy and is used directly as the private key. As such DO NOT use this method to derive a key pair from low-entropy data like a password: use [SigningKey.Constructor(Password)](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Constructor) instead.
