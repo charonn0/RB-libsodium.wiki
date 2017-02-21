@@ -12,7 +12,7 @@ To protect the key data from overflow and underflow attacks the data is stored i
 
 In addition, the key data is encrypted using a randomly-generated ephemeral key.
 
-The KeyContainer is used internally to store [SecretKeys](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey), [SharedSecrets](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret), and the private halves of [Encryption](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) and [Signing](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) keys.
+The KeyContainer is used internally to store [SecretKeys](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey), [SharedSecrets](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret), the private halves of [Encryption](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) and [Signing](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) keys, and [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) data.
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer.Constructor)
