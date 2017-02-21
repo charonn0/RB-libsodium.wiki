@@ -1,5 +1,5 @@
 ##Generic hashing
-libsodium provides general purpose hashing using the BLAKE2b algorithm and an optional key, or unkeyed SHA256/SHA512. These hash algorithms are not suitable for [password hashing](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.GenerateHash).
+libsodium provides general purpose hashing using keyed or unkeyed BLAKE2b/SHA256/SHA512. These hash algorithms are not suitable for [password hashing](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.GenerateHash).
 
 ###BLAKE2b
 This example hashes a file using un-keyed BLAKE2b:
