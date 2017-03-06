@@ -8,7 +8,7 @@
 ##Remarks
 This class provides guarded memory allocations and memory protection. Guarded allocations are surrounded by guard pages meaning any buffer overruns will immediately terminate the application. In addition, the memory can be marked as non-readable, non-writeable,  and/or non-swapable.
 
-This class should not be used for general-purpose memory allocations, but instead to protect sensitive data that has to be held in memory for extended extended periods of time. In general: use this class if exposing the sensitive data is a _worse_ outcome than having the OS forcibly terminate the whole application.
+This class should not be used for general-purpose memory allocations, but instead to protect sensitive data that has to be held in memory for extended extended periods of time. In general you should use this class if exposing the sensitive data is a _worse_ outcome than having the OS forcibly terminate the whole application.
 
 ##Methods
 * [BooleanValue](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.BooleanValue)
