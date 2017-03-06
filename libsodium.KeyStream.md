@@ -24,3 +24,5 @@ libsodium does not make any promises regarding the resistance of the derived key
 
 ##See also
 * [Advanced XSalsa20](https://download.libsodium.org/doc/advanced/xsalsa20.html) use in the libsodium documentation
+
+_Portions of this page were copied verbatim from the libsodium documentation._
