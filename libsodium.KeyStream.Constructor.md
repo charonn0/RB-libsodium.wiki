@@ -19,7 +19,7 @@
 ####`Constructor(libsodium.PKI.ForeignKey)`
 |Name|Type|Comment|
 |----|----|-------|
-|KeyData|ForeignKey|The public half of a encryption of signing key pair to use as the key.|
+|KeyData|ForeignKey|The public half of an encryption or signing key pair to use as the key.|
 
 ##Remarks
 Generates a new random key stream, or derives one from a [password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) or from the public half of a key pair.
