@@ -1,4 +1,4 @@
-##Secure memory
+##Password=based functions
 libsodium offers facilities to securely hash, verify, and derive cryptographic keys from password data.
 
 ###Initialize a Password object
