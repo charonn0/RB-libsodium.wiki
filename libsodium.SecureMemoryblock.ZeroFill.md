@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-Fills the `SecureMemoryBlock` with zeroes, overwriting any previous data. This method will be called automatically by the `Destructor`.
+Fills the `SecureMemoryBlock` with zeroes, overwriting any previous data. This method is called automatically by the `Destructor`.
