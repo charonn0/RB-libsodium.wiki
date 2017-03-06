@@ -33,12 +33,12 @@ Use the same password, salt, and resource limits to generate the same key
 
 ###Generate and validate a message authentication code
 ```vbnet
-  Dim k As libsodium.SKI.SecretKey
-  k = k.Generate() ' random key for example
+  Dim key As libsodium.SKI.SecretKey
+  key = key.Generate() ' random key for example
   Dim msg As MemoryBlock = "Hello, world!"
-  Dim mac As MemoryBlock = libsodium.SKI.GenerateMAC(msg, k)
+  Dim mac As MemoryBlock = libsodium.SKI.GenerateMAC(msg, key)
   
-  If libsodium.SKI.VerifyMAC(mac, msg, k) Then
+  If libsodium.SKI.VerifyMAC(mac, msg, key) Then
     MsgBox("MAC verified")
   Else
     MsgBox("MAC not verified")
