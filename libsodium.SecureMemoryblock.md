@@ -18,6 +18,7 @@ This class should not be used for general-purpose memory allocations, but instea
 * [CString](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.CString)
 * [CurrencyValue](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.CurrencyValue)
 * [DoubleValue](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.DoubleValue)
+* [IsZero](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.IsZero)
 * [Int16Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.Int16Value)
 * [Int32Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.Int32Value)
 * [Int64Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.Int64Value)
