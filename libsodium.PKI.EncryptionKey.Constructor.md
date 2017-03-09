@@ -26,3 +26,6 @@ Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
 Generates a key pair either by deriving it from a [password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) or by converting an existing [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey).
 
 If libsodium is not available at runtime, a `PlatformNotSupportedException` will be raised.
+
+##See also
+* [ed25519 to curve25519 conversion](https://download.libsodium.org/doc/advanced/ed25519-curve25519.html) in the libsodium documentation.
