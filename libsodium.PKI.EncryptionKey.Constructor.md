@@ -2,7 +2,7 @@
 
 ##Method Signatures
 ```vbnet
-Sub Constructor(PasswordData As libsodium.Password, Optional Salt As MemoryBlock, Limits As libsodium.ResourceLimits = libsodium.ResourceLimits.Interactive)
+Sub Constructor(PasswordData As libsodium.Password, Optional Salt As MemoryBlock, Limits As libsodium.ResourceLimits = libsodium.ResourceLimits.Interactive, HashAlgorithm As Int32 = libsodium.Password.ALG_ARGON2)
 Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
 ```
 
@@ -14,6 +14,7 @@ Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
 |PasswordData|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|The password from which to derive a keypair.|
 |Salt|MemoryBlock|Optional. A random salt for the key derivation algorithm.|
 |Limits|ResourceLimits|Optional. A member of the ResourceLimits enumeration.|
+|HashAlgorithm|Int32|Optional. Either `ALG_ARGON2` (default) or `ALG_SCRYPT`.|
 
 ####`Constructor(libsodium.PKI.SigningKey)`
 
