@@ -7,7 +7,7 @@ Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
 ```
 
 ##Parameters
-####`Constructor(libsodium.Password, MemoryBlock, libsodium.ResourceLimits)`
+####`Constructor(libsodium.Password, MemoryBlock, libsodium.ResourceLimits, Int32)`
 
 |Name|Type|Comment|
 |----|----|-------|
