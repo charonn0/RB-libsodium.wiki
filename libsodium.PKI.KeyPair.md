@@ -13,6 +13,7 @@ This class contains a key pair (encryption or signing), the private half of whic
 * [Operator_Compare](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair.Operator_Compare)
 * [PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair.PublicKey)
 * [PrivateKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair.PrivateKey)
+* [Salt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair.Salt)
 
 
 ##See also
