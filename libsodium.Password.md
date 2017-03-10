@@ -20,3 +20,6 @@ You can also use this class to [derive](https://github.com/charonn0/RB-libsodium
 * [Operator_Convert](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.Operator_Convert)
 * [Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.Value)
 * [VerifyHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.VerifyHash)
+
+##Shared methods
+* [RandomSalt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.RandomSalt)
