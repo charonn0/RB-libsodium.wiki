@@ -12,7 +12,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Type|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. The type of hash (Default is BLAKE2b)|
-|KeyData|MemoryBlock|The key for keyed hashing.|
+|KeyData|MemoryBlock|Optional. The key for keyed hashing.|
 
 ####`Constructor(libsodium.Password, MemoryBlock, libsodium.HashType)`
 
