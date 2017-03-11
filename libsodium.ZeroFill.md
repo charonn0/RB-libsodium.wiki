@@ -8,6 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
+|mb|MemoryBlock|The memory to zero-out|
 |Offset|Int32|Optional. If specified, the offset to begin zeroing at.|
 |Length|Int32|Optional. If specified, the number of bytes to zero.|
 
