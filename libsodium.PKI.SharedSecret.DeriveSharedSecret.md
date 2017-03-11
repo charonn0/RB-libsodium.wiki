@@ -15,7 +15,9 @@
 The shared secret data.
 
 ##Remarks
-Computes a shared secret (NOT a key) given a `SenderPrivateKey` and `RecipientPublicKey`. The return value represents the X coordinate of a point on the curve. As a result, the number of possible keys is limited to the group size (≈2^252), and the key distribution is not uniform. 
+Computes a shared secret (NOT a key) given a `SenderPrivateKey` and `RecipientPublicKey`. 
+
+The return value represents the X coordinate of a point on the curve. As a result, the number of possible keys is limited to the group size (≈2^252), and the key distribution is not uniform. 
 
 For this reason, instead of directly using the return value as a shared key, it is recommended to use:
 ```vbnet
