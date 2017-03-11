@@ -11,4 +11,4 @@
 |Passwd|String|The password data.|
 
 ##Remarks
-Creates a new password container.
+Creates a new password container. This method is [inherited from the superclass](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer.Constructor). It returns the original password data.
