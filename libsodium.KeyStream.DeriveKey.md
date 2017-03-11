@@ -15,4 +15,7 @@
 Unpredictable bytes suitable to be used as a cryptographic key of the requested size.
 
 ##Remarks
-Returns the requested number of bytes from the key stream. Suitable for generating keys or other pseudo-random data
+Returns the requested number of bytes from the key stream. Suitable for generating keys or other pseudo-random data.
+
+##See also
+* [XSalsa20](https://download.libsodium.org/doc/advanced/xsalsa20.html) in the libsodium documentation.
