@@ -36,6 +36,7 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 * [SHA512](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SHA512)
 * [ShortHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ShortHash)
 * [StrComp](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StrComp)
+* [ZeroFill](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ZeroFill)
 
 ## Enumerations
 * [HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)
