@@ -11,4 +11,4 @@
 |Type|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. The type of hash (Default is BLAKE2b)|
 
 ##Return value
-Random bytes suitable to be used as a key for keyed hashing.
+Unpredictable bytes suitable to be used as a key for keyed hashing.

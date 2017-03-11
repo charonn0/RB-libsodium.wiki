@@ -6,4 +6,4 @@
 ```
 
 ##Return value
-Returns random bytes that are suitable to be used as a seed for [SigningKey.Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Generate) method.
+Returns unpredictable bytes that are suitable to be used as a seed for [SigningKey.Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Generate) method.

@@ -6,4 +6,4 @@
 ```
 
 ##Return value
-Random bytes that are suitable to be used as a Nonce for use with a `KeyStream`.
+Unpredictable bytes that are suitable to be used as a Nonce for use with a `KeyStream`.
