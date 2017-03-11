@@ -19,7 +19,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |KeyData|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|The password from which to derive a hashing key.|
-|Salt|MemoryBlock|Optional. A random salt for the key derivation algorithm.|
+|Salt|MemoryBlock|Optional. A [random salt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.RandomSalt) for the key derivation algorithm.|
 |Type|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. The type of hash (Default is BLAKE2b)|
 
 ####`Constructor(MemoryBlock, UInt32)`
