@@ -9,4 +9,4 @@
 The raw shared key data.
 
 ##Remarks
-Returns an unprotected copy of the shared key.
+Returns an unprotected copy of the shared key. This method is [inherited from the superclass](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer.Value).
