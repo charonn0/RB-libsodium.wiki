@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-Returns the original password data.
+This method is [inherited from the superclass](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer.Value). It returns the original password data.
