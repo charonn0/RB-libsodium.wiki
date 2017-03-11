@@ -18,6 +18,7 @@ Encryption/decryption needs a Nonce value to work. Use the `SecretKey.RandomNonc
 * [Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Export)
 * [Operator_Compare](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Operator_Compare)
 * [Salt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Salt)
+* [Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Value)
 
 ##Shared methods
 * [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Generate)
