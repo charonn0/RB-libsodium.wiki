@@ -1,9 +1,9 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey).Value
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Value() As MemoryBlock
 ```
 
-##Remarks
+## Remarks
 Returns the key data.

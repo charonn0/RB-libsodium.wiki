@@ -1,16 +1,16 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SodiumException](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SodiumException).Constructor
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub Constructor(ErrorCode As Int32)
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |ErrorCode|Int32|The error code.|
 
-##Remarks
+## Remarks
 libsodium does not report error codes(!) These codes are defined by the binding:
 
 * `ERR_INIT_FAILED`: libsodium can not be initialized.

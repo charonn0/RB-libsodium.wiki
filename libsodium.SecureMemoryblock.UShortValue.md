@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).UShortValue
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function UShortValue(Offset As UInt64) As UShort
  Sub UShortValue(Offset As UInt64, Assigns NewUShort As UShort)
 ```
 
-##Parameters
+## Parameters
 ####`UShortValue(UInt64) As UShort`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewUShort|Color|The UShort to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the UShort at the specified offset.

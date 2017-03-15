@@ -1,29 +1,29 @@
-##Public key encryption
+## Public key encryption
 libsodium offers facilities to encrypt and decrypt data using the private key of one user and the public key of the other. Both users can derive the shared key using only their private key and the other user's public key; nothing secret needs to be exchanged. 
 
 These examples all perform _authenticated_ encryption. That means that encrypted messages include a Message Authentication Code (MAC) that attests to the authenticity of the encrypted message, much like a [digital signature](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) except that only the recipient can verify it.
 
-###Generate a new random encryption key
+### Generate a new random encryption key
 ```vbnet
   Dim key As libsodium.PKI.EncryptionKey
   key = key.Generate()
 ```
 
-###Generate a new encryption key from a seed
+### Generate a new encryption key from a seed
 Use the same seed to generate the same key
 ```vbnet
   Dim key As libsodium.PKI.EncryptionKey
   key = key.Generate(key.RandomSeed)
 ```
 
-###Generate a new encryption key from a password (PBKDF2)
+### Generate a new encryption key from a password (PBKDF2)
 Use the same password, salt, and resource limits to generate the same key
 ```vbnet
   Dim passwd As libsodium.Password = "seekritpassword"
   Dim key As New libsodium.PKI.EncryptionKey(passwd, passwd.RandomSalt, libsodium.ResourceLimits.Interactive)
 ```
 
-###Encrypt data
+### Encrypt data
 ```vbnet
   Dim mykey As libsodium.PKI.EncryptionKey
   mykey = mykey.Generate() ' random key for example
@@ -33,7 +33,7 @@ Use the same password, salt, and resource limits to generate the same key
   Dim crypttext As MemoryBlock = libsodium.PKI.EncryptData("Hello, world!", theirkey, mykey, nonce)
 ```
 
-###Decrypt data
+### Decrypt data
 ```vbnet
   Dim mykey As libsodium.PKI.EncryptionKey
   mykey = mykey.Generate() ' random key for example
@@ -43,7 +43,7 @@ Use the same password, salt, and resource limits to generate the same key
   Dim cleartext As MemoryBlock = libsodium.PKI.DecryptData(EncryptedData, theirkey, mykey, nonce)
 ```
 
-###Calculate the shared key
+### Calculate the shared key
 ```vbnet
   Dim mykey As libsodium.PKI.EncryptionKey
   mykey = mykey.Generate() ' random key for example

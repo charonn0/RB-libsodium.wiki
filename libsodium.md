@@ -1,11 +1,11 @@
 # libsodium
 
-##Module declaration
+## Module declaration
 ```vbnet
  Module libsodium
 ```
 
-##Remarks
+## Remarks
 
 Contains all methods, properties, classes, etc. relating to libsodium.
 

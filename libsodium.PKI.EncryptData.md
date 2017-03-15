@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).EncryptData
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Protected Function EncryptData(ClearText As MemoryBlock, RecipientPublicKey As libsodium.PKI.ForeignKey, SenderPrivateKey As libsodium.PKI.EncryptionKey, Nonce As MemoryBlock) As MemoryBlock
  Protected Function EncryptData(ClearText As MemoryBlock, SharedKey As libsodium.PKI.SharedSecret, Nonce As MemoryBlock) As MemoryBlock
 ```
 
-##Parameters
+## Parameters
 ####`EncryptData(MemoryBlock, libsodium.PKI.ForeignKey, libsodium.PKI.EncryptionKey, MemoryBlock) As MemoryBlock`
 |Name|Type|Comment|
 |----|----|-------|
@@ -22,12 +22,12 @@
 |SharedKey|[SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret)|The precomputed shared key to be used.|
 |Nonce|MemoryBlock|The random nonce used.|
 
-##Return value
+## Return value
 The encrypted `ClearText` prepended with a Poly1305 message authentication code, or `Nil` on error.
 
-##Remarks
+## Remarks
 Encrypts the `ClearText` using the XSalsa20 stream cipher with a shared key and a Nonce. This key is either computed from the `RecipientPublicKey` and `SenderPrivateKey` or precomputed as a `SharedSecret` object. A Poly1305 message authentication code is prepended to the returned data, which will be validated by the DecryptData method. On error this method returns `Nil`.
 
-##See also
+## See also
 * [DecryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.DecryptData)
 * [Authenticated encryption](https://download.libsodium.org/doc/public-key_cryptography/authenticated_encryption.html) in the libsodium documentation.

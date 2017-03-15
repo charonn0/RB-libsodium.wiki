@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).Long
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function Long(Offset As ULong) As Long
  Sub Long(Offset As ULong, Assigns NewLong As Long)
 ```
 
-##Parameters
+## Parameters
 ####`Long(ULong) As Long`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewLong|Color|The Long to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the Long at the specified offset.

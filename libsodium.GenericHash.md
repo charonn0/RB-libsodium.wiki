@@ -1,23 +1,23 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).GenericHash
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function GenericHash(InputData As MemoryBlock, Key As MemoryBlock = Nil, HashSize As UInt32 = libsodium.crypto_generichash_BYTES_MAX) As String
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |InputData|MemoryBlock|The data to be hashed.|
 |Key|MemoryBlock|Optional. The key for keyed hashing.|
 |HashSize|UInt32|Optional. The size of the hash output, in bytes.|
 
-##Return value
+## Return value
 The hash value, or `Nil` on error.
 
-##Remarks
+## Remarks
 Generates a BLAKE2b digest of the InputData, optionally using the specified key. By default the `HashSize` is 512 bits (64 bytes).
 
-##See also
+## See also
 * [GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest)
 * [Generic hashing](https://download.libsodium.org/doc/hashing/generic_hashing.html) in the libsodium documentation.

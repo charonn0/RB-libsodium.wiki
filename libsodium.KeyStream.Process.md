@@ -1,21 +1,21 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream).Process
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Process(Data As MemoryBlock, Nonce As MemoryBlock) As MemoryBlock
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Data|MemoryBlock|The data to be processed.|
 |Nonce|MemoryBlock|The nonce to use.|
 
-##Return value
+## Return value
 The processed data.
 
-##Remarks
+## Remarks
 Encrypts or decrypts the `Data` by XOR'ing it with the key stream and the `Nonce`.
 
-##See also
+## See also
 * [XSalsa20](https://download.libsodium.org/doc/advanced/xsalsa20.html) in the libsodium documentation.

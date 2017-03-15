@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).CString
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function CString(Offset As UInt64) As Color
  Sub CString(Offset As UInt64, Assigns NewString As CString)
 ```
 
-##Parameters
+## Parameters
 ####`CString(UInt64) As CString`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewString|Color|The CString to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the CString at the specified offset.

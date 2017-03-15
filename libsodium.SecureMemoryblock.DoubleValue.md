@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).DoubleValue
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function DoubleValue(Offset As UInt64) As Double
  Sub DoubleValue(Offset As UInt64, Assigns NewDouble As Double)
 ```
 
-##Parameters
+## Parameters
 ####`DoubleValue(UInt64) As Double`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewDouble|Color|The Double to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the Double at the specified offset.

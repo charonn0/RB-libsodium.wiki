@@ -1,11 +1,11 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).KeyStream
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Protected Class KeyStream
 ```
 
-##Remarks
+## Remarks
 This class provides a key stream: a pseudorandom stream of bytes generated from a key and a nonce. The key stream, viewed as a function of the nonce for a uniform random key, is designed to meet the standard notion of unpredictability ("PRF"). For a formal definition see, e.g., Section 2.3 of Bellare, Kilian, and Rogaway, _"The security of the cipher block chaining message authentication code,"_ Journal of Computer and System Sciences 61 (2000), 362–399; http://www-cse.ucsd.edu/~mihir/papers/cbc.html.
 
 This means that an attacker cannot distinguish this function from a uniform random function. Consequently, if a series of messages is encrypted by the [Process](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Process) method with a different nonce for each message, the ciphertexts are indistinguishable from uniform random strings of the same length.
@@ -14,15 +14,15 @@ Note that the length is not hidden. Note also that it is the caller's responsibi
 
 libsodium does not make any promises regarding the resistance of the derived keys to "related-key attacks." It is the caller's responsibility to use proper key-derivation functions; all of this class's public Constructor methods derive proper keys.
 
-##Methods
+## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Constructor)
 * [DeriveKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.DeriveKey)
 * [Process](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Process)
 
-##Shared Methods
+## Shared Methods
 * [RandomNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.RandomNonce)
 
-##See also
+## See also
 * [Advanced XSalsa20](https://download.libsodium.org/doc/advanced/xsalsa20.html) use in the libsodium documentation
 
 _Portions of this page were copied verbatim from the libsodium documentation._

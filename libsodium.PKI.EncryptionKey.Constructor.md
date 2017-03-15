@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey).Constructor
 
-##Method Signatures
+## Method Signatures
 ```vbnet
 Sub Constructor(PasswordData As libsodium.Password, Optional Salt As MemoryBlock, Limits As libsodium.ResourceLimits = libsodium.ResourceLimits.Interactive, HashAlgorithm As Int32 = libsodium.Password.ALG_ARGON2)
 Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
 ```
 
-##Parameters
+## Parameters
 ####`Constructor(libsodium.Password, MemoryBlock, libsodium.ResourceLimits, Int32)`
 
 |Name|Type|Comment|
@@ -22,10 +22,10 @@ Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
 |----|----|-------|
 |FromSigningKey|SigningKey|An Ed25519 signing key pair to convert into a curve25519 encryption key pair.|
 
-##Remarks
+## Remarks
 Generates a key pair either by deriving it from a [password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) or by converting an existing [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey).
 
 If libsodium is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
-##See also
+## See also
 * [ed25519 to curve25519 conversion](https://download.libsodium.org/doc/advanced/ed25519-curve25519.html) in the libsodium documentation.

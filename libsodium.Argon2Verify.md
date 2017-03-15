@@ -1,22 +1,22 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).Argon2Verify
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function Argon2Verify(InputData As MemoryBlock, HashValue As MemoryBlock) As Boolean
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |InputData|MemoryBlock|The data that was hashed.|
 |HashValue|MemoryBlock|The hash to verify.|
 
-##Return value
+## Return value
 Returns `True` if the `HashValue` verifies the `InputData`.
 
-##Remarks
+## Remarks
 This method verifies an Argon2 digest.
 
-##See also
+## See also
 * [Password.VerifyHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.VerifyHash)
 * [libsodium.Argon2](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Argon2)

@@ -1,14 +1,14 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).SecureArray
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Protected Class SecureArray
 ```
 
-##Remarks
+## Remarks
 This class provides secure storage for an array of fixed-length strings.
 
-##Methods
+## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureArray.Constructor)
 * [Count](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureArray.Count)
 * [FieldSize](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureArray.FieldSize)

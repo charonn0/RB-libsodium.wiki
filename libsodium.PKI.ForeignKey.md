@@ -1,14 +1,14 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).ForeignKey
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Protected Class ForeignKey
 ```
 
-##Remarks
+## Remarks
 This class contains the public half of a PKI key pair. 
 
-##Methods
+## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Constructor)
 * [Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Export)
 * [Length](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Length)
@@ -17,12 +17,12 @@ This class contains the public half of a PKI key pair.
 * [Type](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Type)
 * [Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Value)
 
-##Shared methods
+## Shared methods
 * [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Import)
 
-##Enumerations
+## Enumerations
 * [KeyType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.KeyType)
 
-##See also
+## See also
 * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) class
 * [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) class

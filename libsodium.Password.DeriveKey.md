@@ -1,11 +1,11 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password).DeriveKey
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function DeriveKey(KeyLength As Int32, Salt As MemoryBlock, Limits As libsodium.ResourceLimits, HashAlgorithm As Int32 = libsodium.Password.ALG_ARGON2) As MemoryBlock
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |KeyLength|Int32|The length, in bytes, of the requested key.|
@@ -13,8 +13,8 @@
 |Limits|ResourceLimits|A member of the ResourceLimits enumeration.|
 |HashAlgorithm|Int32|Optional. Either `ALG_ARGON2` (default) or `ALG_SCRYPT`.|
 
-##Return value
+## Return value
 Unpredictable bytes suitable to be used as a cryptographic key of the requested size.
 
-##Remarks
+## Remarks
 Computes a key of the specified `KeySize` using the `Password`, `Salt`, and `HashAlgorithm`.

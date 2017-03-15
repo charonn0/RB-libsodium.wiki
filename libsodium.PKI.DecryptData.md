@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).DecryptData
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Protected Function DecryptData(CipherText As MemoryBlock, SenderPublicKey As libsodium.PKI.ForeignKey, RecipientPrivateKey As libsodium.PKI.EncryptionKey, Nonce As MemoryBlock) As MemoryBlock
  Protected Function DecryptData(CipherText As MemoryBlock, SharedKey As libsodium.PKI.SharedSecret, Nonce As MemoryBlock) As MemoryBlock
 ```
 
-##Parameters
+## Parameters
 ####`DecryptData(MemoryBlock, libsodium.PKI.ForeignKey, libsodium.PKI.EncryptionKey, MemoryBlock) As MemoryBlock`
 |Name|Type|Comment|
 |----|----|-------|
@@ -22,12 +22,12 @@
 |SharedKey|[SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret)|The precomputed shared key used to encrypt the `CipherText`.|
 |Nonce|MemoryBlock|The random nonce used to encrypt the `CipherText`.|
 
-##Return value
+## Return value
 The decrypted `CipherText`, or `Nil` on error.
 
-##Remarks
+## Remarks
 Decrypts the `CipherText` using the XSalsa20 stream cipher with a shared key and a Nonce. This key is either computed from the `SenderPublicKey` and `RecipientPrivateKey` or precomputed as a `SharedSecret` object. A Poly1305 message authentication code is prepended by the `EncryptData` method and will be validated by *this* method. An authentic message is decrypted and returned. If the `CipherText` is inauthentic, failed to decrypt, or any other error occurs then this method returns `Nil`.
 
-##See also
+## See also
 * [EncryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptData)
 * [Authenticated encryption](https://download.libsodium.org/doc/public-key_cryptography/authenticated_encryption.html) in the libsodium documentation.

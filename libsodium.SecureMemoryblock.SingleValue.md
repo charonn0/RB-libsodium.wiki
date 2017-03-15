@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).SingleValue
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function SingleValue(Offset As UInt64) As Single
  Sub SingleValue(Offset As UInt64, Assigns NewSingle As Single)
 ```
 
-##Parameters
+## Parameters
 ####`SingleValue(UInt64) As Single`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewSingle|Color|The Single to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the Single at the specified offset.

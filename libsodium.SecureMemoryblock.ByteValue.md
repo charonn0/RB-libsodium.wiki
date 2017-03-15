@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).ByteValue
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function ByteValue(Offset As UInt64) As Byte
  Sub ByteValue(Offset As UInt64, Assigns NewByte As Byte)
 ```
 
-##Parameters
+## Parameters
 ####`ByteValue(UInt64) As Byte`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewBool|Boolean|The byte value to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the byte at the specified offset.

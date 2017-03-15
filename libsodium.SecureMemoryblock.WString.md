@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).WString
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function WString(Offset As UInt64) As WString
  Sub WString(Offset As UInt64, Assigns NewString As WString)
 ```
 
-##Parameters
+## Parameters
 ####`WString(UInt64) As WString`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewString|Color|The WString to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the WString at the specified offset.

@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey).Export
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function Export(SaveTo As FolderItem, Optional Passwd As libsodium.Password, OverWrite As Boolean = False) As Boolean
  Function Export(Optional Passwd As libsodium.Password) As MemoryBlock
 ```
 
-##Parameters
+## Parameters
 ####`Export(FolderItem, libsodium.Password, Boolean) As Boolean`
 
 |Name|Type|Comment|
@@ -21,5 +21,5 @@
 |----|----|-------|
 |Passwd|libsodium.Password|Optional. The password with which to encrypt the key before exporting.|
 
-##Remarks
+## Remarks
 Exports the `ForeignKey` in a format that is understood by [ForeignKey.Import(FolderItem)](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Import).

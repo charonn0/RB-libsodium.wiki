@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).Constructor
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Sub Constructor(RealMB As Ptr, RealSize As UInt64)
  Sub Constructor(Size As UInt64)
 ```
 
-##Parameters
+## Parameters
 ###`Constructor(Ptr, UInt64)`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |Size|`UInt64`|The size of the new memory block to be allocated.|
 
 
-##Remarks
+## Remarks
 Constructs a new instance of SecureMemoryBlock, either by taking ownership of an existing pointer or by allocating new memory from the heap.

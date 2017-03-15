@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).Int64Value
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function Int64Value(Offset As UInt64) As Int64
  Sub Int64Value(Offset As UInt64, Assigns NewInt64 As Int64)
 ```
 
-##Parameters
+## Parameters
 ####`Int64Value(UInt64) As Int64`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewInt64|Color|The Int64 to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the Int64 at the specified offset.

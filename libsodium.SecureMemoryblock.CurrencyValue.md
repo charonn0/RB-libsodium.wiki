@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).CurrencyValue
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function CurrencyValue(Offset As UInt64) As Currency
  Sub CurrencyValue(Offset As UInt64, Assigns NewCurrency As Currency)
 ```
 
-##Parameters
+## Parameters
 ####`CurrencyValue(UInt64) As Currency`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewCurrency|Color|The Currency to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the Currency at the specified offset.

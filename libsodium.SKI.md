@@ -1,11 +1,11 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).SKI
 
-##Module declaration
+## Module declaration
 ```vbnet
  Protected Module SKI
 ```
 
-##Remarks
+## Remarks
 
 Contains all methods, properties, classes, etc. relating to secret key cryptography (SKI).
 

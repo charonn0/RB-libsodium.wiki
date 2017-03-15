@@ -1,13 +1,13 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest).Constructor
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Sub Constructor(Type As libsodium.HashType = libsodium.HashType.Generic, KeyData As MemoryBlock = Nil)
  Sub Constructor(KeyData As libsodium.Password, Salt As MemoryBlock, Type As libsodium.HashType = libsodium.HashType.Generic)
  Sub Constructor(HashSize As UInt32, KeyData As MemoryBlock)
 ```
 
-##Parameters
+## Parameters
 ####`Constructor(libsodium.HashType, MemoryBlock)`
 |Name|Type|Comment|
 |----|----|-------|
@@ -29,5 +29,5 @@
 |KeyData|MemoryBlock|The key for keyed hashing.|
 
 
-##Remarks
+## Remarks
 Creates a new generic hash processor.

@@ -1,17 +1,17 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey).Generate
 
-##Method Signature
+## Method Signature
 ```vbnet
   Shared Function Generate(Optional SeedData As MemoryBlock) As libsodium.PKI.SigningKey
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |SeedData|MemoryBlock|Optional. A random seed (exactly `crypto_sign_SEEDBYTES` long).|
 
-##Return value
+## Return value
 An instance of [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) containing the newly generated key pair, or `Nil` on error.
 
-##Remarks
+## Remarks
 Randomly generates a new `SigningKey` pair, optionally using the specified seed.

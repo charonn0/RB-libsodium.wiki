@@ -1,9 +1,9 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest).Reset
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub Reset()
 ```
 
-##Remarks
+## Remarks
 Resets the processor state. 

@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).ColorValue
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function ColorValue(Offset As UInt64) As Color
  Sub ColorValue(Offset As UInt64, Assigns NewColor As Color)
 ```
 
-##Parameters
+## Parameters
 ####`ColorValue(UInt64) As Color`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewColor|Color|The Color value to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the 32-bit (4 byte) Color value at the specified offset.

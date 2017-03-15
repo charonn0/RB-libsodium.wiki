@@ -1,10 +1,10 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).[SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey).Salt
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Salt() As MemoryBlock
 ```
 
-##Return value
+## Return value
 The salt used to generate the key pair if it was derived from a password.
 

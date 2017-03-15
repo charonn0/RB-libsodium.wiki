@@ -1,12 +1,12 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).BooleanValue
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function BooleanValue(Offset As UInt64) As Boolean
  Sub BooleanValue(Offset As UInt64, Assigns NewBool As Boolean)
 ```
 
-##Parameters
+## Parameters
 ####`BooleanValue(UInt64) As Boolean`
 |Name|Type|Comment|
 |----|----|-------|
@@ -19,5 +19,5 @@
 |NewBool|Boolean|The boolean value to write.|
 
 
-##Remarks
+## Remarks
 Gets and sets the Boolean value at the specified offset.
