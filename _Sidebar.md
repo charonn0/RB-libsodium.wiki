@@ -1,4 +1,4 @@
-##[Overview](https://github.com/charonn0/RB-libsodium/wiki)
+## [Overview](https://github.com/charonn0/RB-libsodium/wiki)
 * [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium)
     * [PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI)
       * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)
