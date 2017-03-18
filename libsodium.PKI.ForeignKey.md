@@ -17,7 +17,7 @@ This example exports the public half of an EncryptionKey:
   k = k.Generate ' random key for example
   
   Dim fk As New libsodium.PKI.ForeignKey(k)
-  If Not fk.Export(SpecialFolder.Desktop.Child("exported_public_encryption_key.txt") Then
+  If Not fk.Export(SpecialFolder.Desktop.Child("exported_public_encryption_key.txt")) Then
     MsgBox("Export failed!")
   End If
 ```
