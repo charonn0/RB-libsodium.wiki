@@ -6,7 +6,21 @@
 ```
 
 ## Remarks
-This class contains the public half of a PKI key pair. 
+This class contains the public half of a PKI signature or encryption key pair. It has no relationship to the concept of the same name in database management systems.
+
+You use this class to import other users' public keys, and to export the public halves of your keys.
+
+## Example
+This example exports the public half of an EncryptionKey:
+```vbnet
+  Dim k As libsodium.PKI.EncryptionKey
+  k = k.Generate ' random key for example
+  
+  Dim fk As New libsodium.PKI.ForeignKey(k)
+  If Not fk.Export(SpecialFolder.Desktop.Child("exported_public_encryption_key.txt") Then
+    MsgBox("Export failed!")
+  End If
+```
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Constructor)
