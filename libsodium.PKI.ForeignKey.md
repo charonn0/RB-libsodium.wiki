@@ -15,9 +15,10 @@ This example exports the public half of an EncryptionKey:
 ```vbnet
   Dim k As libsodium.PKI.EncryptionKey
   k = k.Generate ' random key for example
+  Dim exportto As FolderItem = SpecialFolder.Desktop.Child("public_encryption_key.txt")
   
   Dim fk As New libsodium.PKI.ForeignKey(k)
-  If Not fk.Export(SpecialFolder.Desktop.Child("exported_public_encryption_key.txt")) Then
+  If Not fk.Export(exportto) Then
     MsgBox("Export failed!")
   End If
 ```
