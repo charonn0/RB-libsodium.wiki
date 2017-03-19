@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`Export(Password) As MemoryBlock`
+#### `Export(Password) As MemoryBlock`
 |Name|Type|Comment|
 |----|----|-------|
 |Passwd|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|Optional. A password used to encrypt the exported key|
 
-####`Export(FolderItem, Password, Boolean) As Boolean`
+#### `Export(FolderItem, Password, Boolean) As Boolean`
 |Name|Type|Comment|
 |----|----|-------|
 |SaveTo|FolderItem|The location to save the exported key to.|
@@ -20,10 +20,10 @@
 |OverWrite|Boolean|Optional. If `True`, an existing `SaveTo` file is overwritten.|
 
 ## Return value
-####`Export(Password) As MemoryBlock`
+#### `Export(Password) As MemoryBlock`
 The exported key.
 
-####`Export(FolderItem, Password, Boolean) As Boolean`
+#### `Export(FolderItem, Password, Boolean) As Boolean`
 Returns `True` if the operation succeeded.
 
 ## Remarks

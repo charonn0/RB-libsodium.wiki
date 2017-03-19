@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`ByteValue(UInt64) As Byte`
+#### `ByteValue(UInt64) As Byte`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a byte value at.|
 
-####`ByteValue(UInt64, Assigns Byte)`
+#### `ByteValue(UInt64, Assigns Byte)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a byte value at.|

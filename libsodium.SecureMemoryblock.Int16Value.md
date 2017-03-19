@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`Int16Value(UInt64) As Int16`
+#### `Int16Value(UInt64) As Int16`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a Int16 at.|
 
-####`Int16Value(UInt64, Assigns Int16)`
+#### `Int16Value(UInt64, Assigns Int16)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Int16 at.|

@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`Int32Value(UInt64) As Int32`
+#### `Int32Value(UInt64) As Int32`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a Int32 at.|
 
-####`Int32Value(UInt64, Assigns Int32)`
+#### `Int32Value(UInt64, Assigns Int32)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Int32 at.|

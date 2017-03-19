@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`WString(UInt64) As WString`
+#### `WString(UInt64) As WString`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a WString at.|
 
-####`CString(UInt64, Assigns WString)`
+#### `CString(UInt64, Assigns WString)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a WString at.|

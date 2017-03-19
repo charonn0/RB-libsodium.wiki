@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`UShortValue(UInt64) As UShort`
+#### `UShortValue(UInt64) As UShort`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a UShort at.|
 
-####`UShortValue(UInt64, Assigns UShort)`
+#### `UShortValue(UInt64, Assigns UShort)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a UShort at.|

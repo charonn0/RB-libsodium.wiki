@@ -8,13 +8,13 @@
 ```
 
 ## Parameters
-####`Constructor(libsodium.HashType, MemoryBlock)`
+#### `Constructor(libsodium.HashType, MemoryBlock)`
 |Name|Type|Comment|
 |----|----|-------|
 |Type|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. The type of hash (Default is BLAKE2b)|
 |KeyData|MemoryBlock|Optional. The key for keyed hashing.|
 
-####`Constructor(libsodium.Password, MemoryBlock, libsodium.HashType)`
+#### `Constructor(libsodium.Password, MemoryBlock, libsodium.HashType)`
 
 |Name|Type|Comment|
 |----|----|-------|
@@ -22,7 +22,7 @@
 |Salt|MemoryBlock|Optional. A [random salt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.RandomSalt) for the key derivation algorithm.|
 |Type|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. The type of hash (Default is BLAKE2b)|
 
-####`Constructor(MemoryBlock, UInt32)`
+#### `Constructor(MemoryBlock, UInt32)`
 |Name|Type|Comment|
 |----|----|-------|
 |HashSize|UInt32|The size of the hash output, in bytes.|

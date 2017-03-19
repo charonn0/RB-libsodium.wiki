@@ -7,13 +7,13 @@
 ```
 
 ## Parameters
-####`Constructor(libsodium.PKI.EncryptionKey)`
+#### `Constructor(libsodium.PKI.EncryptionKey)`
 
 |Name|Type|Comment|
 |----|----|-------|
 |FromKey|[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)|The Encryption key pair whose public key is to be used.|
 
-####`Constructor(libsodium.PKI.SigningKey)`
+#### `Constructor(libsodium.PKI.SigningKey)`
 
 |Name|Type|Comment|
 |----|----|-------|

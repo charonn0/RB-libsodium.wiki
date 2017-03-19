@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`UInt8Value(UInt64) As UInt8`
+#### `UInt8Value(UInt64) As UInt8`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a UInt8 at.|
 
-####`UInt8Value(UInt64, Assigns UInt8)`
+#### `UInt8Value(UInt64, Assigns UInt8)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a UInt8 at.|

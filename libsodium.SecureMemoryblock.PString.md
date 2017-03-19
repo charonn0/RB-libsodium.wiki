@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`WString(UInt64) As PString`
+#### `WString(UInt64) As PString`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a PString at.|
 
-####`PString(UInt64, Assigns PString)`
+#### `PString(UInt64, Assigns PString)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a PString at.|

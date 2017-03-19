@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`CString(UInt64) As CString`
+#### `CString(UInt64) As CString`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a CString at.|
 
-####`CString(UInt64, Assigns CString)`
+#### `CString(UInt64, Assigns CString)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a CString at.|

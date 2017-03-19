@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`BooleanValue(UInt64) As Boolean`
+#### `BooleanValue(UInt64) As Boolean`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a Boolean value at.|
 
-####`BooleanValue(UInt64, Assigns Boolean)`
+#### `BooleanValue(UInt64, Assigns Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Boolean value at.|

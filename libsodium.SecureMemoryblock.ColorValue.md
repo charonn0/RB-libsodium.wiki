@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`ColorValue(UInt64) As Color`
+#### `ColorValue(UInt64) As Color`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a color value at.|
 
-####`ColorValue(UInt64, Assigns Color)`
+#### `ColorValue(UInt64, Assigns Color)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a byte value at.|

@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`Long(ULong) As Long`
+#### `Long(ULong) As Long`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|ULong|The offset, in bytes, to read a Long at.|
 
-####`Long(ULong, Assigns Long)`
+#### `Long(ULong, Assigns Long)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|ULong|The offset, in bytes, to write a Long at.|

@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`CurrencyValue(UInt64) As Currency`
+#### `CurrencyValue(UInt64) As Currency`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a Currency at.|
 
-####`CurrencyValue(UInt64, Assigns Currency)`
+#### `CurrencyValue(UInt64, Assigns Currency)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Currency at.|

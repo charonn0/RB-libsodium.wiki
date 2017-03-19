@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`Int64Value(UInt64) As Int64`
+#### `Int64Value(UInt64) As Int64`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a Int64 at.|
 
-####`Int64Value(UInt64, Assigns Int64)`
+#### `Int64Value(UInt64, Assigns Int64)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Int64 at.|

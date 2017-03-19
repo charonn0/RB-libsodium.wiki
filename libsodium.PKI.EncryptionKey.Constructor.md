@@ -7,7 +7,7 @@ Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
 ```
 
 ## Parameters
-####`Constructor(libsodium.Password, MemoryBlock, libsodium.ResourceLimits, Int32)`
+#### `Constructor(libsodium.Password, MemoryBlock, libsodium.ResourceLimits, Int32)`
 
 |Name|Type|Comment|
 |----|----|-------|
@@ -16,7 +16,7 @@ Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
 |Limits|ResourceLimits|Optional. A member of the ResourceLimits enumeration.|
 |HashAlgorithm|Int32|Optional. Either `ALG_ARGON2` (default) or `ALG_SCRYPT`.|
 
-####`Constructor(libsodium.PKI.SigningKey)`
+#### `Constructor(libsodium.PKI.SigningKey)`
 
 |Name|Type|Comment|
 |----|----|-------|

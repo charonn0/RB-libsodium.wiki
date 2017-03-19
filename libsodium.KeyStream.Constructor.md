@@ -8,7 +8,7 @@
 ```
 
 ## Parameters
-####`Constructor(libsodium.Password, MemoryBlock, libsodium.ResourceLimits, Int32)`
+#### `Constructor(libsodium.Password, MemoryBlock, libsodium.ResourceLimits, Int32)`
 |Name|Type|Comment|
 |----|----|-------|
 |FromPassword|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|The password from which to derive a key.|
@@ -16,7 +16,7 @@
 |Limits|ResourceLimits|Optional. A member of the ResourceLimits enumeration.|
 |HashAlgorithm|Int32|Optional. The key derivation algorithm to use (ALG_ARGON2 or ALG_SCRYPT).|
 
-####`Constructor(libsodium.PKI.ForeignKey)`
+#### `Constructor(libsodium.PKI.ForeignKey)`
 |Name|Type|Comment|
 |----|----|-------|
 |KeyData|ForeignKey|The public half of an encryption or signing key pair to use as the key.|

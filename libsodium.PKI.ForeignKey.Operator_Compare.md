@@ -7,13 +7,13 @@
 ```
 
 ## Parameters
-####`Operator_Compare(libsodium.PKI.ForeignKey)`
+#### `Operator_Compare(libsodium.PKI.ForeignKey)`
 
 |Name|Type|Comment|
 |----|----|-------|
 |OtherKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The ForeignKey to be compared to `Self`.|
 
-####`Operator_Compare(String)`
+#### `Operator_Compare(String)`
 
 |Name|Type|Comment|
 |----|----|-------|

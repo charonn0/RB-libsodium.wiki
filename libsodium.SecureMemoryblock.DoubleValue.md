@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-####`DoubleValue(UInt64) As Double`
+#### `DoubleValue(UInt64) As Double`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a Double at.|
 
-####`DoubleValue(UInt64, Assigns Double)`
+#### `DoubleValue(UInt64, Assigns Double)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Double at.|

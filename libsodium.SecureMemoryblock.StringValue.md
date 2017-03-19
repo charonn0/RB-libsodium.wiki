@@ -7,13 +7,13 @@
 ```
 
 ## Parameters
-####`StringValue(UInt64, UInt64) As MemoryBlock`
+#### `StringValue(UInt64, UInt64) As MemoryBlock`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to read a string at.|
 |Length|UInt64|The length, in bytes, to read from `Offset`.|
 
-####`StringValue(UInt64, Assigns MemoryBlock)`
+#### `StringValue(UInt64, Assigns MemoryBlock)`
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a string at.|
