@@ -11,7 +11,7 @@
 |ClearText|MemoryBlock|The data to be encrypted.|
 |Key|[SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey)|The secret key.|
 |Nonce|MemoryBlock|The random nonce to be used.|
-|Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary MAC is returned.|
+|Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary data is returned.|
 
 ## Return value
 The encrypted `ClearText` prepended with a Poly1305 message authentication code, or `Nil` on error.
