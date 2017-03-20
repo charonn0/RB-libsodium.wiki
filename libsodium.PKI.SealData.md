@@ -19,7 +19,7 @@ The sealed `ClearText` prepended with a Poly1305 message authentication code, or
 ## Remarks
 Encrypts the `ClearText` using an ephemeral key pair, whose secret part is destroyed right after the encryption process. Only the recipient can decrypt these messages, using their private key, and while the recipient can verify the integrity of the message they cannot verify the identity of the sender.
 
-If `Exportable=True` then the return value is the encrypted message and its nonce encoded in a plain text format. Both the raw binary and plain text format are understood by the `UnsealData` method.
+If `Exportable=True` then the return value is the sealed message encoded in a plain text format. Both the raw binary and plain text format are understood by the `UnsealData` method.
 
 ## See also
 * [UnsealData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.UnsealData)
