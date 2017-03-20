@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |HashAlgorithm|Int32|Optional. Either `ALG_ARGON2` (default) or `ALG_SCRYPT`.|
-|Limits|ResourceLimits|Optional. A member of the ResourceLimits enumeration.|
+|Limits|[ResourceLimits](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ResourceLimits)|Optional. A member of the ResourceLimits enumeration.|
 
 ## Return value
 A fixed-length hash of the password.
