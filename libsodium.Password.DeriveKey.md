@@ -10,7 +10,7 @@
 |----|----|-------|
 |KeyLength|Int32|The length, in bytes, of the requested key.|
 |Salt|MemoryBlock|A random salt for the key derivation algorithm.|
-|Limits|ResourceLimits|A member of the ResourceLimits enumeration.|
+|Limits|[ResourceLimits](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ResourceLimits)|A member of the ResourceLimits enumeration.|
 |HashAlgorithm|Int32|Optional. Either `ALG_ARGON2` (default) or `ALG_SCRYPT`.|
 
 ## Return value
