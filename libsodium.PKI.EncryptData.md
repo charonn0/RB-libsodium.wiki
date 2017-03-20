@@ -14,7 +14,7 @@
 |RecipientPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the recipient's key pair.|
 |SenderPrivateKey|[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)|The sender's key pair.|
 |Nonce|MemoryBlock|The random nonce to be used.|
-|Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary MAC is returned.|
+|Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary data is returned.|
 
 #### `EncryptData(MemoryBlock, libsodium.PKI.SharedSecret, MemoryBlock, Boolean) As MemoryBlock`
 |Name|Type|Comment|
@@ -22,7 +22,7 @@
 |ClearText|MemoryBlock|The data to be encrypted.|
 |SharedKey|[SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret)|The precomputed shared key to be used.|
 |Nonce|MemoryBlock|The random nonce to be used.|
-|Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary MAC is returned.|
+|Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary data is returned.|
 
 ## Return value
 The encrypted `ClearText` prepended with a Poly1305 message authentication code, or `Nil` on error.
