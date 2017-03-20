@@ -10,7 +10,7 @@
 |----|----|-------|
 |ClearText|MemoryBlock|The data to be encrypted.|
 |RecipientPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the recipient's encryption key pair.|
-|Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary MAC is returned.|
+|Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary data is returned.|
 
 
 ## Return value
