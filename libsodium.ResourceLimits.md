@@ -11,7 +11,7 @@
 ## Remarks
 These are the possible resource requirements for Argon2 and scrypt based hashing and key stretching.
 
-Password hashing and key derivation are susceptible to attacks that use relatively inexpensive custom hardware. To mitigate this attack vector, derivation and hashing can be done with a variable amount of deliberate "[slowness](https://en.wikipedia.org/wiki/Memory_bound_function)" in the operation. 
+Password hashing and key stretching are susceptible to attacks that use relatively inexpensive custom hardware. To mitigate this attack vector, derivation and hashing can be done with a variable amount of deliberate "[slowness](https://en.wikipedia.org/wiki/Memory_bound_function)" in the operation. 
 
 The members of this enum correspond to the three main levels of slowness:
 
