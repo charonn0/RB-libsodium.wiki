@@ -10,7 +10,7 @@
 |----|----|-------|
 |PasswordData|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|The password from which to derive a keypair.|
 |Salt|MemoryBlock|Optional. A random salt for the key derivation algorithm.|
-|Limits|ResourceLimits|Optional. A member of the ResourceLimits enumeration.|
+|Limits|[ResourceLimits](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ResourceLimits)|Optional. A member of the ResourceLimits enumeration.|
 |HashAlgorithm|Int32|Optional. Either `ALG_ARGON2` (default) or `ALG_SCRYPT`.|
 
 ## Remarks
