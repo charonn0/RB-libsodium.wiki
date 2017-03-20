@@ -30,6 +30,8 @@ Decrypts the `CipherText` using the XSalsa20 stream cipher with a shared key and
 
 If the `CipherText` is authentic and can be decrypted with the specified key(s) and nonce then this method returns the decrypted clear text. If the `CipherText` is inauthentic or can't be decrypted then this method returns `Nil`.
 
+If the `CipherText` is encoded using the text-based export format then you may pass `Nil` as the `Nonce` parameter to use the nonce value encoded in the `CipherText`.
+
 ## See also
 * [EncryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptData)
 * [Authenticated encryption](https://download.libsodium.org/doc/public-key_cryptography/authenticated_encryption.html) in the libsodium documentation.
