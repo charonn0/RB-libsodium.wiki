@@ -12,10 +12,10 @@
 |Nonce2|MemoryBlock|The nonce to compare to `Nonce1`|
 
 ## Return value
-The combined nonce, or `Nil` on error.
+Returns 0 if the nonces are equal, +1 if `Nonce1` is greater, or -1 if `Nonce2` is greater.
 
 ## Remarks
-This method compares `Nonce1` to `Nonce2` in constant time, and returns 0 if they are equal, +1 if `Nonce1` is greater, or -1 if `Nonce2` is greater.
+This method compares `Nonce1` to `Nonce2` in constant time. 
 
 ## See also
 * [IncrementNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.IncrementNonce)
