@@ -14,15 +14,19 @@ Note that the length is not hidden. Note also that it is the caller's responsibi
 
 libsodium does not make any promises regarding the resistance of the derived keys to "related-key attacks." It is the caller's responsibility to use proper key-derivation functions; all of this class's public Constructor methods derive proper keys.
 
+### Cipher selection
+The XSalsa20 cipher is used by default. To use a different cipher (Salsa20, ChaCha20, or XChaCha20) specify the desired [StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.StreamType) to the `Constructor`.
+
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Constructor)
 * [DeriveKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.DeriveKey)
 * [Process](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Process)
+* [Type](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Type)
 
 ## Shared Methods
 * [RandomNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.RandomNonce)
 
 ## See also
-* [Advanced XSalsa20](https://download.libsodium.org/doc/advanced/xsalsa20.html) use in the libsodium documentation
+* Advanced [XSalsa20](https://download.libsodium.org/doc/advanced/xsalsa20.html), [Salsa20](https://download.libsodium.org/doc/advanced/xsalsa20.html), [ChaCha20](https://download.libsodium.org/doc/advanced/chacha20.html), and [XChaCha20](https://download.libsodium.org/doc/advanced/xchacha20.html) use in the libsodium documentation
 
 _Portions of this page were copied verbatim from the libsodium documentation._
