@@ -7,13 +7,13 @@
 ```
 
 ## Parameters
-###`Constructor(Ptr, UInt64)`
+### `Constructor(Ptr, UInt64)`
 |Name|Type|Comment|
 |----|----|-------|
 |RealMB|`Ptr`|A pointer to some memory to be managed by the SecureMemoryBlock.|
 |RealSize|`UInt64`|The size of the memory block pointed to by `RealMB`.|
 
-###`Constructor(UInt64)`
+### `Constructor(UInt64)`
 |Name|Type|Comment|
 |----|----|-------|
 |Size|`UInt64`|The size of the new memory block to be allocated.|
