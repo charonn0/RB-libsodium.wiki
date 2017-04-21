@@ -37,6 +37,6 @@ This class should not be used for general-purpose memory allocations, but instea
 * [WString](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.WString)
 * [ZeroFill](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.ZeroFill)
 
-#Properties
+## Properties
 * [AllowSwap As Boolean](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.AllowSwap)
 * [ProtectionLevel As libsodium.ProtectionLevel](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock.ProtectionLevel)
