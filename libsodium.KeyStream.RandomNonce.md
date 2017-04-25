@@ -2,8 +2,12 @@
 
 ## Method Signature
 ```vbnet
- Shared Function RandomNonce() As MemoryBlock
+  Shared Function RandomNonce(Type As libsodium.KeyStream.StreamType = libsodium.KeyStream.StreamType.XSalsa20) As MemoryBlock
 ```
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Type|[StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.StreamType)|Optional. The cipher being used.|
 
 ## Return value
-Unpredictable bytes that are suitable to be used as a Nonce for use with a `KeyStream`.
+Unpredictable bytes that are suitable to be used as a Nonce for use with [KeyStream.Process](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Process) and [KeyStream.DeriveKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.DeriveKey)
