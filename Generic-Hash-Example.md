@@ -26,7 +26,7 @@ This example hashes a file using SHA512:
 ```
 
 ### SHA256
-This example hashes a file using SHA512:
+This example hashes a file using SHA256:
 ```vbnet
   Dim f As FolderItem = GetOpenFolderItem("")
   Dim bs As BinaryStream = BinaryStream.Open(f)
