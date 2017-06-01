@@ -1,4 +1,4 @@
-# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).HashType
+# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).ResourceLimits
 
 ## Enumeration
 ```vbnet
