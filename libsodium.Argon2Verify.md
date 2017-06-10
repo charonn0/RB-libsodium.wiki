@@ -15,7 +15,7 @@
 Returns `True` if the `HashValue` verifies the `InputData`.
 
 ## Remarks
-This method verifies an Argon2 digest.
+This method verifies an Argon2i digest.
 
 ## See also
 * [Password.VerifyHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.VerifyHash)
