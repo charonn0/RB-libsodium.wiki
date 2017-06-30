@@ -1,5 +1,5 @@
 ## Public key signatures
-libsodium offers facilities to sign and verify data using the private key of one user and the public key of the other. Both users can derive the shared key using only their private key and the other user's public key; nothing secret needs to be exchanged. 
+libsodium offers facilities to sign and verify data using the private key of one user and the public key of the other; nothing secret needs to be exchanged. 
 
 ### Generate a new random key pair
 ```vbnet
