@@ -1,5 +1,5 @@
 ## Secret key encryption
-libsodium offers facilities to encrypt and decrypt data using the a pre-shared secret key. Both users must already posses the secret key, or it must be negotiated somehow. 
+libsodium offers facilities to encrypt and decrypt data using a pre-shared secret key. Both users must already posses the secret key, or it must be negotiated somehow. 
 
 ### Generate a new random key
 ```vbnet
