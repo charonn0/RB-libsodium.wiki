@@ -24,3 +24,4 @@ The output of this method is only 64 bits. Therefore, it should **not** be consi
 * [SHA512](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SHA512)
 * [SHA256](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SHA256)
 * [Short input hashing](https://download.libsodium.org/doc/hashing/short-input_hashing.html) in the libsodium documentation.
+* [SipHash on Wikipedia](https://en.wikipedia.org/wiki/SipHash)
