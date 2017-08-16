@@ -13,6 +13,7 @@ Contains all methods, properties, classes, etc. relating to public key cryptogra
 Operations in this module employ the following cryptographic primitives:
 * Key exchange: [X25519](https://en.wikipedia.org/wiki/Curve25519)
 * Encryption: [XSalsa20](https://en.wikipedia.org/wiki/Salsa20)
+* Signatures: [Ed25519](https://en.wikipedia.org/wiki/EdDSA)
 * Message authentication: [Poly1305](https://en.wikipedia.org/wiki/Poly1305)
 
 ## Classes
