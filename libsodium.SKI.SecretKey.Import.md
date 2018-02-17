@@ -16,4 +16,4 @@
 An instance of [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey) containing the imported key, or `Nil` on error. 
 
 ## Remarks
-Import an `SecretKey` that was exported using [SecretKey.Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Export). Pass the [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) if the imported key was encrypted.
+Imports a `SecretKey` that was exported using [SecretKey.Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.Export). Pass the [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) if the imported key was encrypted.
