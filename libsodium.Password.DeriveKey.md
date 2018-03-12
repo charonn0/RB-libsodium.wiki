@@ -14,7 +14,7 @@
 |HashAlgorithm|Int32|Optional. Either `ALG_ARGON2` (default) or `ALG_SCRYPT`.|
 
 ## Return value
-Unpredictable bytes suitable to be used as a cryptographic key of the requested size.
+Unpredictable bytes suitable to be used as a cryptographic key of the requested length.
 
 ## Remarks
 Computes a key of the specified `KeySize` using the `Password`, `Salt`, and `HashAlgorithm`.
