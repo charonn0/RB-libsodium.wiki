@@ -18,3 +18,6 @@ Unpredictable bytes suitable to be used as a cryptographic key of the requested 
 
 ## Remarks
 Computes a key of the specified `KeySize` using the `Password`, `Salt`, and `HashAlgorithm`.
+
+## See also
+* [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) on Wikipedia
