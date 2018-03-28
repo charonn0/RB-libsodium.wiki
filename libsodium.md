@@ -13,7 +13,6 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 * [GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest)
 * [KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream)
 * [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)
-* [SecureArray](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureArray)
 * [SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock)
 * [SodiumException](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SodiumException)
 
