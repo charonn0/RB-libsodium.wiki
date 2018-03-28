@@ -1,5 +1,5 @@
 ## Secure memory
-libsodium offers guarded heap allocations and facilities to limit access to pages of memory.
+libsodium offers guarded heap allocations and facilities to limit access to pages of memory. These features are exposed in the [SecureMemoryBlock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock) class.
 
 ### Allocate secure memory
 ```vbnet
