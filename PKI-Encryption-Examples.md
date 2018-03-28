@@ -1,7 +1,7 @@
 ## Public key encryption
 libsodium offers facilities to encrypt and decrypt data using the private key of one user and the public key of the other. Both users can derive the shared key using only their private key and the other user's public key; nothing secret needs to be exchanged. 
 
-These examples all perform _authenticated_ encryption. That means that encrypted messages include a Message Authentication Code (MAC) that attests to the authenticity of the encrypted message, much like a [digital signature](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) except that only the recipient can verify it.
+These examples all perform [authenticated encryption](https://en.wikipedia.org/wiki/Authenticated_encryption). That means that encrypted messages include a Message Authentication Code (MAC) that attests to the authenticity of the encrypted message, much like a [digital signature](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) except that only the recipient can verify it.
 
 ### Generate a new random encryption key
 ```vbnet
