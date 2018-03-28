@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class provides guarded memory allocations and memory protection. Guarded allocations are aligned on a page boundary and surrounded by [canaries and guard pages](https://en.wikipedia.org/wiki/Buffer_overflow_protection), meaning any buffer overruns will [immediately terminate the application](https://en.wikipedia.org/wiki/Segmentation_fault). In addition, the memory can be marked as non-readable, non-writeable, and/or non-swapable.
+This class provides guarded heap memory allocations and memory protection. Guarded allocations are aligned on a page boundary and surrounded by [canaries and guard pages](https://en.wikipedia.org/wiki/Buffer_overflow_protection), meaning any buffer overruns will [immediately terminate the application](https://en.wikipedia.org/wiki/Segmentation_fault). In addition, the memory can be marked as non-readable, non-writeable, and/or non-swapable.
 
 This class should not be used for general-purpose memory allocations, but instead to protect sensitive data that has to be held in memory for extended periods of time. In general you should use this class if accidentally exposing the sensitive data is a _worse_ outcome than having the OS forcibly terminate the whole application.
 
