@@ -6,7 +6,4 @@
 ```
 
 ## Return value
-The protected data, unprotected.
-
-## Remarks
-Returns an unprotected copy of the data.
+An unprotected copy of the data.
