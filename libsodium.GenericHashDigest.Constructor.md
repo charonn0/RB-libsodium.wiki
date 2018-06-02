@@ -22,7 +22,7 @@
 |Salt|MemoryBlock|Optional. A [random salt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.RandomSalt) for the key derivation algorithm.|
 |Type|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. The type of hash (Default is BLAKE2b)|
 
-#### `Constructor(MemoryBlock, UInt32)`
+#### `Constructor(UInt32, MemoryBlock)`
 |Name|Type|Comment|
 |----|----|-------|
 |HashSize|UInt32|The size of the hash output, in bytes.|
