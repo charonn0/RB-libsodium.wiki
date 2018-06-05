@@ -15,7 +15,7 @@
 The shared secret data.
 
 ## Remarks
-Computes a shared secret (NOT a key) given a `SenderPrivateKey` and `RecipientPublicKey`. 
+Computes a shared secret (_**NOT** a key_) given a `SenderPrivateKey` and `RecipientPublicKey`. 
 
 The return value represents the X coordinate of a point on the curve. As a result, the number of possible keys is limited to the group size (≈2^252), and the key distribution is not uniform. 
 
