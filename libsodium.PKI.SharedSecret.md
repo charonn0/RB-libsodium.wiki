@@ -12,10 +12,13 @@ To derive a shared key pass the public key of one user and the private key of th
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.Constructor)
+* [Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.Export)
 * [Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.Value)
 
 ## Shared methods
 * [DeriveSharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.DeriveSharedSecret)
+* [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.Import)
+* [RandomNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.RandomNonce)
 
 ## See also
 * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) class
