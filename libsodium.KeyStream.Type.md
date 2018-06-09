@@ -2,11 +2,11 @@
 
 ## Method Signature
 ```vbnet
- Function Type() As libsodium.KeyStream.StreamType
+ Function Type() As libsodium.StreamType
  ```
 
 ## Return value
-A member of the [StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.StreamType) enum.
+A member of the [StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StreamType) enum.
 
 ## Remarks
 Returns the cipher being used to generate the key stream.
