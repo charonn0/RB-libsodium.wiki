@@ -41,6 +41,7 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 * [HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)
 * [ProtectionLevel](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ProtectionLevel)
 * [ResourceLimits](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ResourceLimits)
+* [StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StreamType)
 
 ## Modules
 * [PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI)
