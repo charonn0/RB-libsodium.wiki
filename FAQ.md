@@ -6,7 +6,7 @@
 * [Style guide](https://github.com/charonn0/RB-libsodium/wiki/FAQ#style-guide)
 
 ## How does this project compare to the alternatives?
-Recent editions of Xojo, and several third party plugins, provide basic cryptographic functions based mainly on RSA. libsodium provides comparable functionality using eliptic curves ("ECC"). RSA is more widely compatible with other crypto tools, but ECC is more modern and efficient. You can refer to [this feature-comparison](https://github.com/charonn0/RB-libsodium/wiki/Alternatives) to help you decide which one is most appropriate for your project.
+Recent editions of Xojo, and several third party plugins, provide basic cryptographic functions based mainly on RSA. libsodium provides comparable functionality using elliptic curves ("ECC"). RSA is more widely compatible with other crypto tools, but ECC is more modern and efficient. 
 
 ## I just got here, where do I start?
 Refer to the [examples section](https://github.com/charonn0/RB-libsodium/wiki#examples) for some demonstrations of this library.
