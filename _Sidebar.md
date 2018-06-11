@@ -13,3 +13,6 @@
   * [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)
   * [SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock)
   * [SodiumException](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SodiumException)
+----
+* [FAQ](https://github.com/charonn0/RB-libsodium/wiki/FAQ)
+* [Examples](https://github.com/charonn0/RB-libsodium/wiki#examples)
