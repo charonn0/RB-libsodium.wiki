@@ -14,7 +14,7 @@
 |SignedMessage|MemoryBlock|The data to be verified.|
 |SignerPublicKey|MemoryBlock|The public half of the signer's key pair.|
 
-#### `VerifyData(MemoryBlock, ForeignKey, DetatchedSignature As MemoryBlock) As Boolean`
+#### `VerifyData(MemoryBlock, ForeignKey, MemoryBlock) As Boolean`
 |Name|Type|Comment|
 |----|----|-------|
 |SignedMessage|MemoryBlock|The data to be verified.|
