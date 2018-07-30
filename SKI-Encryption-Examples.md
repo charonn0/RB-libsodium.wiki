@@ -10,7 +10,7 @@ libsodium offers facilities to encrypt and decrypt data using a pre-shared secre
 ### Generate a new key from a password (PBKDF2)
 Use the same password, salt, and resource limits to generate the same key
 ```vbnet
-  Dim passwd As New libsodium.Password("seekritpassword")
+  Dim passwd As libsodium.Password = "seekritpassword"
   Dim key As New libsodium.SKI.SecretKey(passwd, passwd.RandomSalt, libsodium.ResourceLimits.Interactive)
 ```
 
