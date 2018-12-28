@@ -8,6 +8,7 @@
     * [SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI)
         * [KeyContainer](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer)
         * [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey)
+        * [SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream)
   * [GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest)
   * [KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream)
   * [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)
