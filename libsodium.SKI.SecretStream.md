@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class uses the XChaCha20 cipher to encrypt or decrypt a series of messages with a secret key, and compute or validate a Poly1305 message authentication for each message, possibly with additional data (AEAD). Encryption, decryption, and MAC generation/validation use the same key, so it must be kept secret at all times.
+This class uses the XChaCha20 cipher to encrypt or decrypt a series of messages with a secret key, and compute or validate a Poly1305 message authentication code for each message, possibly with additional data (AEAD). Encryption, decryption, and MAC generation/validation use the same key, so it must be kept secret at all times.
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Close)
