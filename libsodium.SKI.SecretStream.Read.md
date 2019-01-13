@@ -11,7 +11,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Count|Integer|The number of encrypted bytes to read.|
-|Encoding|TextEncoding|Optional. If `True`, the encoding of the decrypted data.|
+|Encoding|TextEncoding|Optional. If specified, the encoding of the decrypted data.|
 
 ### `Read(Integer, MemoryBlock) As String`
 |Name|Type|Comment|
