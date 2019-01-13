@@ -12,7 +12,7 @@
 |----|----|-------|
 |Text|String|The data to be encrypted.|
 
-### `Write(String)`
+### `Write(String, MemoryBlock)`
 |Name|Type|Comment|
 |----|----|-------|
 |Text|String|The data to be encrypted.|
