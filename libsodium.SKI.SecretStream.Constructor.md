@@ -14,6 +14,6 @@
 
 ## Remarks
 Constructs an in-memory `SecretStream`. If the `Buffer` size is zero then an encryption stream is created, otherwise a decryption stream is
-created. Decryption requires the [original decryption header](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.ExportyDecryptionHeader) used to encrypt the stream.
+created. Decryption requires the [original decryption header](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.ExportDecryptionHeader) used to encrypt the stream.
 
 If libsodium is not available at runtime, a `PlatformNotSupportedException` will be raised.

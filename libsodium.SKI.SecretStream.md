@@ -14,7 +14,7 @@ This class uses the XChaCha20 cipher to encrypt or decrypt a series of messages 
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Constructor)
 * [DecryptionHeader](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.DecryptionHeader)
 * [EOF](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.EOF)
-* [ExportyDecryptionHeader](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.ExportyDecryptionHeader)
+* [ExportDecryptionHeader](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.ExportDecryptionHeader)
 * [Flush](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Flush)
 * [IsReadable](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.IsReadable)
 * [IsWriteable](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.IsWriteable)
