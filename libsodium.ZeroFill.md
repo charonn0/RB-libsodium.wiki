@@ -2,7 +2,7 @@
 
 ## Method Signatures
 ```vbnet
- Sub ZeroFill(Extends mb As MemoryBlock, Offset As Int32 = 0, Length As Int32 = - 1)
+ Sub ZeroFill(Extends mb As MemoryBlock, Offset As Int32 = 0, Length As Int32 = -1)
 ```
 
 ## Parameters
