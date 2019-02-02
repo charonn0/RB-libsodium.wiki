@@ -14,7 +14,7 @@
 An unpredictable unsigned 32-bit integer.
 
 ## Remarks
-Generates a unpredicatable UInt32. If `Upperbound` is specified then the return value is in the range `0`-`Upperbound` (exclusive) with a "best effort" guarantee of a uniform distribution.
+Generates an unpredictable UInt32. If `Upperbound` is specified then the return value is in the range `0`-`Upperbound` (exclusive) with a "best effort" guarantee of a uniform distribution.
 
 ## See also
 * [RandomBytes](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomBytes)
