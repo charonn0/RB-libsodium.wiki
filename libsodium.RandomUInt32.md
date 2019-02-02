@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Upperbound|UInt32|Optional. The maximum value of the returned number|
+|Upperbound|UInt32|Optional. The maximum allowed value of the returned number|
 
 ## Return value
 An unpredictable unsigned 32-bit integer.
