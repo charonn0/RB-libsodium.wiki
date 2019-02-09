@@ -29,3 +29,11 @@ libsodium does not report error codes(!) These codes are defined by the binding:
 * `ERR_OPSLIMIT`: The OpsLimit parameter must be greater-than or equal-to 3.
 * `ERR_OUT_OF_RANGE`: A parameter is invalid because it is outside the expected range.
 * `ERR_CONVERSION_FAILED`: The requested key-type conversion failed.
+* `ERR_IMPORT_PASSWORD`: The given password does not decrypt this exported key.
+* `ERR_IMPORT_ENCRYPTED`: This exported key is password protected but no password was provided.
+* `ERR_WRONG_HALF`: The ForeignKey class may not be used with the secret half of keypairs.
+* `ERR_OUT_OF_BOUNDS`: The requested operation failed because it would have exceeded an allocation boundary.
+* `ERR_SIZE_REQUIRED`: The requested operation cannot be performed on MemoryBlocks of unknown size.
+* `ERR_KEYTYPE_MISMATCH`: The specified key is of a type that is not intended for the requested operation.
+* `ERR_PARAMETER_CONFLICT`: One or more parameters are mutually contradictory.
+* `ERR_IMPORT_INVALID`: The data do not conform to the export format.
