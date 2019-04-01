@@ -18,4 +18,4 @@ This class contains a key pair (encryption or signing), the private half of whic
 
 ## See also
 * [libsodium.PKI.EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) class
-* [libsodium.PKI.SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) method
+* [libsodium.PKI.SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) class.
