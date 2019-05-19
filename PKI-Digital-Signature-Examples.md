@@ -31,7 +31,7 @@ Use the same password, salt, and resource limits to generate the same key
 
 ### Verify data
 ```vbnet
-  Dim theirkey As New libsodium.PKI.ForeignKey(libsodium.PKI.EncryptionKey.Generate) ' random for example
+  Dim theirkey As New libsodium.PKI.ForeignKey(libsodium.PKI.SigningKey.Generate) ' random for example
   Dim SignedData As MemoryBlock ' the signed message, assume valid for example
   Dim msg As MemoryBlock = libsodium.PKI.VerifyData(SignedData, theirkey)
 ```
