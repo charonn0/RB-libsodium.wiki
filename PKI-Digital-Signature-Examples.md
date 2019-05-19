@@ -14,7 +14,7 @@ Use the same seed to generate the same key
   key = key.Generate(key.RandomSeed)
 ```
 
-### Generate a new encryption key from a password (PBKDF2)
+### Generate a new signing key from a password (PBKDF2)
 Use the same password, salt, and resource limits to generate the same key
 ```vbnet
   Dim passwd As New libsodium.Password("seekritpassword")
