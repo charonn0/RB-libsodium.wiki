@@ -6,4 +6,4 @@
 ```
 
 ## Return value
-An instance of [KeyContainer](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer) containing a secret key, or `Nil` on error. 
+An unpredictable key that is suitable to be used with a `SecretStream`, or `Nil` on error. 
