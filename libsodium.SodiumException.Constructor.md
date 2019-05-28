@@ -35,5 +35,5 @@ libsodium does not report error codes(!) These codes are defined by the binding:
 * `ERR_OUT_OF_BOUNDS`: The requested operation failed because it would have exceeded an allocation boundary.
 * `ERR_SIZE_REQUIRED`: The requested operation cannot be performed on MemoryBlocks of unknown size.
 * `ERR_KEYTYPE_MISMATCH`: The specified key is of a type that is not intended for the requested operation.
-* `ERR_PARAMETER_CONFLICT`: One or more parameters are mutually contradictory.
+* `ERR_PARAMETER_CONFLICT`: Two or more parameters are mutually contradictory.
 * `ERR_IMPORT_INVALID`: The data do not conform to the export format.
