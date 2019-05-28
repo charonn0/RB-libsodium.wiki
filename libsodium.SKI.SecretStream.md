@@ -9,6 +9,50 @@
 ## Remarks
 This class uses the XChaCha20 cipher to encrypt or decrypt a series of messages with a secret key, and uses the Poly1305 message authentication scheme to authenticate the messages and (optionally) associated unencrypted data (i.e. [AEAD](https://en.wikipedia.org/wiki/Authenticated_encryption)). Encryption, decryption, and authentication use the same key, so it must be kept secret at all times.
 
+When reading (decrypting) messages you must read exactly one message at a time.
+
+## Example
+This example encrypts a file as a sequence of 64KB-sized messages, and saves the decryption header to another file. 
+
+```vbnet
+  Dim mykey As libsodium.SKI.SecretKey
+  mykey = mykey.Generate ' random key for example
+  
+  Dim src As FolderItem = GetOpenFolderItem("")
+  Dim state As FolderItem = src.Parent.Child(src.Name + ".state")
+  Dim dst As FolderItem = src.Parent.Child(src.Name + ".crypt")
+  
+  Dim bsin As BinaryStream = BinaryStream.Open(src)
+  Dim bsout As BinaryStream = BinaryStream.Create(dst)
+  Dim stream As libsodium.SKI.SecretStream = libsodium.SKI.SecretStream.Create(mykey, bsout)
+  
+  Do Until bsin.EOF
+    stream.Write(bsin.Read(1024 * 64))
+  Loop
+  
+  Call stream.ExportDecryptionHeader(state)
+  stream.Close
+  bsin.Close
+  bsout.Close
+```
+
+This example decrypts a file as a sequence of 64KB-sized messages.
+
+```vbnet
+  ' continuing from above
+  bsin = BinaryStream.Open(dst)
+  bsout = BinaryStream.Create(src.Parent.Child(src.Name + ".decrypted"))
+  stream = libsodium.SKI.SecretStream.Open(mykey, bsin, state)
+  
+  Do Until stream.EOF Or stream.ReadError
+    bsout.Write(stream.Read(1024 * 64))
+  Loop
+  
+  stream.Close
+  bsout.Close
+  bsin.Close
+```
+
 ## Methods
 * [Close](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Close)
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Constructor)
