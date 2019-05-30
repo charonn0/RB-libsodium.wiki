@@ -19,6 +19,15 @@ This class is **not suitable** for password hashing or password-based key deriva
 * [Reset](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest.Reset)
 * [Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest.Value)
 
+## Example
+This example computes the SHA512 hash of the string `Hello, world!`.
+```vbnet
+  Dim digest As New libsodium.GenericHashDigest(libsodium.HashType.SHA512)
+  digest.Process("Hello, ")
+  digest.Process("world!")
+  Dim hash As String = digest.Value
+```
+
 ## Shared methods
 * [RandomKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest.RandomKey)
 
