@@ -12,14 +12,14 @@
 |Name|Type|Comment|
 |----|----|-------|
 |SaveTo|FolderItem|The file to export the key to.|
-|Passwd|libsodium.Password|Optional. The password with which to encrypt the key before exporting.|
+|Passwd|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|Optional. The password with which to encrypt the key before exporting.|
 |Overwrite|Boolean|Optional. If `True`, existing files are overwritten.|
 
 #### `Export(libsodium.Password) As MemoryBlock`
 
 |Name|Type|Comment|
 |----|----|-------|
-|Passwd|libsodium.Password|Optional. The password with which to encrypt the key before exporting.|
+|Passwd|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|Optional. The password with which to encrypt the key before exporting.|
 
 ## Remarks
 Exports the `ForeignKey` in a format that is understood by [ForeignKey.Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Import).
