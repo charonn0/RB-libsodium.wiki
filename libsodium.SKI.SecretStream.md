@@ -9,10 +9,10 @@
 ## Remarks
 This class uses the XChaCha20 cipher to encrypt or decrypt a series of messages with a secret key, and uses the Poly1305 message authentication scheme to authenticate the messages and (optionally) associated unencrypted data (i.e. [AEAD](https://en.wikipedia.org/wiki/Authenticated_encryption)). Encryption, decryption, and authentication use the same key, so it must be kept secret at all times.
 
-When reading (decrypting) messages you must read exactly one message at a time.
+Encryption is done in blocks. When calling the `Read(Integer, TextEncoding)` and `Write(String)` methods the stream is buffered to allow arbitrary read/write requests. The other `Read` and `Write` methods perform authenticated encryption with associated data (AEAD) without buffering, meaning you must read/write exactly one block at a time.
 
 ## Example
-This example encrypts a file as a sequence of 64KB-sized messages, and saves the decryption header to another file. 
+This example encrypts a file and saves the decryption header to another file:
 
 ```vbnet
   Dim mykey As libsodium.SKI.SecretKey
@@ -36,7 +36,7 @@ This example encrypts a file as a sequence of 64KB-sized messages, and saves the
   bsout.Close
 ```
 
-This example decrypts a file as a sequence of 64KB-sized messages.
+This example decrypts the file from the previous example:
 
 ```vbnet
   ' continuing from above
@@ -67,6 +67,9 @@ This example decrypts a file as a sequence of 64KB-sized messages.
 * [Rekey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Rekey)
 * [Write](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Write)
 * [WriteError](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.WriteError)
+
+## Properties
+* [BlockSize As Int32](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.BlockSize)
 
 ## Shared methods
 * [Create](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Create)
