@@ -56,7 +56,6 @@ This example decrypts the file from the previous example:
 ## Methods
 * [Close](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Close)
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Constructor)
-* [DecryptionHeader](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.DecryptionHeader)
 * [EOF](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.EOF)
 * [ExportDecryptionHeader](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.ExportDecryptionHeader)
 * [Flush](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Flush)
@@ -70,6 +69,7 @@ This example decrypts the file from the previous example:
 
 ## Properties
 * [BlockSize As Int32](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.BlockSize)
+* [DecryptionHeader As MemoryBlock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.DecryptionHeader)
 
 ## Shared methods
 * [Create](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Create)
