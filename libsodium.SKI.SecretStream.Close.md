@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Closes the stream and releases all resources.
+Closes the stream and releases all resources. If there are any bytes remaining in the write buffer then they are padded to fill a full block and written to the stream with the `TAG_FINAL` tag.
