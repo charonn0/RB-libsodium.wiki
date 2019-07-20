@@ -27,6 +27,7 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 * [GenericHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHash)
 * [IncrementNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.IncrementNonce)
 * [IsAvailable](https://github.com/charonn0/RB-libsodium/wiki/libsodium.IsAvailable)
+* [PadData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PadData)
 * [RandomBytes](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomBytes)
 * [RandomUInt32](https://github.com/charonn0/RB-libsodium/wiki/libsodium.RandomUInt32)
 * [Scrypt](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Scrypt)
@@ -35,6 +36,7 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 * [SHA512](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SHA512)
 * [ShortHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ShortHash)
 * [StrComp](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StrComp)
+* [UnpadData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.UnpadData)
 * [ZeroFill](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ZeroFill)
 
 ## Enumerations
