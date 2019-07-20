@@ -32,8 +32,8 @@ This example encrypts a file and saves the decryption header to another file:
   
   Call stream.ExportDecryptionHeader(state)
   stream.Close
-  bsin.Close
   bsout.Close
+  bsin.Close
 ```
 
 This example decrypts the file from the previous example:
