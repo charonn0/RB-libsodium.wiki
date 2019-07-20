@@ -2,8 +2,8 @@
 
 ## Property declaration
 ```vbnet
- Dim BlockSize As Int32
+ Dim BlockSize As Int32 = &hFFFF
 ```
 
 ## Remarks
-Returns the size of the blocks that are written/read when using the buffered write/read methods.
+Gets and sets the size of the blocks that are written/read when using the buffered write/read methods. The same block size must be used for both encryption and decryption.
