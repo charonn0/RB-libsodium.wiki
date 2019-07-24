@@ -24,7 +24,8 @@ This example encrypts a file and saves the decryption header to another file:
   
   Dim bsin As BinaryStream = BinaryStream.Open(src)
   Dim bsout As BinaryStream = BinaryStream.Create(dst)
-  Dim stream As libsodium.SKI.SecretStream = libsodium.SKI.SecretStream.Create(mykey, bsout)
+  Dim stream As libsodium.SKI.SecretStream
+  stream = stream.Create(mykey, bsout)
   
   Do Until bsin.EOF
     stream.Write(bsin.Read(1024 * 64))
@@ -42,7 +43,7 @@ This example decrypts the file from the previous example:
   ' continuing from above
   bsin = BinaryStream.Open(dst)
   bsout = BinaryStream.Create(src.Parent.Child(src.Name + ".decrypted"))
-  stream = libsodium.SKI.SecretStream.Open(mykey, bsin, state)
+  stream = stream.Open(mykey, bsin, state)
   
   Do Until stream.EOF Or stream.ReadError
     bsout.Write(stream.Read(1024 * 64))
