@@ -16,7 +16,7 @@
 The hash value, or `Nil` on error.
 
 ## Remarks
-Generates a BLAKE2b digest of the InputData, optionally using the specified key. `HashSize` must be `>=32` and `<=64` bytes; the default is 64 bytes.
+Generates a BLAKE2b digest of the InputData, optionally using the specified key. The `Key` is typically a [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey) or [SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret). `HashSize` must be `>=32` and `<=64` bytes; the default is 64 bytes.
 
 ## See also
 * [GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest)
