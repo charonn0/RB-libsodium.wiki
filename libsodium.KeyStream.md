@@ -20,7 +20,7 @@ Note that the length is not hidden. Note also that it is the caller's responsibi
 libsodium does not make any promises regarding the resistance of the derived keys to "related-key attacks." It is the caller's responsibility to use proper key-derivation functions; all of this class's public Constructor methods derive proper keys.
 
 ### Cipher selection
-The XSalsa20 cipher is used by default. To use a different cipher (Salsa20, ChaCha20, or XChaCha20) specify the desired [StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.StreamType) to the `Constructor`.
+The XSalsa20 cipher is used by default. To use a different cipher (Salsa20, ChaCha20, or XChaCha20) specify the desired [StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StreamType) to the `Constructor`.
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Constructor)
