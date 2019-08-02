@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).EncodeHex
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function EncodeHex(BinaryData As MemoryBlock, ToUppercase As Boolean = True) As MemoryBlock
 ```
 

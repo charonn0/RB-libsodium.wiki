@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).Long
 
 ## Method Signatures
-```vbnet
+```xojo
  Function Long(Offset As ULong) As Long
  Sub Long(Offset As ULong, Assigns NewLong As Long)
 ```

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).VerifyMAC
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function VerifyMAC(MAC As MemoryBlock, Message As MemoryBlock, Key As libsodium.SKI.SecretKey) As Boolean
 ```
 

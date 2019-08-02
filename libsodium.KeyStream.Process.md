@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream).Process
 
 ## Method Signature
-```vbnet
+```xojo
  Function Process(Data As MemoryBlock, Nonce As MemoryBlock) As MemoryBlock
 ```
 

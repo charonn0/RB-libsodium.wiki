@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).SHA512
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function SHA512(InputData As MemoryBlock) As String
 ```
 

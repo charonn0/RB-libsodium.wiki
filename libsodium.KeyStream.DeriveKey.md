@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream).DeriveKey
 
 ## Method Signature
-```vbnet
+```xojo
  Function DeriveKey(Size As Int32, Optional Nonce As MemoryBlock) As MemoryBlock
 ```
 

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).ColorValue
 
 ## Method Signatures
-```vbnet
+```xojo
  Function ColorValue(Offset As UInt64) As Color
  Sub ColorValue(Offset As UInt64, Assigns NewColor As Color)
 ```

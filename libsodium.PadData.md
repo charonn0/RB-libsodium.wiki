@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).PadData
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Sub PadData(ByRef Data As MemoryBlock, BlockSize As UInt32)
 ```
 

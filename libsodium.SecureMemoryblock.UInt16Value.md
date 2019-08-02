@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).UInt16Value
 
 ## Method Signatures
-```vbnet
+```xojo
  Function UInt16Value(Offset As UInt64) As UInt16
  Sub UInt16Value(Offset As UInt64, Assigns NewUInt16 As UInt16)
 ```

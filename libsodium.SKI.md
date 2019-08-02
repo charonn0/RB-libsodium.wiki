@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).SKI
 
 ## Module declaration
-```vbnet
+```xojo
  Protected Module SKI
 ```
 

@@ -3,7 +3,7 @@ libsodium provides general purpose hashing using keyed or unkeyed BLAKE2b/SHA256
 
 ### BLAKE2b
 This example hashes a file using un-keyed BLAKE2b:
-```vbnet
+```xojo
   Dim f As FolderItem = GetOpenFolderItem("")
   Dim bs As BinaryStream = BinaryStream.Open(f)
   Dim h As New libsodium.GenericHashDigest()
@@ -15,7 +15,7 @@ This example hashes a file using un-keyed BLAKE2b:
 
 ### SHA512
 This example hashes a file using SHA512:
-```vbnet
+```xojo
   Dim f As FolderItem = GetOpenFolderItem("")
   Dim bs As BinaryStream = BinaryStream.Open(f)
   Dim h As New libsodium.GenericHashDigest(libsodium.HashType.SHA512)
@@ -27,7 +27,7 @@ This example hashes a file using SHA512:
 
 ### SHA256
 This example hashes a file using SHA256:
-```vbnet
+```xojo
   Dim f As FolderItem = GetOpenFolderItem("")
   Dim bs As BinaryStream = BinaryStream.Open(f)
   Dim h As New libsodium.GenericHashDigest(libsodium.HashType.SHA256)

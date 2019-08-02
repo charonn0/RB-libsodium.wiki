@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).KeyContainer
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class KeyContainer
 ```
 

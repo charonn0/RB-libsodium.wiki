@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).GenericHashDigest
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class GenericHashDigest
 ```
 
@@ -21,7 +21,7 @@ This class is **not suitable** for password hashing or password-based key deriva
 
 ## Example
 This example computes the SHA512 hash of the string `Hello, world!`.
-```vbnet
+```xojo
   Dim digest As New libsodium.GenericHashDigest(libsodium.HashType.SHA512)
   digest.Process("Hello, ")
   digest.Process("world!")

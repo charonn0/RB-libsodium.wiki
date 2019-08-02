@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).HashType
 
 ## Enumeration
-```vbnet
+```xojo
  Protected Enum HashType
      Generic
      SHA256

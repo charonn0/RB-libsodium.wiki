@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).SharedSecret
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class SharedSecret
 ```
 

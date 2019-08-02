@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey).Generate
 
 ## Method Signature
-```vbnet
+```xojo
  Shared Function Generate(Optional SeedData As MemoryBlock) As libsodium.PKI.EncryptionKey
 ```
 

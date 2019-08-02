@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest).Process
 
 ## Method Signature
-```vbnet
+```xojo
  Sub Process(NewData As MemoryBlock)
 ```
 

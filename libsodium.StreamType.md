@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).StreamType
 
 ## Enumeration
-```vbnet
+```xojo
  Protected Enum StreamType
      ChaCha20
      XChaCha20

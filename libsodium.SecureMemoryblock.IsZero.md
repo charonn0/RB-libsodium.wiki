@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).IsZero
 
 ## Method Signatures
-```vbnet
+```xojo
  Function IsZero(Offset As Int32 = 0, Length As Int32 = -1) As Boolean
 ```
 

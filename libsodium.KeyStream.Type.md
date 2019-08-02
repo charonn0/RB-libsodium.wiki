@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream).Type
 
 ## Method Signature
-```vbnet
+```xojo
  Function Type() As libsodium.StreamType
  ```
 

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[KeyPair](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair).Constructor
 
 ## Method Signature
-```vbnet
+```xojo
 Protected Sub Constructor(PrivateKeyData As MemoryBlock, PublicKeyData As MemoryBlock)
 ```
 

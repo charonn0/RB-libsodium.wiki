@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).ScryptVerify
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function ScryptVerify(InputData As MemoryBlock, HashValue As MemoryBlock) As Boolean
 ```
 

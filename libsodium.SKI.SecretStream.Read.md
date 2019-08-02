@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).[SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream).Read
 
 ## Method Signatures
-```vbnet
+```xojo
  Function Read(Count As Integer, encoding As TextEncoding = Nil) As String Implements Readable.Read
  Function Read(Count As Integer, AdditionalData As MemoryBlock) As String
 ```

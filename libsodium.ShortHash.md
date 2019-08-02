@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).ShortHash
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function ShortHash(InputData As MemoryBlock, Key As MemoryBlock) As UInt64
 ```
 

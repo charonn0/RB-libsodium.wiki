@@ -5,7 +5,7 @@
 
 ## Example
 This example generates and validates a password hash that is suitable to be stored in a database ([more examples](https://github.com/charonn0/RB-libsodium/wiki#examples)):
-```vbnet
+```xojo
   Dim pw As libsodium.Password = "seekrit"
   Dim hash As String = pw.GenerateHash()
   If Not pw.VerifyHash(hash) Then MsgBox("Bad password!")

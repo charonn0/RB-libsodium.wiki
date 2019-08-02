@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password).Operator_Compare
 
 ## Method Signatures
-```vbnet
+```xojo
  Function Operator_Compare(OtherPassword As libsodium.Password) As Int32
  Function Operator_Compare(OtherPassword As String) As Int32
 ```

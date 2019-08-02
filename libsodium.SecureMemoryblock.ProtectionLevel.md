@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).ProtectionLevel
 
 ## Property declaration
-```vbnet
+```xojo
  Dim ProtectionLevel As libsodium.ProtectionLevel
 ```
 

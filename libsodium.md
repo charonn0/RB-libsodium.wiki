@@ -1,7 +1,7 @@
 # libsodium
 
 ## Module declaration
-```vbnet
+```xojo
  Module libsodium
 ```
 

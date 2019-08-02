@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[KeyPair](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair).Operator_Compare
 
 ## Method Signature
-```vbnet
+```xojo
 Function Operator_Compare(OtherKey As libsodium.PKI.KeyPair) As Int32
 ```
 

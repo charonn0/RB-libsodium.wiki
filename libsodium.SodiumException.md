@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).SodiumException
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class SodiumException
  Inherits RuntimeException
 ```

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).SecretStream
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class SecretStream
  Implements Readable,Writeable
 ```
@@ -14,7 +14,7 @@ Encryption is done in blocks. When calling the `Read(Integer, TextEncoding)` and
 ## Example
 This example encrypts a file and saves the decryption header to another file:
 
-```vbnet
+```xojo
   Dim mykey As libsodium.SKI.SecretKey
   mykey = mykey.Generate ' random key for example
   
@@ -39,7 +39,7 @@ This example encrypts a file and saves the decryption header to another file:
 
 This example decrypts the file from the previous example:
 
-```vbnet
+```xojo
   ' continuing from above
   bsin = BinaryStream.Open(dst)
   bsout = BinaryStream.Create(src.Parent.Child(src.Name + ".decrypted"))

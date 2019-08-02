@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).WString
 
 ## Method Signatures
-```vbnet
+```xojo
  Function WString(Offset As UInt64) As WString
  Sub WString(Offset As UInt64, Assigns NewString As WString)
 ```

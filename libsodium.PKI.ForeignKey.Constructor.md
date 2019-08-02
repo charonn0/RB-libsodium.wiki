@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey).Constructor
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Constructor(FromKey As libsodium.PKI.EncryptionKey)
  Sub Constructor(FromKey As libsodium.PKI.SigningKey)
 ```

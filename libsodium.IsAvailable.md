@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).IsAvailable
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function IsAvailable() As Boolean
 ```
 

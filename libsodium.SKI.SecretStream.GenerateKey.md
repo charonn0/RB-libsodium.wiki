@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).[SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream).GenerateKey
 
 ## Method Signature
-```vbnet
+```xojo
  Shared Function GenerateKey() As libsodium.SKI.KeyContainer
 ```
 

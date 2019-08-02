@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).DoubleValue
 
 ## Method Signatures
-```vbnet
+```xojo
  Function DoubleValue(Offset As UInt64) As Double
  Sub DoubleValue(Offset As UInt64, Assigns NewDouble As Double)
 ```

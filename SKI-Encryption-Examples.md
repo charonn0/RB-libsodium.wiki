@@ -2,20 +2,20 @@
 libsodium offers facilities to encrypt and decrypt data using a pre-shared secret key. Both users must already posses the secret key, or it must be negotiated somehow. 
 
 ### Generate a new random key
-```vbnet
+```xojo
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate()
 ```
 
 ### Generate a new key from a password (PBKDF2)
 Use the same password, salt, and resource limits to generate the same key
-```vbnet
+```xojo
   Dim passwd As libsodium.Password = "seekritpassword"
   Dim key As New libsodium.SKI.SecretKey(passwd, passwd.RandomSalt, libsodium.ResourceLimits.Interactive)
 ```
 
 ### Encrypt data
-```vbnet
+```xojo
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate() ' random key for example
   Dim nonce As MemoryBlock = key.RandomNonce ' must be stored/sent with the message
@@ -23,7 +23,7 @@ Use the same password, salt, and resource limits to generate the same key
 ```
 
 ### Decrypt data
-```vbnet
+```xojo
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate() ' random key for example
   Dim EncryptedData As MemoryBlock ' the encrypted message, assume valid for example
@@ -32,7 +32,7 @@ Use the same password, salt, and resource limits to generate the same key
 ```
 
 ### Generate and validate a message authentication code
-```vbnet
+```xojo
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate() ' random key for example
   Dim msg As MemoryBlock = "Hello, world!"

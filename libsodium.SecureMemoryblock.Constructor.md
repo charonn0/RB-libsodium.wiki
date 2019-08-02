@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).Constructor
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Constructor(RealMB As Ptr, RealSize As UInt64)
  Sub Constructor(Size As UInt64)
 ```
