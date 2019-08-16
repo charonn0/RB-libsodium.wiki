@@ -18,3 +18,9 @@ libsodium offers guarded heap allocations and facilities to limit access to page
   mb.CString(0) = "Hello, world!"
   MsgBox(mb.CString(0)) ' read data
 ```
+
+### Change the protection of secure memory
+```xojo
+  Dim mb As New libsodium.SecureMemoryBlock(64) ' allocate 64 bytes
+  mb.ProtectionLevel = libsodium.ProtectionLevel.ReadOnly
+```
