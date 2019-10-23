@@ -12,13 +12,13 @@
 |Name|Type|Comment|
 |----|----|-------|
 |SignedMessage|MemoryBlock|The data to be verified.|
-|SignerPublicKey|MemoryBlock|The public half of the signer's key pair.|
+|SignerPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the signer's key pair.|
 
 #### `VerifyData(MemoryBlock, ForeignKey, MemoryBlock) As Boolean`
 |Name|Type|Comment|
 |----|----|-------|
 |SignedMessage|MemoryBlock|The data to be verified.|
-|SignerPublicKey|MemoryBlock|The public half of the signer's key pair.|
+|SignerPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the signer's key pair.|
 |DetachedSignature|MemoryBlock|The detached signature.|
 
 ## Return value
