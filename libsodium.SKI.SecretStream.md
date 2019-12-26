@@ -11,6 +11,8 @@ This class uses the XChaCha20 cipher to encrypt or decrypt a series of messages 
 
 Encryption is done in blocks. When calling the `Read(Integer, TextEncoding)` and `Write(String)` methods the stream is buffered to allow arbitrary read/write requests. The other `Read` and `Write` methods perform authenticated encryption with associated data (AEAD) without buffering, meaning you must read/write exactly one block at a time.
 
+The encryption is symmetric and so uses a secret key. This can either be a [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey) if the data will be decrypted by the same user that encrypted it, or a [SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret) derived from the sender's private key and the recipient's public key.
+
 ## Example
 This example encrypts a file and saves the decryption header to another file:
 
