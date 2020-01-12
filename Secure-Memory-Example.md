@@ -3,18 +3,18 @@ libsodium offers guarded heap allocations and facilities to limit access to page
 
 ### Allocate secure memory
 ```xojo
-  Dim mb As New SecureMemoryBlock(64) ' allocate 64 bytes
+  Dim mb As New libsodium.SecureMemoryBlock(64) ' allocate 64 bytes
 ```
 
 ### Modify secure memory
 ```xojo
-  Dim mb As New SecureMemoryBlock(64) ' allocate 64 bytes
+  Dim mb As New libsodium.SecureMemoryBlock(64) ' allocate 64 bytes
   mb.CString(0) = "Hello, world!"
 ```
 
 ### Read secure memory
 ```xojo
-  Dim mb As New SecureMemoryBlock(64) ' allocate 64 bytes
+  Dim mb As New libsodium.SecureMemoryBlock(64) ' allocate 64 bytes
   mb.CString(0) = "Hello, world!"
   MsgBox(mb.CString(0)) ' read data
 ```
