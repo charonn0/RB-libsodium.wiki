@@ -8,7 +8,7 @@
 ## Remarks
 This class contains a curve25519 key pair for use with authenticated public key encryption. 
 
-To generate a brand new key pair use the Generate() shared method, optionally passing in some seed data.
+To generate a brand new key pair use the [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Generate) shared method, optionally passing in some seed data.
 
 To derive a key pair from a [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) use the [Constructor(Password)](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Constructor) method.
 
