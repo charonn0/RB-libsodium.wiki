@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-###`Operator_Compare(SecureMemoryBlock)`
+### `Operator_Compare(SecureMemoryBlock)`
 |Name|Type|Comment|
 |----|----|-------|
 |OtherMB|`SecureMemoryBlock`|The data to compare to `Self`.|
 
-###`Operator_Compare(String)`
+### `Operator_Compare(String)`
 |Name|Type|Comment|
 |----|----|-------|
 |OtherMB|`String`|The data to compare to `Self`.|
