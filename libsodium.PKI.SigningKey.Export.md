@@ -27,7 +27,6 @@ The exported key pair.
 Returns `True` if the operation succeeded.
 
 ## Remarks
-Caution: This method exports the _private_ key. Use [ForeignKey.Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Export) to export the _public_ key.
-
-***
 This method exports the private half of the `SigningKey` in a format that is understood by [SigningKey.Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey.Import). Pass a [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) to encrypt the key before exporting.
+
+The exported key includes only the private half of the key pair. To export the public half (i.e. share it publicly) create an instance of [ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey) from your `SigningKey`, and [export the ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Export).
