@@ -7,18 +7,11 @@
 ```
 
 ## Parameters
-### `Import(FolderItem, Password) As SigningKey`
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|ExportedKey|FolderItem|An exported SigningKey|
-|Passwd|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|Optional. If specified, the password needed to decrypt the exported key.|
-
-
-### `Import(MemoryBlock, Password) As SigningKey`
-|Name|Type|Comment|
-|----|----|-------|
-|ExportedKey|MemoryBlock|An exported SigningKey|
-|Passwd|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|Optional. If specified, the password needed to decrypt the exported key.|
+|ExportedKey|MemoryBlock or FolderItem|An exported SigningKey|
+|Passwd|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|Optional. The password used to encrypt the exported key|
 
 ## Return value
 An instance of [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) containing the imported key pair, or `Nil` on error.
