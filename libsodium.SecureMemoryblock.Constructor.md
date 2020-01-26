@@ -16,7 +16,7 @@
 ### `Constructor(UInt32)`
 |Name|Type|Comment|
 |----|----|-------|
-|Size|`UInt64`|The size of the new memory block to be allocated.|
+|Size|`UInt32`|The size of the new memory block to be allocated.|
 
 
 ## Remarks
