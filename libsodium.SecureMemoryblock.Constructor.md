@@ -13,7 +13,7 @@
 |RealMB|`Ptr`|A pointer to some memory to be managed by the SecureMemoryBlock.|
 |RealSize|`UInt64`|The size of the memory block pointed to by `RealMB`.|
 
-### `Constructor(UInt64)`
+### `Constructor(UInt32)`
 |Name|Type|Comment|
 |----|----|-------|
 |Size|`UInt64`|The size of the new memory block to be allocated.|
