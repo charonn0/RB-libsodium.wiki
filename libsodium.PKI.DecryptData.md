@@ -33,6 +33,6 @@ If the `CipherText` is authentic and can be decrypted with the specified key(s) 
 If the `CipherText` is encoded using the text-based export format then you may pass `Nil` as the `Nonce` parameter to use the nonce value encoded in the `CipherText`.
 
 ## See also
-* [PKI decryption example](https://github.com/charonn0/RB-libsodium/wiki/PKI-Encryption-Examples#decrypt-data)
+* [Public key decryption example](https://github.com/charonn0/RB-libsodium/wiki/PKI-Encryption-Examples#decrypt-data)
 * [EncryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptData)
 * [Authenticated encryption](https://download.libsodium.org/doc/public-key_cryptography/authenticated_encryption.html) in the libsodium documentation.
