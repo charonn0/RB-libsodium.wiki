@@ -21,5 +21,6 @@ Decrypts the `CipherText` using the XSalsa20 stream cipher with a secret key and
 If the `CipherText` is encoded using the text-based export format then you may pass `Nil` as the `Nonce` parameter to use the nonce value encoded in the `CipherText`.
 
 ## See also
+* [Secret key decryption example](https://github.com/charonn0/RB-libsodium/wiki/SKI-Encryption-Examples#decrypt-data)
 * [EncryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.EncryptData)
 * [Authenticated encryption](https://download.libsodium.org/doc/secret-key_cryptography/authenticated_encryption.html) in the libsodium documentation.
