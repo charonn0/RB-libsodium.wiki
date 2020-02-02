@@ -33,6 +33,6 @@ Encrypts the `ClearText` using the XSalsa20 stream cipher with a shared key and 
 If `Exportable=True` then the return value is the encrypted message and its nonce encoded in a plain text format. Both the raw binary and plain text format are understood by the `DecryptData` method.
 
 ## See also
-* [PKI Encryption example](https://github.com/charonn0/RB-libsodium/wiki/PKI-Encryption-Examples#encrypt-data)
+* [Public key encryption example](https://github.com/charonn0/RB-libsodium/wiki/PKI-Encryption-Examples#encrypt-data)
 * [DecryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.DecryptData) method
 * [Authenticated encryption](https://download.libsodium.org/doc/public-key_cryptography/authenticated_encryption.html) in the libsodium documentation.
