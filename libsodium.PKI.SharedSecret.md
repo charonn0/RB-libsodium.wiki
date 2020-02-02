@@ -22,3 +22,4 @@ To derive a shared key pass the public key of one user and the private key of th
 
 ## See also
 * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) class
+* [EncryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptData) method.
