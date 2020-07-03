@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns `True` if there are no more encrypted bytes to read from the stream.
+Returns `True` if there are no more bytes to read from the encrypted stream.
