@@ -26,7 +26,9 @@ The XSalsa20 cipher is used by default. To use a different cipher (Salsa20, ChaC
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Constructor)
 * [DeriveKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.DeriveKey)
 * [Process](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Process)
-* [Type](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Type)
+
+## Properties
+* [Type As libsodium.StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Type)
 
 ## Shared Methods
 * [RandomNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.RandomNonce)
