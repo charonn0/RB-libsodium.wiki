@@ -29,8 +29,10 @@ This example exports the public half of an EncryptionKey:
 * [Length](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Length)
 * [Operator_Compare](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Operator_Convert)
-* [Type](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Type)
 * [Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Value)
+
+## Properties
+* [Type As libsodium.PKI.ForeignKey.KeyType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Type)
 
 ## Shared methods
 * [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Import)
