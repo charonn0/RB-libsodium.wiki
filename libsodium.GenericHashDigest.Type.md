@@ -2,7 +2,7 @@
 
 ## Property declaration
 ```xojo
- Type As libsodium.HashType
+ Dim Type As libsodium.HashType
 ```
 
 ## Remarks
