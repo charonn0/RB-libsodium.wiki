@@ -9,7 +9,7 @@
 ```
 
 ## Remarks
-These are the hash algorithms supported by the [GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest) class.
+These are the hash algorithms supported by the [GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest) class. The `Generic` member corresponds to the [Blake2b algorithm](https://en.wikipedia.org/wiki/BLAKE_(hash_function)#BLAKE2b_algorithm).
 
 ## See also
 * [GenericHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHash) method
