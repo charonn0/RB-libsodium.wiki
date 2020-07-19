@@ -19,6 +19,13 @@ This class is **not suitable** for password hashing or password-based key deriva
 * [Reset](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest.Reset)
 * [Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest.Value)
 
+## Properties
+* [Type As libsodium.HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest.Type)
+
+## Shared methods
+* [RandomKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest.RandomKey)
+
+
 ## Example
 This example computes the SHA512 hash of the string `Hello, world!`.
 ```xojo
@@ -27,9 +34,6 @@ This example computes the SHA512 hash of the string `Hello, world!`.
   digest.Process("world!")
   Dim hash As String = digest.Value
 ```
-
-## Shared methods
-* [RandomKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest.RandomKey)
 
 ## See also
 * [GenericHash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHash) method
