@@ -15,9 +15,11 @@ Password hashing and key stretching are susceptible to attacks that use relative
 
 The members of this enum correspond to the three main levels of slowness:
 
-* `Sensitive`: the slowest and most secure option. 
-* `Moderate`: A middle ground between secure and fast.
-* `Interactive`: Fastest but least secure. 
+|Name|Comment|
+|----|-------|
+|Sensitive|The slowest and most secure option.|
+|Moderate|A middle ground between secure and fast.|
+|Interactive|Fastest but least secure.|
 
 ## See also
 * [Password.DeriveKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password.DeriveKey)
