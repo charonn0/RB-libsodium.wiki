@@ -10,3 +10,8 @@ An instance of [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodi
 
 ## Remarks
 Randomly generates a new `SecretKey`.
+
+## Example
+```vbnet
+ Dim sk As libsodium.SKI.SecretKey = libsodium.SKI.SecretKey.Generate()
+```
