@@ -2,8 +2,9 @@
 
 ## Method Signatures
 ```xojo
-Sub Constructor(PasswordData As libsodium.Password, Optional Salt As MemoryBlock, Limits As libsodium.ResourceLimits = libsodium.ResourceLimits.Interactive, HashAlgorithm As Int32 = libsodium.Password.ALG_ARGON2)
-Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
+ Sub Constructor(PasswordData As libsodium.Password, Optional Salt As MemoryBlock, Limits As libsodium.ResourceLimits = libsodium.ResourceLimits.Interactive, HashAlgorithm As Int32 = libsodium.Password.ALG_ARGON2)
+ Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
+ Sub Constructor(StreamData As libsodium.KeyStream, Optional Nonce As MemoryBlock)
 ```
 
 ## Parameters
@@ -22,8 +23,15 @@ Sub Constructor(FromSigningKey As libsodium.PKI.SigningKey)
 |----|----|-------|
 |FromSigningKey|SigningKey|An Ed25519 signing key pair to convert into a curve25519 encryption key pair.|
 
+#### `Constructor(libsodium.KeyStream, MemoryBlock)`
+
+|Name|Type|Comment|
+|----|----|-------|
+|StreamData|[KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream)|The key stream from which to derive a keypair.|
+|Nonce|MemoryBlock|Optional. A random nonce for the key derivation algorithm.|
+
 ## Remarks
-Generates a key pair either by deriving it from a [password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) or by converting an existing [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey).
+Generates a key pair by deriving it from a [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) or [KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream), or by converting an existing [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey).
 
 If libsodium is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
