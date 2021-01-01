@@ -26,7 +26,7 @@ Use the same password, salt, and resource limits to generate the same key
   Dim mykey As libsodium.PKI.SigningKey
   mykey = mykey.Generate() ' random key for example
   
-  Dim sig As MemoryBlock = libsodium.PKI.SignData("Hello, world!", mykey)
+  Dim SignedData As MemoryBlock = libsodium.PKI.SignData("Hello, world!", mykey)
 ```
 
 ### Verify data
