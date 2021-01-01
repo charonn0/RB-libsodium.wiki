@@ -33,5 +33,5 @@ Use the same password, salt, and resource limits to generate the same key
 ```xojo
   Dim theirkey As New libsodium.PKI.ForeignKey(libsodium.PKI.SigningKey.Generate) ' random for example
   Dim SignedData As MemoryBlock ' the signed message, assume valid for example
-  Dim msg As MemoryBlock = libsodium.PKI.VerifyData(SignedData, theirkey)
+  Dim Data As MemoryBlock = libsodium.PKI.VerifyData(SignedData, theirkey)
 ```
