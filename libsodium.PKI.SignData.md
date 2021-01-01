@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Message|MemoryBlock|The data to be decrypted.|
+|Message|MemoryBlock|The data to be signed.|
 |SenderKey|[SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey)|The signer's key pair.|
 |Detached|Boolean|Optional. if `True` then only the signature is returned. The default is `False` which returns the `Message` and the signature concatenated.|
 |Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary data is returned.|
