@@ -21,6 +21,7 @@ Operations in this module employ the following cryptographic primitives:
 * [ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)
 * [KeyPair](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair)
 * [SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret)
+* [SigningDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningDigest)
 * [SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey)
 
 ## Methods
