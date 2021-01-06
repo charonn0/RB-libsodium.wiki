@@ -17,6 +17,7 @@ Operations in this module employ the following cryptographic primitives:
 ## Classes
 * [KeyContainer](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer)
 * [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey)
+* [SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream)
 
 ## Methods
 
