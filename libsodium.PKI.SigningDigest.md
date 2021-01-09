@@ -6,7 +6,11 @@
 ```
 
 ## Remarks
-Use this class as an alternative to [SignData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SignData)/[VerifyData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.VerifyData) for messages that are too large to fit into memory.
+This class generates a 512-bit hash digest of the input data and then signs/verifies the hash instead of the data. Use this class as an alternative to [SignData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SignData)/[VerifyData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.VerifyData) to sign or verify messages that are too large to fit into memory. 
+
+### Version note
+Signatures generated with libsodium 1.0.11 or older are mutually incompatible with signatures generated with later versions. This is because the binding itself is providing equivalent, but not identical, behavior to the multipart signing API added in 1.0.12.
+
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningDigest.Constructor)
