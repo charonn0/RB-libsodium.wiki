@@ -18,4 +18,4 @@ An instance of [ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsod
 ## Remarks
 Import a `ForeignKey` that was exported using [ForeignKey.Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Export). Pass the [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) if the key was encrypted when it was exported.
 
-The type of key (encryption, signature, or unknown) is detected automatically. Query the [Type method](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Type) of the returned ForeignKey instance to determine the type.
+The type of key (encryption, signature, or unknown) is detected automatically. Query the [Type property](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Type) of the returned ForeignKey instance to determine the type.
