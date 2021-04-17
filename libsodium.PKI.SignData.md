@@ -22,5 +22,6 @@ Digitally signs the `Message` using the private half of the specified Ed25519 ke
 If `Exportable=True` then the return value is the signed message encoded in a plain text format. Both the raw binary and plain text format are understood by the `VerifyData` method.
 
 ## See also
+* [SigningDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningDigest) class
 * [VerifyData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.VerifyData)
 * [Public key signatures](https://download.libsodium.org/doc/public-key_cryptography/public-key_signatures.html) in the libsodium documentation.
