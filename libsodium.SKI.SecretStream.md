@@ -7,9 +7,9 @@
 ```
 
 ## Remarks
-This class uses the XChaCha20 cipher to encrypt or decrypt a series of messages with a secret key, and uses the Poly1305 message authentication scheme to authenticate the messages and (optionally) associated unencrypted data (i.e. [AEAD](https://en.wikipedia.org/wiki/Authenticated_encryption)). Encryption, decryption, and authentication use the same key, so it must be kept secret at all times.
+This class uses the XChaCha20 cipher to encrypt or decrypt a stream of data with a secret key, and uses the Poly1305 message authentication scheme to authenticate the messages and (optionally) associated unencrypted data (i.e. [AEAD](https://en.wikipedia.org/wiki/Authenticated_encryption)). Encryption, decryption, and authentication use the same key, so it must be kept secret at all times. 
 
-Encryption is done in chunks. When calling the `Read(Integer, TextEncoding)` and `Write(String)` methods the stream is buffered to allow arbitrary read/write requests. The other `Read` and `Write` methods perform authenticated encryption with associated data (AEAD) without buffering, meaning you must read/write exactly one chunk at a time.
+Encryption is done in chunks. When calling the `Read(Integer, TextEncoding)` and `Write(String)` methods the stream is buffered to allow read/write requests if arbitrary size without any associated unencrypted data. The other `Read` and `Write` methods perform authenticated encryption with associated data (AEAD) without buffering, meaning you must read/write exactly one chunk at a time.
 
 The encryption is symmetric and so uses a secret key. This can either be a [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey) if the data will be decrypted by the same user that encrypted it, or a [SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret) derived from the sender's private key and the recipient's public key.
 
