@@ -14,7 +14,7 @@ Encryption is done in chunks. When calling the `Read(Integer, TextEncoding)` and
 The encryption is symmetric and so uses a secret key. This can either be a [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey) if the data will be decrypted by the same user that encrypted it, or a [SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret) derived from the sender's private key and the recipient's public key.
 
 ## Example
-This example encrypts a file and saves the decryption header to another file:
+This example encrypts a file and saves the decryption header/initialization vector to another file:
 
 ```xojo
   Dim mykey As libsodium.SKI.SecretKey
