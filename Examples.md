@@ -87,7 +87,7 @@ Implements Readable,Writeable
       ' in decrypt/read-only mode.
 
       Dim filesys As VirtualVolume = Source.OpenAsVirtualVolume()
-      If Not filesys.Root.Child("_salt").Exists Then Raise New libsodium.SodiumException(libsodium.ERR_PARAMETER_CONFLICT)
+      If filesys = Nil Or Not filesys.Root.Child("_salt").Exists Then Raise New IOException ' not a PasswordProtectedFile!
       Dim bs As BinaryStream = BinaryStream.Open(filesys.Root.Child("_salt"))
       Dim salt As MemoryBlock = bs.Read(bs.Length)
       bs.Close
