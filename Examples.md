@@ -26,7 +26,7 @@
 
 
 ## Putting it all together
-This example is a BinaryStream workalike class that encrypts or decrypts a single file with a password. The initialization vector for the cipher and the salt for the password-based key generator are randomly generated and stored alongside the encrypted stream in a Xojo VirtualVolume. [Download the source file here](https://github.com/wiki/charonn0/RB-libsodium/Extras/PasswordProtectedFile.rbbas). See [farther down the page](https://github.com/charonn0/RB-libsodium/wiki/Examples#demonstration) for a demonstration of this class.
+This example is a BinaryStream workalike class that encrypts or decrypts a single file with a password. The initialization vector for the cipher and the salt for the password-based key generator are randomly generated and stored alongside the encrypted stream in a Xojo VirtualVolume. [Download the source file here](https://github.com/charonn0/RB-libsodium/wiki/Extras/PasswordProtectedFile.rbbas). See [farther down the page](https://github.com/charonn0/RB-libsodium/wiki/Examples#demonstration) for a demonstration of this class.
 
 ```xojo
 Public Class PasswordProtectedFile
