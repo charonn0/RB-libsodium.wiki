@@ -155,7 +155,7 @@ This example uses the `PasswordProtectedFile` class to decrypt the file from the
 ```xojo
   Dim passwd As libsodium.Password = "seekrit"
   Dim src As FolderItem = GetOpenFolderItem("") ' the file to be decrypted
-  Dim dst As FolderItem = GetSaveFolderItem("", "_" + Replace(src.Name,".encrypted", "")) ' the output file
+  Dim dst As FolderItem = GetSaveFolderItem("", Replace(src.Name,".encrypted", "")) ' the output file
   Dim decryptor As PasswordProtectedFile = PasswordProtectedFile.Open(src, passwd)
   Dim dststream As BinaryStream = BinaryStream.Create(dst)
   Do Until decryptor.EOF
