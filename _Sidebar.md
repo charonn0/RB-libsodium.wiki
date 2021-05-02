@@ -17,4 +17,4 @@
   * [SodiumException](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SodiumException)
 ----
 * [FAQ](https://github.com/charonn0/RB-libsodium/wiki/FAQ)
-* [Examples](https://github.com/charonn0/RB-libsodium/wiki#examples)
+* [Examples](https://github.com/charonn0/RB-libsodium/wiki/Examples)
