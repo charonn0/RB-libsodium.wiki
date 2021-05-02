@@ -39,10 +39,13 @@ Implements Readable,Writeable
     Private Property mStream As libsodium.SKI.SecretStream
 
     Protected Sub Constructor(Key As libsodium.SKI.SecretKey, FileSys As VirtualVolume)
-      ' internal constructor called by the Create() and Open() shared methods
+      ' This protected constructor is called by the Create() and Open() shared methods.
+      ' Any kind of SecretKey could be used here, not just ones derived from passwords.
+      ' A SharedSecret key could also be used if the Key parameter's datatype were changed accordingly.
+
       mFileSys = FileSys
       If mFileSys.Root.Child("_iv").Exists Then
-        ' decrypt
+        ' decrypt mode
         mReadable = True
         Dim payloadstream As BinaryStream = BinaryStream.Open(mFileSys.Root.Child("_payload"))
         Dim bs As BinaryStream = BinaryStream.Open(mFileSys.Root.Child("_iv"))
@@ -51,7 +54,7 @@ Implements Readable,Writeable
         mStream = mStream.Open(Key, payloadstream, iv)
         
       Else
-        ' encrypt
+        ' encrypt mode
         mReadable = False
         Dim payloadstream As BinaryStream = BinaryStream.Create(mFileSys.Root.Child("_payload"))
         mStream = mStream.Create(Key, payloadstream)
@@ -63,6 +66,9 @@ Implements Readable,Writeable
     End Sub
 
     Shared Function Create(Destination As FolderItem, Passwd As libsodium.Password) As PasswordProtectedFile
+      ' This method derives a key from the password plus a random salt and then returns a PasswordProtectedFile
+      ' in encrypt/write-only mode.
+
       Dim filesys As VirtualVolume = Destination.CreateVirtualVolume()
       Dim key As New libsodium.SKI.SecretKey(Passwd)
       Dim bs As BinaryStream = BinaryStream.Create(filesys.Root.Child("_salt"))
@@ -77,6 +83,9 @@ Implements Readable,Writeable
     End Sub
 
     Shared Function Open(Source As FolderItem, Passwd As libsodium.Password) As PasswordProtectedFile
+      ' This method derives the key from the password plus the salt stored in the file and then returns a PasswordProtectedFile
+      ' in decrypt/read-only mode.
+
       Dim filesys As VirtualVolume = Source.OpenAsVirtualVolume()
       If Not filesys.Root.Child("_salt").Exists Then Raise New libsodium.SodiumException(libsodium.ERR_PARAMETER_CONFLICT)
       Dim bs As BinaryStream = BinaryStream.Open(filesys.Root.Child("_salt"))
