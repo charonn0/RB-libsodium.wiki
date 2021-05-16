@@ -78,3 +78,6 @@ This example decrypts the file from the previous example:
 * [Create](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Create)
 * [GenerateKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.GenerateKey)
 * [Open](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream.Open)
+
+## See also
+* [Compressed SecretStream example](https://github.com/charonn0/RB-libsodium/wiki/Compressed-SecretStream-Example)
