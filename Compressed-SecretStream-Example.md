@@ -1,5 +1,5 @@
 ## Remarks
-This class is a subclass of the [SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream) class that compresses or decompresses the data stream with GZip. This class uses the `zlib` module from the [RB-zlib project](https://github.com/charonn0/RB-zlib) to perform compression and decompression, so be sure to have imported it into your project before attempting to use this class. Download the source file for this class here. See farther down the page for a demonstration of this class.
+This class is a subclass of the [SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream) class that compresses or decompresses the data stream with GZip. This class uses the `zlib` module from the [RB-zlib project](https://github.com/charonn0/RB-zlib) to perform compression and decompression, so be sure to have imported it into your project before attempting to use this class. [Download the source file for this class here](https://raw.githubusercontent.com/wiki/charonn0/RB-libsodium/Extras/CompressedSecretStream.rbbas). See [farther down the page for a demonstration of this class](https://github.com/charonn0/RB-libsodium/wiki/Compressed-SecretStream-Example#demonstration).
 
 ```xojo
 Class CompressedSecretStream
