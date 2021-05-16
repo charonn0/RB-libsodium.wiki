@@ -72,7 +72,7 @@ End Class
 ```
 
 ### Demonstration
-This class can be used exactly the same way a plain `SecretStream` is used. Just use replace `libsodium.SKI.SecretStream` with `CompressedSecretStream` when creating the stream.
+This class can be used exactly the same way a plain `SecretStream` is used. Just replace `libsodium.SKI.SecretStream` with `CompressedSecretStream` when creating or opening the stream.
 
 This example encrypts and compresses a file and saves the decryption header/initialization vector to another file:
 
@@ -87,7 +87,7 @@ This example encrypts and compresses a file and saves the decryption header/init
   Dim bsin As BinaryStream = BinaryStream.Open(src)
   Dim bsout As BinaryStream = BinaryStream.Create(dst)
   Dim stream As CompressedSecretStream
-  stream = stream.Create(mykey, bsout)
+  stream = CompressedSecretStream.Create(mykey, bsout)
   
   Do Until bsin.EOF
     stream.Write(bsin.Read(1024 * 64))
@@ -105,7 +105,7 @@ This example decrypts and decompresses the file from the previous example:
   ' continuing from above
   bsin = BinaryStream.Open(dst)
   bsout = BinaryStream.Create(src.Parent.Child(src.Name + ".decrypted"))
-  stream = stream.Open(mykey, bsin, state)
+  stream = CompressedSecretStream.Open(mykey, bsin, state)
   
   Do Until stream.EOF Or stream.ReadError
     bsout.Write(stream.Read(1024 * 64))
