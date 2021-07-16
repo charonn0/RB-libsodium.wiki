@@ -42,7 +42,8 @@ Implements Readable,Writeable
     Protected Sub Constructor(Key As libsodium.SKI.SecretKey, FileSys As VirtualVolume)
       ' This protected constructor is called by the Create() and Open() shared methods.
       ' Any kind of SecretKey could be used here, not just ones derived from passwords.
-      ' A SharedSecret key could also be used if the Key parameter's datatype were changed accordingly.
+      ' A SharedSecret key could also be used if the Key parameter's datatype were changed
+      ' accordingly.
 
       mFileSys = FileSys
       If mFileSys.Root.Child("_iv").Exists Then
@@ -67,8 +68,8 @@ Implements Readable,Writeable
     End Sub
 
     Shared Function Create(Destination As FolderItem, Passwd As libsodium.Password) As PasswordProtectedFile
-      ' This method derives a key from the password plus a random salt and then returns a PasswordProtectedFile
-      ' in encrypt/write-only mode.
+      ' This method derives a key from the password plus a random salt and then
+      ' returns a PasswordProtectedFile in encrypt/write-only mode.
 
       Dim filesys As VirtualVolume = Destination.CreateVirtualVolume()
       Dim key As New libsodium.SKI.SecretKey(Passwd)
@@ -84,8 +85,8 @@ Implements Readable,Writeable
     End Sub
 
     Shared Function Open(Source As FolderItem, Passwd As libsodium.Password) As PasswordProtectedFile
-      ' This method derives the key from the password plus the salt stored in the file and then returns a PasswordProtectedFile
-      ' in decrypt/read-only mode.
+      ' This method derives the key from the password plus the salt stored in the
+      ' file and then returns a PasswordProtectedFile in decrypt/read-only mode.
 
       Dim filesys As VirtualVolume = Source.OpenAsVirtualVolume()
       If filesys = Nil Or Not filesys.Root.Child("_salt").Exists Then Raise New IOException ' not a PasswordProtectedFile!
