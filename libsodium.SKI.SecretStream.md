@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class uses the XChaCha20 cipher to encrypt or decrypt a stream of data with a secret key, and uses the Poly1305 message authentication scheme to authenticate the messages and (optionally) associated unencrypted data (i.e. [AEAD](https://en.wikipedia.org/wiki/Authenticated_encryption)). Encryption, decryption, and authentication use the same key, so it must be kept secret at all times. 
+This class uses the XChaCha20 cipher to encrypt or decrypt a stream of data with a secret key, and uses the Poly1305 message authentication scheme to authenticate the steam and (optionally) associated unencrypted data (i.e. [AEAD](https://en.wikipedia.org/wiki/Authenticated_encryption)). Encryption, decryption, and authentication use the same key, so it must be kept secret at all times. 
 
 Encryption is done in chunks. When calling the `Read(Integer, TextEncoding)` and `Write(String)` methods the stream is buffered to allow read/write requests of arbitrary length without any associated unencrypted data. The other `Read` and `Write` methods perform authenticated encryption with associated data (AEAD) without buffering, meaning you must read/write exactly one chunk at a time.
 
