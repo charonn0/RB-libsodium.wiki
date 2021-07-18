@@ -15,3 +15,6 @@ An instance of [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/lib
 
 ## Remarks
 Randomly generates a new `EncryptionKey` pair, optionally using the specified seed.
+
+## See also
+* [EncryptionKey.RandomSeed](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.RandomSeed)
