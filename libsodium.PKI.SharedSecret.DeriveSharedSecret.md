@@ -21,6 +21,6 @@ The return value represents the X coordinate of a point on the curve. As a resul
 
 For this reason, instead of directly using the return value as a shared key, it is recommended to use:
 ```xojo
-  GenericHash(return value + RecipientPublicKey + SenderPrivateKey)
+  GenericHash(return value + RecipientPublicKey + SenderPublicKey)
 ```
 Or just use the [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.Constructor) method.
