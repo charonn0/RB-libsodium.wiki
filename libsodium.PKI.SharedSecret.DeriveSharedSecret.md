@@ -17,10 +17,15 @@ The shared secret data.
 ## Remarks
 Computes a shared secret (_**NOT** a key_) given a `SenderPrivateKey` and `RecipientPublicKey`. 
 
-The return value represents the X coordinate of a point on the curve. As a result, the number of possible keys is limited to the group size (≈2^252), and the key distribution is not uniform. 
+The return value represents the X coordinate of a point on the curve. As a result, the number of possible keys is limited to the group size (≈2^252; smaller than the key space), and the key distribution is not uniform. In addition, different values of `RecipientPublicKey` and `SenderPrivateKey` may return the same X coordinate.
 
-For this reason, instead of directly using the return value as a shared key, it is recommended to use:
+For this reason, instead of directly using the return value as a shared key, it is recommended to [generate a hash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHash) of the return value concatenated with both users' public keys:
+
 ```xojo
-  GenericHash(return value + RecipientPublicKey + SenderPublicKey)
+  Dim secret As MemoryBlock = libsodium.PKI.SharedSecret.DeriveSharedSecret(RecipientPublicKey, SenderPrivateKey)
+  Dim key As String = libsodium.GenericHash(secret + RecipientPublicKey + SenderPublicKey)
 ```
-Or just use the [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.Constructor) method.
+Or just use the [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.Constructor) method which does this automatically:
+
+```xojo
+  Dim key As New libsodium.PKI.SharedSecret(RecipientPublicKey, SenderPrivateKey)
