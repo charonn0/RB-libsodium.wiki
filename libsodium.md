@@ -42,6 +42,7 @@ Contains all methods, properties, classes, etc. relating to libsodium.
 * [ZeroFill](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ZeroFill)
 
 ## Enumerations
+* [Base64Variant](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Base64Variant)
 * [HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)
 * [ProtectionLevel](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ProtectionLevel)
 * [ResourceLimits](https://github.com/charonn0/RB-libsodium/wiki/libsodium.ResourceLimits)
