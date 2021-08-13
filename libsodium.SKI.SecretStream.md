@@ -18,7 +18,7 @@ This example encrypts a file and saves the decryption header/initialization vect
 
 ```xojo
   Dim mykey As libsodium.SKI.SecretKey
-  mykey = mykey.Generate ' random key for example
+  mykey = mykey.Generate() ' random key for example
   
   Dim src As FolderItem = GetOpenFolderItem("")
   Dim state As FolderItem = src.Parent.Child(src.Name + ".state")
@@ -34,9 +34,9 @@ This example encrypts a file and saves the decryption header/initialization vect
   Loop
   
   Call stream.ExportDecryptionHeader(state)
-  stream.Close
-  bsout.Close
-  bsin.Close
+  stream.Close()
+  bsout.Close()
+  bsin.Close()
 ```
 
 This example decrypts the file from the previous example:
@@ -51,9 +51,9 @@ This example decrypts the file from the previous example:
     bsout.Write(stream.Read(1024 * 64))
   Loop
   
-  stream.Close
-  bsout.Close
-  bsin.Close
+  stream.Close()
+  bsout.Close()
+  bsin.Close()
 ```
 
 ## Methods
