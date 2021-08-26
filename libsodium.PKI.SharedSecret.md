@@ -24,3 +24,4 @@ To derive a shared key pass the public key of one user and the private key of th
 * [DecryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.DecryptData) method
 * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey) class
 * [EncryptData](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptData) method
+* [SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream) class
