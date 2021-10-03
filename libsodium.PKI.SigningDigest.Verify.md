@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Finalizes the hash operation and then verifies the Signature with the `SenderKey`. Returns True if the Signature is valid. After calling this method (regardless of success) no other methods (Process, Sign, etc.) may be called nor can this method be called twice.
+Finalizes the hash operation and then verifies the `Signature` with the `SenderKey`. Returns `True` if the `Signature` is valid. After calling this method (regardless of success) no other methods (Process, Sign, etc.) may be called nor can this method be called twice.
