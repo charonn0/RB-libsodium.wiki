@@ -12,4 +12,4 @@
 |SenderPrivateKey|[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)|The sender's key pair.|
 
 ## Remarks
-Generates a shared secret key using an [Elliptic Curve Diffie-Hellman](https://en.wikipedia.org/wiki/Elliptic-curve_Diffie%E2%80%93Hellman) (ECDH) key exchange over the [Curve25519](https://datatracker.ietf.org/doc/html/rfc7748#section-6.1) curve.
+Derives a shared key from the public half of the recipient's key and the private half of the sender's key using an [Elliptic Curve Diffie-Hellman](https://en.wikipedia.org/wiki/Elliptic-curve_Diffie%E2%80%93Hellman) (ECDH) key exchange over the [Curve25519](https://datatracker.ietf.org/doc/html/rfc7748#section-6.1) curve.
