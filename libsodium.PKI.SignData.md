@@ -8,7 +8,7 @@
 ```
 
 ## Parameters
-### `SignData(MemoryBlock, libsodium.PKI.SigningKey, Boolean, Boolean)`
+#### `SignData(MemoryBlock, libsodium.PKI.SigningKey, Boolean, Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |Message|MemoryBlock|The data to be signed.|
@@ -16,7 +16,7 @@
 |Detached|Boolean|Optional. If `True` then only the signature is returned. The default is `False` which returns the `Message` and the signature concatenated.|
 |Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary data is returned.|
 
-### `SignData(libsodium.HashType, Readable, libsodium.PKI.SigningKey, Boolean)`
+#### `SignData(libsodium.HashType, Readable, libsodium.PKI.SigningKey, Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |Algorithm|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. If specified, the type of generic hash to use.|
