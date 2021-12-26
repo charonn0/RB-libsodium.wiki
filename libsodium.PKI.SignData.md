@@ -20,7 +20,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Algorithm|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. If specified, the type of generic hash to use.|
-|Message|`Readable`|A stream from which to read the message from.|
+|Message|`Readable`|A stream from which to read the message.|
 |SenderKey|[SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey)|The signer's key pair.|
 |Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary data is returned.|
 
