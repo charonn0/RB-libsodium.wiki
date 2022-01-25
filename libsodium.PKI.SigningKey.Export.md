@@ -21,7 +21,7 @@
 
 ## Return value
 #### `Export(Password) As MemoryBlock`
-The exported key pair.
+The exported private key.
 
 #### `Export(FolderItem, Password, Boolean) As Boolean`
 Returns `True` if the operation succeeded.
