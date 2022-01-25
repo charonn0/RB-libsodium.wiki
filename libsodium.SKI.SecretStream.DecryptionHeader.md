@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the decryption header. This header is needed for decryption and must be transmitted with the encrypted stream.
+Returns the decryption header/initialization vector. This header is needed for decryption and must be transmitted with the encrypted stream.
