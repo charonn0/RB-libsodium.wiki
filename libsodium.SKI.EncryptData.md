@@ -10,7 +10,7 @@
 |----|----|-------|
 |ClearText|MemoryBlock|The data to be encrypted.|
 |Key|[SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey)|The secret key.|
-|Nonce|MemoryBlock|The random nonce to be used.|
+|Nonce|MemoryBlock|The [random nonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey.RandomNonce) to be used.|
 |Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary data is returned.|
 
 ## Return value
