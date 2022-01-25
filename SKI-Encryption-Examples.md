@@ -44,3 +44,6 @@ Use the same password, salt, and resource limits to generate the same key
     MsgBox("MAC not verified")
   End If
 ```
+
+## See also
+* [SecretStream example](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream#example)
