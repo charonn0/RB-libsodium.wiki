@@ -1,7 +1,7 @@
 ## Secret key encryption
 libsodium offers facilities to encrypt and decrypt data using a pre-shared secret key. Both users must already posses the secret key, or it must be negotiated somehow. 
 
-These examples demonstrate how to encrypt and decrypt short messages that can fit into memory. Refer to the [SecretStream example](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream#example) for a demonstration of encryption and decryption of large streams or files.
+These examples demonstrate how to encrypt and decrypt short messages that can fit into memory. Refer to the [SecretStream example](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream#example) for a demonstration of encryption and decryption of large streams or files. To generate a message authentication code for a large stream or file, use the [GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest) class with a [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey).
 
 ### Generate a new random key
 ```xojo
