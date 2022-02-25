@@ -86,8 +86,7 @@ This example encrypts and compresses a file and saves the decryption header/init
   
   Dim bsin As BinaryStream = BinaryStream.Open(src)
   Dim bsout As BinaryStream = BinaryStream.Create(dst)
-  Dim stream As CompressedSecretStream
-  stream = CompressedSecretStream.Create(mykey, bsout)
+  Dim stream As CompressedSecretStream = CompressedSecretStream.Create(mykey, bsout)
   
   Do Until bsin.EOF
     stream.Write(bsin.Read(1024 * 64))
