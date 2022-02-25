@@ -81,3 +81,4 @@ This example decrypts the file from the previous example:
 
 ## See also
 * [Compressed SecretStream example](https://github.com/charonn0/RB-libsodium/wiki/Compressed-SecretStream-Example)
+* [Password protected file example](https://github.com/charonn0/RB-libsodium/wiki/Examples#putting-it-all-together)
