@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```xojo
- Shared Function GenerateKey() As libsodium.SKI.KeyContainer
+ Shared Function GenerateKey() As libsodium.SKI.SecretKey
 ```
 
 ## Return value
