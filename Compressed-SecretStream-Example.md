@@ -116,4 +116,5 @@ This example decrypts and decompresses the file from the previous example:
 ```
 
 ## See also
+* [SecretStream example](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream#example)
 * [Password protected file example](https://github.com/charonn0/RB-libsodium/wiki/Examples#putting-it-all-together)
