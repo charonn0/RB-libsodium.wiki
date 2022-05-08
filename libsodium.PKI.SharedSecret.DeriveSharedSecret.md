@@ -17,7 +17,7 @@ The shared secret data.
 ## Remarks
 Computes a shared secret (_**NOT** a key_) given a `SenderPrivateKey` and `RecipientPublicKey`. 
 
-The return value represents the X coordinate of a point on the curve. As a result, the number of possible keys is limited to the group size (≈2^252; smaller than the key space), and the key distribution is not uniform. In addition, different values of `RecipientPublicKey` and `SenderPrivateKey` may return the same X coordinate.
+The return value represents the X coordinate of a point on the curve. As a result, the number of possible keys is limited to the group size (≈2<sup>252</sup>; smaller than the key space), and the key distribution is not uniform. In addition, different values of `RecipientPublicKey` and `SenderPrivateKey` may return the same X coordinate.
 
 For this reason, instead of directly using the return value as a shared key, it is recommended to [generate a hash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHash) of the return value concatenated with both users' public keys:
 
