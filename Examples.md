@@ -144,13 +144,13 @@ This example uses the `PasswordProtectedFile` class to encrypt a file:
   Dim passwd As libsodium.Password = "seekrit"
   Dim src As FolderItem = GetOpenFolderItem("") ' the file to be protected
   Dim dst As FolderItem = GetSaveFolderItem("", src.Name + ".encrypted") ' the output file
-  Dim encryptor As PasswordProtectedFile = PasswordProtectedFile.Create(dst, passwd)
   Dim srcstream As BinaryStream = BinaryStream.Open(src)
+  Dim dststream As PasswordProtectedFile = PasswordProtectedFile.Create(dst, passwd)
   Do Until srcstream.EOF
-    encryptor.Write(srcstream.Read(1024 * 1024 * 32))
+    dststream.Write(srcstream.Read(1024 * 1024 * 32))
   Loop
   srcstream.Close()
-  encryptor.Close()
+  dststream.Close()
 ```
 
 This example uses the `PasswordProtectedFile` class to decrypt the file from the previous example:
@@ -159,11 +159,11 @@ This example uses the `PasswordProtectedFile` class to decrypt the file from the
   Dim passwd As libsodium.Password = "seekrit"
   Dim src As FolderItem = GetOpenFolderItem("") ' the file to be decrypted
   Dim dst As FolderItem = GetSaveFolderItem("", Replace(src.Name,".encrypted", "")) ' the output file
-  Dim decryptor As PasswordProtectedFile = PasswordProtectedFile.Open(src, passwd)
+  Dim srcstream As PasswordProtectedFile = PasswordProtectedFile.Open(src, passwd)
   Dim dststream As BinaryStream = BinaryStream.Create(dst)
-  Do Until decryptor.EOF
-    dststream.Write(decryptor.Read(1024 * 1024 * 32))
+  Do Until srcstream.EOF
+    dststream.Write(srcstream.Read(1024 * 1024 * 32))
   Loop
+  srcstream.Close()
   dststream.Close()
-  decryptor.Close()
 ```
