@@ -34,6 +34,6 @@ The XSalsa20 cipher is used by default. To use a different cipher (Salsa20, ChaC
 * [RandomNonce](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.RandomNonce)
 
 ## See also
-* Advanced [XSalsa20](https://download.libsodium.org/doc/advanced/xsalsa20.html), [Salsa20](https://download.libsodium.org/doc/advanced/xsalsa20.html), [ChaCha20](https://download.libsodium.org/doc/advanced/chacha20.html), and [XChaCha20](https://download.libsodium.org/doc/advanced/xchacha20.html) use in the libsodium documentation
+* Advanced [XSalsa20](https://doc.libsodium.org/advanced/stream_ciphers/xsalsa20), [Salsa20](https://doc.libsodium.org/advanced/stream_ciphers/salsa20), [ChaCha20](https://doc.libsodium.org/advanced/stream_ciphers/chacha20), and [XChaCha20](https://doc.libsodium.org/advanced/stream_ciphers/xchacha20) use in the libsodium documentation
 
 _Portions of this page were copied verbatim from the libsodium documentation._
