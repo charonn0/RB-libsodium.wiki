@@ -6,5 +6,5 @@ Function PrivateKey() As MemoryBlock
 ```
 
 ## Return value
-The private half of the key pair.
+An unprotected copy of the private half of the key pair.
 
