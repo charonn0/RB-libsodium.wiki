@@ -16,4 +16,5 @@ The KeyContainer is used internally to store [SecretKeys](https://github.com/cha
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer.Constructor)
+* [Operator_Compare](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer.Operator_Compare)
 * [Value](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.KeyContainer.Value)
