@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password).Operator_Convert
 
 ## Method Signature
-```xojo
+```realbasic
  Sub Operator_Convert(FromString As String)
 ```
 

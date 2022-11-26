@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).CurrencyValue
 
 ## Method Signatures
-```xojo
+```realbasic
  Function CurrencyValue(Offset As UInt64) As Currency
  Sub CurrencyValue(Offset As UInt64, Assigns NewCurrency As Currency)
 ```

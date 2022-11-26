@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).ResourceLimits
 
 ## Enumeration
-```xojo
+```realbasic
  Protected Enum ResourceLimits
      Sensitive
      Moderate

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).ZeroFill
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub ZeroFill(Offset As Int32 = 0, Length As Int32 = -1)
 ```
 

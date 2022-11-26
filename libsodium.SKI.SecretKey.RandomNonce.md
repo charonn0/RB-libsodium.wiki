@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).[SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey).RandomNonce
 
 ## Method Signature
-```xojo
+```realbasic
  Shared Function RandomNonce() As MemoryBlock
 ```
 

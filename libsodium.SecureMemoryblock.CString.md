@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).CString
 
 ## Method Signatures
-```xojo
+```realbasic
  Function CString(Offset As UInt64) As Color
  Sub CString(Offset As UInt64, Assigns NewString As CString)
 ```

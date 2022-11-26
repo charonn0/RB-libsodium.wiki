@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).Base64Variant
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum Base64Variant
      Original=1
      NoPadding=3

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).Operator_Convert
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Operator_Convert() As String
  Sub Operator_Convert(FromString As String)
 ```

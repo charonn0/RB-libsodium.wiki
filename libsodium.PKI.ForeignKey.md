@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).ForeignKey
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ForeignKey
 ```
 
@@ -12,7 +12,7 @@ You use this class to import other users' public keys, and to export the public 
 
 ## Example
 This example exports the public half of an EncryptionKey:
-```xojo
+```realbasic
   Dim k As libsodium.PKI.EncryptionKey
   k = k.Generate ' random key for example
   Dim fk As New libsodium.PKI.ForeignKey(k)

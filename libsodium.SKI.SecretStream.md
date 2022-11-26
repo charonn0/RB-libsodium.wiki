@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).SecretStream
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class SecretStream
  Implements Readable,Writeable
 ```
@@ -16,7 +16,7 @@ The encryption is symmetric and so uses a secret key. This can either be a [Secr
 ## Example
 This example encrypts a file and saves the decryption header/initialization vector to another file:
 
-```xojo
+```realbasic
   Dim mykey As libsodium.SKI.SecretKey
   mykey = mykey.Generate() ' random key for example
   
@@ -41,7 +41,7 @@ This example encrypts a file and saves the decryption header/initialization vect
 
 This example decrypts the file from the previous example:
 
-```xojo
+```realbasic
   ' continuing from above
   bsin = BinaryStream.Open(dst)
   bsout = BinaryStream.Create(src.Parent.Child(src.Name + ".decrypted"))

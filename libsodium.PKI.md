@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).PKI
 
 ## Module declaration
-```xojo
+```realbasic
  Protected Module PKI
 ```
 

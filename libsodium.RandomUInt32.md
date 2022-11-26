@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).RandomUInt32
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function RandomUInt32(Optional UpperBound As UInt32) As UInt32
 ```
 

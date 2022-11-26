@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).AllowSwap
 
 ## Property declaration
-```xojo
+```realbasic
  Dim AllowSwap As Boolean = True
 ```
 

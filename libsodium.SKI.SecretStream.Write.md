@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).[SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream).Write
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub Write(Text As String) Implements Writeable.Write
  Sub Write(Text As String, AdditionalData As MemoryBlock)
 ```

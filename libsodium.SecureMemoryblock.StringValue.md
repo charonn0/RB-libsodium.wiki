@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).StringValue
 
 ## Method Signatures
-```xojo
+```realbasic
  Function StringValue(Offset As UInt64, Length As UInt64) As MemoryBlock
  Sub StringValue(Offset As UInt64, Length As UInt64, Assigns NewData As MemoryBlock)
 ```

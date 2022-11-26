@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).Password
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class Password
 ```
 

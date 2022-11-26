@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey).RandomSeed
 
 ## Method Signature
-```xojo
+```realbasic
  Shared Function RandomSeed() As MemoryBlock
 ```
 

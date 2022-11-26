@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).SHA256
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function SHA256(InputData As MemoryBlock) As String
 ```
 

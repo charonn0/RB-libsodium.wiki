@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest).Reset
 
 ## Method Signature
-```xojo
+```realbasic
  Sub Reset()
 ```
 

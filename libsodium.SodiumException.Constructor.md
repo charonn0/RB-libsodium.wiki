@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SodiumException](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SodiumException).Constructor
 
 ## Method Signature
-```xojo
+```realbasic
  Sub Constructor(ErrorCode As Int32)
 ```
 

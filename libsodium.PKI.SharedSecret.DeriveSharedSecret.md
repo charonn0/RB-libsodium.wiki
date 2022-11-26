@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret).DeriveSharedSecret
 
 ## Method Signatures
-```xojo
+```realbasic
   Shared Function DeriveSharedSecret(RecipientPublicKey As MemoryBlock, SenderPrivateKey As libsodium.PKI.EncryptionKey) As MemoryBlock
 ```
 
@@ -23,11 +23,11 @@ The return value represents the X coordinate of a point on the curve. As a resul
 
 For this reason, instead of directly using the return value as a shared key, it is recommended to [generate a hash](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHash) of the return value concatenated with both users' public keys:
 
-```xojo
+```realbasic
   Dim secret As MemoryBlock = libsodium.PKI.SharedSecret.DeriveSharedSecret(RecipientPublicKey, SenderPrivateKey)
   Dim key As String = libsodium.GenericHash(secret + RecipientPublicKey + SenderPublicKey)
 ```
 Or just use the [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret.Constructor) method which does this automatically:
 
-```xojo
+```realbasic
   Dim key As New libsodium.PKI.SharedSecret(RecipientPublicKey, SenderPrivateKey)

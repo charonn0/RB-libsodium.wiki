@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[SigningDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningDigest).Sign
 
 ## Method Signature
-```xojo
+```realbasic
  Function Sign(SenderKey As libsodium.PKI.SigningKey) As MemoryBlock
 ```
 

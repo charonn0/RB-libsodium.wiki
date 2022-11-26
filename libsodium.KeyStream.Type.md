@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[KeyStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream).Type
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Type As libsodium.StreamType
  ```
 

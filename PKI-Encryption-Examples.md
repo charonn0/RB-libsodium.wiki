@@ -4,27 +4,27 @@ libsodium offers facilities to encrypt and decrypt data using the private key of
 These examples all perform [authenticated encryption](https://en.wikipedia.org/wiki/Authenticated_encryption). That means that encrypted messages include a Message Authentication Code (MAC) that attests to the authenticity of the encrypted message, much like a [digital signature](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey) except that only the recipient can verify it.
 
 ### Generate a new random encryption key
-```xojo
+```realbasic
   Dim key As libsodium.PKI.EncryptionKey
   key = key.Generate()
 ```
 
 ### Generate a new encryption key from a seed
 Use the same seed to generate the same key
-```xojo
+```realbasic
   Dim key As libsodium.PKI.EncryptionKey
   key = key.Generate(key.RandomSeed)
 ```
 
 ### Generate a new encryption key from a password (PBKDF2)
 Use the same password, salt, and resource limits to generate the same key
-```xojo
+```realbasic
   Dim passwd As libsodium.Password = "seekritpassword"
   Dim key As New libsodium.PKI.EncryptionKey(passwd, passwd.RandomSalt, libsodium.ResourceLimits.Interactive)
 ```
 
 ### Encrypt data
-```xojo
+```realbasic
   Dim mykey As libsodium.PKI.EncryptionKey
   mykey = mykey.Generate() ' random key for example
   Dim theirkey As New libsodium.PKI.ForeignKey(mykey.Generate) ' the recipient's public key, random for example
@@ -34,7 +34,7 @@ Use the same password, salt, and resource limits to generate the same key
 ```
 
 ### Decrypt data
-```xojo
+```realbasic
   Dim mykey As libsodium.PKI.EncryptionKey
   mykey = mykey.Generate() ' random key for example
   Dim theirkey As New libsodium.PKI.ForeignKey(mykey.Generate) ' the sender's public key, random for example
@@ -44,7 +44,7 @@ Use the same password, salt, and resource limits to generate the same key
 ```
 
 ### Calculate the shared key
-```xojo
+```realbasic
   Dim mykey As libsodium.PKI.EncryptionKey
   mykey = mykey.Generate() ' random key for example
   Dim theirkey As New libsodium.PKI.ForeignKey(mykey.Generate) ' the sender's public key, random for example

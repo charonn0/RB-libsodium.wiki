@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).SingleValue
 
 ## Method Signatures
-```xojo
+```realbasic
  Function SingleValue(Offset As UInt64) As Single
  Sub SingleValue(Offset As UInt64, Assigns NewSingle As Single)
 ```

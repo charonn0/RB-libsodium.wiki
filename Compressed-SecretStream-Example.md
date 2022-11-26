@@ -6,7 +6,7 @@ This class is a subclass of the [SecretStream](https://github.com/charonn0/RB-li
 ### Caution
 [Combining compression and encryption can potentially leak information](https://en.wikipedia.org/wiki/Oracle_attack) if an attacker can control the input. The `SecretStream` class already mitigates this attack vector by applying padding before encrypting, but for maximum security do not use compression if the input is untrusted.
 
-```xojo
+```realbasic
 Class CompressedSecretStream
 Inherits libsodium.SKI.SecretStream
 
@@ -76,7 +76,7 @@ This class can be used exactly the same way a plain `SecretStream` is used. Just
 
 This example encrypts and compresses a file and saves the decryption header/initialization vector to another file:
 
-```xojo
+```realbasic
   Dim mykey As libsodium.SKI.SecretKey
   mykey = mykey.Generate ' random key for example
   
@@ -100,7 +100,7 @@ This example encrypts and compresses a file and saves the decryption header/init
 
 This example decrypts and decompresses the file from the previous example:
 
-```xojo
+```realbasic
   ' continuing from above
   bsin = BinaryStream.Open(dst)
   bsout = BinaryStream.Create(src.Parent.Child(src.Name + ".decrypted"))

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey).Operator_Compare
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Operator_Compare(OtherKey As libsodium.PKI.ForeignKey) As Int32
  Function Operator_Compare(OtherKey As String) As Int32
 ```

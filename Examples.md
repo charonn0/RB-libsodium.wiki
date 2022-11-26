@@ -30,7 +30,7 @@
 ## Putting it all together
 This example is a BinaryStream workalike class that encrypts or decrypts a single file with a password. The initialization vector for the cipher and the salt for the password-based key generator are randomly generated and stored alongside the encrypted stream in a Xojo VirtualVolume. [Download the source file here](https://github.com/charonn0/RB-libsodium/blob/master/Extras/PasswordProtectedFile.rbbas). See [farther down the page](https://github.com/charonn0/RB-libsodium/wiki/Examples#demonstration) for a demonstration of this class.
 
-```xojo
+```realbasic
 Public Class PasswordProtectedFile
 Implements Readable,Writeable
 
@@ -140,7 +140,7 @@ End Class
 ### Demonstration
 This example uses the `PasswordProtectedFile` class to encrypt a file:
 
-```xojo
+```realbasic
   Dim passwd As libsodium.Password = "seekrit"
   Dim src As FolderItem = GetOpenFolderItem("") ' the file to be protected
   Dim dst As FolderItem = GetSaveFolderItem("", src.Name + ".encrypted") ' the output file
@@ -155,7 +155,7 @@ This example uses the `PasswordProtectedFile` class to encrypt a file:
 
 This example uses the `PasswordProtectedFile` class to decrypt the file from the previous example:
 
-```xojo
+```realbasic
   Dim passwd As libsodium.Password = "seekrit"
   Dim src As FolderItem = GetOpenFolderItem("") ' the file to be decrypted
   Dim dst As FolderItem = GetSaveFolderItem("", Replace(src.Name,".encrypted", "")) ' the output file

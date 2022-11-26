@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).StrComp
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function StrComp(String1 As String, String2 As String) As Boolean
 ```
 

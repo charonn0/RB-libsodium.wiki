@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).Int32Value
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Int32Value(Offset As UInt64) As Int32
  Sub Int32Value(Offset As UInt64, Assigns NewInt32 As Int32)
 ```

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest).Type
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Type As libsodium.HashType
 ```
 

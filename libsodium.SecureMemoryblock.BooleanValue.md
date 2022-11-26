@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).BooleanValue
 
 ## Method Signatures
-```xojo
+```realbasic
  Function BooleanValue(Offset As UInt64) As Boolean
  Sub BooleanValue(Offset As UInt64, Assigns NewBool As Boolean)
 ```

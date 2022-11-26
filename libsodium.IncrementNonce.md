@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).IncrementNonce
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function IncrementNonce(Nonce As MemoryBlock) As MemoryBlock
 ```
 

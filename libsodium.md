@@ -1,7 +1,7 @@
 # libsodium
 
 ## Module declaration
-```xojo
+```realbasic
  Module libsodium
 ```
 

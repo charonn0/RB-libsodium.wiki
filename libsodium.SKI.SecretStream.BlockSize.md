@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).[SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream).BlockSize
 
 ## Property declaration
-```xojo
+```realbasic
  Dim BlockSize As Int32 = &hFFFF
 ```
 

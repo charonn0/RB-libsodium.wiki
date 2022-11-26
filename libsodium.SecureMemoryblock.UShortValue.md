@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).UShortValue
 
 ## Method Signatures
-```xojo
+```realbasic
  Function UShortValue(Offset As UInt64) As UShort
  Sub UShortValue(Offset As UInt64, Assigns NewUShort As UShort)
 ```

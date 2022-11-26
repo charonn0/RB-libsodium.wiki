@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).ByteValue
 
 ## Method Signatures
-```xojo
+```realbasic
  Function ByteValue(Offset As UInt64) As Byte
  Sub ByteValue(Offset As UInt64, Assigns NewByte As Byte)
 ```

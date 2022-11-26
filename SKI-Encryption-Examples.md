@@ -4,20 +4,20 @@ libsodium offers facilities to encrypt and decrypt data using a pre-shared secre
 These examples demonstrate how to encrypt and decrypt short messages that can fit into memory. Refer to the [SecretStream example](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream#example) for a demonstration of encryption and decryption of large streams or files. To generate a message authentication code for a large stream or file, use the [GenericHashDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.GenericHashDigest) class with a [SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey).
 
 ### Generate a new random key
-```xojo
+```realbasic
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate()
 ```
 
 ### Generate a new key from a password (PBKDF2)
 Use the same password, salt, and resource limits to generate the same key
-```xojo
+```realbasic
   Dim passwd As libsodium.Password = "seekritpassword"
   Dim key As New libsodium.SKI.SecretKey(passwd, passwd.RandomSalt, libsodium.ResourceLimits.Interactive)
 ```
 
 ### Encrypt data
-```xojo
+```realbasic
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate() ' random key for example
   Dim nonce As MemoryBlock = key.RandomNonce ' must be stored/sent with the message
@@ -25,7 +25,7 @@ Use the same password, salt, and resource limits to generate the same key
 ```
 
 ### Decrypt data
-```xojo
+```realbasic
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate() ' random key for example
   Dim EncryptedData As MemoryBlock ' the encrypted message, assume valid for example
@@ -34,7 +34,7 @@ Use the same password, salt, and resource limits to generate the same key
 ```
 
 ### Generate and validate a message authentication code
-```xojo
+```realbasic
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate() ' random key for example
   Dim msg As MemoryBlock = "Hello, world!"

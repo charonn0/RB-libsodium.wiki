@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).UInt64Value
 
 ## Method Signatures
-```xojo
+```realbasic
  Function UInt64Value(Offset As UInt64) As UInt64
  Sub UInt64Value(Offset As UInt64, Assigns NewUInt64 As UInt64)
 ```

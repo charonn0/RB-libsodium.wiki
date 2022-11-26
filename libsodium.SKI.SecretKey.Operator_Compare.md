@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).[SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey).Operator_Compare
 
 ## Method Signature
-```xojo
+```realbasic
 Function Operator_Compare(OtherKey As libsodium.SKI.SecretKey) As Int32
 ```
 

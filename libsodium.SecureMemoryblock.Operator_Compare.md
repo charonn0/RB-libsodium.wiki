@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).Operator_Compare
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Operator_Compare(OtherMB As libsodium.SecureMemoryBlock) As Int32
  Function Operator_Compare(OtherMB As String) As Int32
 ```

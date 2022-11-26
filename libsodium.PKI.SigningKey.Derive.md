@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[SigningKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningKey).Derive
 
 ## Method Signature
-```xojo
+```realbasic
   Shared Function Derive(PrivateKeyData As MemoryBlock) As libsodium.PKI.SigningKey
 ```
 

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI).[SecretKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretKey).Generate
 
 ## Method Signature
-```xojo
+```realbasic
  Shared Function Generate() As libsodium.SKI.SecretKey
 ```
 

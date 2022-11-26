@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).Argon2Verify
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Argon2Verify(InputData As MemoryBlock, HashValue As MemoryBlock) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[SecureMemoryblock](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SecureMemoryblock).PString
 
 ## Method Signatures
-```xojo
+```realbasic
  Function PString(Offset As UInt64) As PString
  Sub PString(Offset As UInt64, Assigns NewString As PString)
 ```
