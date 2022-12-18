@@ -1,7 +1,7 @@
 ## Remarks
 This class is a subclass of the [SecretStream](https://github.com/charonn0/RB-libsodium/wiki/libsodium.SKI.SecretStream) class that compresses or decompresses the encrypted data stream with GZip. This class uses the `zlib` module from the [RB-zlib project](https://github.com/charonn0/RB-zlib) to perform compression and decompression, so be sure to have imported it into your project before attempting to use this class. 
 
-[Download the source file for this class here](https://github.com/charonn0/RB-libsodium/blob/master/Extras/CompressedSecretStream.rbbas). See [farther down the page for a demonstration of this class](https://github.com/charonn0/RB-libsodium/wiki/Compressed-SecretStream-Example#demonstration).
+This class is included in the "Extras" folder of the source code repository ([source file](https://github.com/charonn0/RB-libsodium/blob/master/Extras/CompressedSecretStream.rbbas)). See [farther down the page for a demonstration of this class](https://github.com/charonn0/RB-libsodium/wiki/Compressed-SecretStream-Example#demonstration).
 
 ### Caution
 [Combining compression and encryption can potentially leak information](https://en.wikipedia.org/wiki/Oracle_attack) if an attacker can control the input. The `SecretStream` class already mitigates this attack vector by applying padding before encrypting, but for maximum security do not use compression if the input is untrusted.
