@@ -28,9 +28,9 @@ Use the same password, salt, and resource limits to generate the same key
 ```realbasic
   Dim key As libsodium.SKI.SecretKey
   key = key.Generate() ' random key for example
-  Dim EncryptedData As MemoryBlock ' the encrypted message, assume valid for example
+  Dim ciphertext As MemoryBlock ' the encrypted message, assume valid for example
   Dim nonce As MemoryBlock = TheNonce ' must be the same nonce used to encrypt
-  Dim cleartext As MemoryBlock = libsodium.SKI.DecryptData(EncryptedData, key, nonce)
+  Dim cleartext As MemoryBlock = libsodium.SKI.DecryptData(ciphertext, key, nonce)
 ```
 
 ### Generate and validate a message authentication code
