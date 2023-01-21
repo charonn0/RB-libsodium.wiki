@@ -2,16 +2,16 @@
 
 ## Method Signatures
 ```realbasic
- Protected Function DecryptData(CipherText As MemoryBlock, SenderPublicKey As libsodium.PKI.ForeignKey, RecipientPrivateKey As libsodium.PKI.EncryptionKey, Nonce As MemoryBlock) As MemoryBlock
+ Protected Function DecryptData(CipherText As MemoryBlock, SenderPublicKey As libsodium.PKI.PublicKey, RecipientPrivateKey As libsodium.PKI.EncryptionKey, Nonce As MemoryBlock) As MemoryBlock
  Protected Function DecryptData(CipherText As MemoryBlock, SharedKey As libsodium.PKI.SharedSecret, Nonce As MemoryBlock) As MemoryBlock
 ```
 
 ## Parameters
-#### `DecryptData(MemoryBlock, libsodium.PKI.ForeignKey, libsodium.PKI.EncryptionKey, MemoryBlock) As MemoryBlock`
+#### `DecryptData(MemoryBlock, libsodium.PKI.PublicKey, libsodium.PKI.EncryptionKey, MemoryBlock) As MemoryBlock`
 |Name|Type|Comment|
 |----|----|-------|
 |CipherText|MemoryBlock|The data to be decrypted.|
-|SenderPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the sender's key pair.|
+|SenderPublicKey|[PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey)|The public half of the sender's key pair.|
 |RecipientPrivateKey|[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)|The recipient's key pair.|
 |Nonce|MemoryBlock|The random nonce used to encrypt the `CipherText`.|
 

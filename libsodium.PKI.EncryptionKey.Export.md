@@ -29,4 +29,4 @@ Returns `True` if the operation succeeded.
 ## Remarks
 This method exports the `EncryptionKey` in a format that is understood by [EncryptionKey.Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Import). Pass a [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) to encrypt the key before exporting.
 
-The exported key includes only the private half of the key pair. To export only the public half (i.e. share it publicly) create an instance of [ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey) from your `EncryptionKey`, and [export the ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Export).
+The exported key includes only the private half of the key pair. To export only the public half (i.e. share it publicly) create an instance of [PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey) from your `EncryptionKey`, and [export the PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey.Export).

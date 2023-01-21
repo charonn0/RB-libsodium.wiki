@@ -1,4 +1,4 @@
-# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey).Export
+# [libsodium](https://github.com/charonn0/RB-libsodium/wiki/libsodium).[PKI](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI).[PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey).Export
 
 ## Method Signatures
 ```realbasic
@@ -22,4 +22,4 @@
 |Passwd|[Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password)|Optional. The password with which to encrypt the key before exporting.|
 
 ## Remarks
-Exports the `ForeignKey` in a format that is understood by [ForeignKey.Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey.Import).
+Exports the `PublicKey` in a format that is understood by [PublicKey.Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey.Import).

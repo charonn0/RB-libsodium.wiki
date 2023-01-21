@@ -18,7 +18,7 @@ Operations in this module employ the following cryptographic primitives:
 
 ## Classes
 * [EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)
-* [ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)
+* [PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey)
 * [KeyPair](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.KeyPair)
 * [SharedSecret](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SharedSecret)
 * [SigningDigest](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.SigningDigest)

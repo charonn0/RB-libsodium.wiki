@@ -2,13 +2,13 @@
 
 ## Method Signatures
 ```realbasic
- Sub Constructor(RecipientPublicKey As libsodium.PKI.ForeignKey, SenderPrivateKey As libsodium.PKI.EncryptionKey)
+ Sub Constructor(RecipientPublicKey As libsodium.PKI.PublicKey, SenderPrivateKey As libsodium.PKI.EncryptionKey)
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|RecipientPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the recipient's key pair.|
+|RecipientPublicKey|[PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey)|The public half of the recipient's key pair.|
 |SenderPrivateKey|[EncryptionKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey)|The sender's key pair.|
 
 ## Remarks

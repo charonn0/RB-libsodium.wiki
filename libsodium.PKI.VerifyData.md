@@ -2,32 +2,32 @@
 
 ## Method Signatures
 ```realbasic
- Protected Function VerifyData(SignedMessage As MemoryBlock, SignerPublicKey As libsodium.PKI.ForeignKey) As MemoryBlock
- Protected Function VerifyData(SignedMessage As MemoryBlock, SignerPublicKey As libsodium.PKI.ForeignKey, DetachedSignature As MemoryBlock) As Boolean
- Protected Function VerifyData(SignedMessage As Readable, SignerPublicKey As libsodium.PKI.ForeignKey, Signature As MemoryBlock) As Boolean
- Protected Function VerifyData(Algorithm As libsodium.HashType, SignedMessage As Readable, SignerPublicKey As libsodium.PKI.ForeignKey, Signature As MemoryBlock) As Boolean
+ Protected Function VerifyData(SignedMessage As MemoryBlock, SignerPublicKey As libsodium.PKI.PublicKey) As MemoryBlock
+ Protected Function VerifyData(SignedMessage As MemoryBlock, SignerPublicKey As libsodium.PKI.PublicKey, DetachedSignature As MemoryBlock) As Boolean
+ Protected Function VerifyData(SignedMessage As Readable, SignerPublicKey As libsodium.PKI.PublicKey, Signature As MemoryBlock) As Boolean
+ Protected Function VerifyData(Algorithm As libsodium.HashType, SignedMessage As Readable, SignerPublicKey As libsodium.PKI.PublicKey, Signature As MemoryBlock) As Boolean
 ```
 
 ## Parameters
-#### `VerifyData(MemoryBlock, ForeignKey) As MemoryBlock`
+#### `VerifyData(MemoryBlock, PublicKey) As MemoryBlock`
 |Name|Type|Comment|
 |----|----|-------|
 |SignedMessage|MemoryBlock|The data, with attached signature, to be verified.|
-|SignerPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the signer's key pair.|
+|SignerPublicKey|[PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey)|The public half of the signer's key pair.|
 
-#### `VerifyData(MemoryBlock, ForeignKey, MemoryBlock) As Boolean`
+#### `VerifyData(MemoryBlock, PublicKey, MemoryBlock) As Boolean`
 |Name|Type|Comment|
 |----|----|-------|
 |SignedMessage|MemoryBlock|The data to be verified.|
-|SignerPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the signer's key pair.|
+|SignerPublicKey|[PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey)|The public half of the signer's key pair.|
 |DetachedSignature|MemoryBlock|The detached signature.|
 
-#### `VerifyData(Algorithm As libsodium.HashType, Readable, libsodium.PKI.ForeignKey, Signature As MemoryBlock) As Boolean`
+#### `VerifyData(Algorithm As libsodium.HashType, Readable, libsodium.PKI.PublicKey, Signature As MemoryBlock) As Boolean`
 |Name|Type|Comment|
 |----|----|-------|
 |Algorithm|[HashType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.HashType)|Optional. If specified, the type of generic hash to use.|
 |SignedMessage|Readable|The data to be verified.|
-|SignerPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the signer's key pair.|
+|SignerPublicKey|[PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey)|The public half of the signer's key pair.|
 |Signature|MemoryBlock|The signature to be verified.|
 
 ## Return value

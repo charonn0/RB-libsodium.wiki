@@ -4,7 +4,7 @@
 ```realbasic
  Sub Constructor(NewStreamType As libsodium.StreamType = libsodium.StreamType.XSalsa20)
  Sub Constructor(FromPassword As libsodium.Password, Optional Salt As MemoryBlock, Limits As libsodium.ResourceLimits = libsodium.ResourceLimits.Interactive, HashAlgorithm As Int32 = libsodium.Password.ALG_ARGON2, NewStreamType As libsodium.StreamType = libsodium.StreamType.XSalsa20)
- Sub Constructor(KeyData As libsodium.PKI.ForeignKey, NewStreamType As libsodium.StreamType = libsodium.StreamType.XSalsa20)
+ Sub Constructor(KeyData As libsodium.PKI.PublicKey, NewStreamType As libsodium.StreamType = libsodium.StreamType.XSalsa20)
 ```
 
 ## Parameters
@@ -22,10 +22,10 @@
 |HashAlgorithm|Int32|Optional. The key derivation algorithm to use (ALG_ARGON2 or ALG_SCRYPT).|
 |NewStreamType|[StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StreamType)|Optional. The cipher to use. If not specified then `XSalsa20` is used.|
 
-#### `Constructor(libsodium.PKI.ForeignKey, libsodium.StreamType)`
+#### `Constructor(libsodium.PKI.PublicKey, libsodium.StreamType)`
 |Name|Type|Comment|
 |----|----|-------|
-|KeyData|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of an encryption or signing key pair to use as the key.|
+|KeyData|[PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey)|The public half of an encryption or signing key pair to use as the key.|
 |NewStreamType|[StreamType](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StreamType)|Optional. The cipher to use. If not specified then `XSalsa20` is used.|
 
 ## Remarks

@@ -2,14 +2,14 @@
 
 ## Method Signature
 ```realbasic
- Protected Function SealData(ClearText As MemoryBlock, RecipientPublicKey As libsodium.PKI.ForeignKey, Exportable As Boolean = False) As MemoryBlock
+ Protected Function SealData(ClearText As MemoryBlock, RecipientPublicKey As libsodium.PKI.PublicKey, Exportable As Boolean = False) As MemoryBlock
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |ClearText|MemoryBlock|The data to be encrypted.|
-|RecipientPublicKey|[ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey)|The public half of the recipient's encryption key pair.|
+|RecipientPublicKey|[PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey)|The public half of the recipient's encryption key pair.|
 |Exportable|Boolean|Optional. If `True` then the return value is encoded in a text-based export format; otherwise the raw binary data is returned.|
 
 

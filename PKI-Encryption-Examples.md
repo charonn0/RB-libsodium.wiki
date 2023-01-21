@@ -27,7 +27,7 @@ Use the same password, salt, and resource limits to generate the same key
 ```realbasic
   Dim mykey As libsodium.PKI.EncryptionKey
   mykey = mykey.Generate() ' random key for example
-  Dim theirkey As New libsodium.PKI.ForeignKey(mykey.Generate) ' the recipient's public key, random for example
+  Dim theirkey As New libsodium.PKI.PublicKey(mykey.Generate) ' the recipient's public key, random for example
   Dim nonce As MemoryBlock = mykey.RandomNonce ' must be stored/sent with the message
 
   Dim crypttext As MemoryBlock = libsodium.PKI.EncryptData("Hello, world!", theirkey, mykey, nonce)
@@ -37,7 +37,7 @@ Use the same password, salt, and resource limits to generate the same key
 ```realbasic
   Dim mykey As libsodium.PKI.EncryptionKey
   mykey = mykey.Generate() ' random key for example
-  Dim theirkey As New libsodium.PKI.ForeignKey(mykey.Generate) ' the sender's public key, random for example
+  Dim theirkey As New libsodium.PKI.PublicKey(mykey.Generate) ' the sender's public key, random for example
   Dim nonce As MemoryBlock = TheNonce ' must be the same nonce used to encrypt
   Dim EncryptedData As MemoryBlock ' the encrypted message, assume valid for example
   Dim cleartext As MemoryBlock = libsodium.PKI.DecryptData(EncryptedData, theirkey, mykey, nonce)
@@ -47,6 +47,6 @@ Use the same password, salt, and resource limits to generate the same key
 ```realbasic
   Dim mykey As libsodium.PKI.EncryptionKey
   mykey = mykey.Generate() ' random key for example
-  Dim theirkey As New libsodium.PKI.ForeignKey(mykey.Generate) ' the sender's public key, random for example
+  Dim theirkey As New libsodium.PKI.PublicKey(mykey.Generate) ' the sender's public key, random for example
   Dim sharedkey As New libsodium.PKI.SharedSecret(theirkey, mykey)
 ```

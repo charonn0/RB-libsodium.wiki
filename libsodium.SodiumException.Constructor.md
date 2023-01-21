@@ -42,4 +42,4 @@ libsodium does not report error codes(!) These codes are defined by the binding:
 |`ERR_UNAVAILABLE`|`-3`|libsodium is not installed.|
 |`ERR_UNSUITABLE`|`-29`|The specified algorithm is not suitable for the requested operation.|
 |`ERR_WRITE_DENIED`|`-8`|The specified memory range is secured and can not be modified.|
-|`ERR_WRONG_HALF`|`-21`|The ForeignKey class may not be used with the secret half of keypairs.|
+|`ERR_WRONG_HALF`|`-21`|The PublicKey class may not be used with the secret half of keypairs.|

@@ -10,7 +10,7 @@ This class contains a curve25519 key pair for use with authenticated public key 
 
 To generate a brand new key pair use the [Generate](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Generate) shared method, optionally passing in some seed data. To derive a key pair from a [Password](https://github.com/charonn0/RB-libsodium/wiki/libsodium.Password) use the [Constructor(Password)](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Constructor) method.
 
-To import and export the **secret** half of an encryption key use the [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Import) and [Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Export) methods; use the [ForeignKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.ForeignKey) class to import or export the public half.
+To import and export the **secret** half of an encryption key use the [Import](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Import) and [Export](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Export) methods; use the [PublicKey](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.PublicKey) class to import or export the public half.
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libsodium/wiki/libsodium.PKI.EncryptionKey.Constructor)

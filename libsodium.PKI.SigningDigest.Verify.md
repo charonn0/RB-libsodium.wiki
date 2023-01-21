@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```realbasic
- Function Verify(SenderKey As libsodium.PKI.ForeignKey, Signature As MemoryBlock) As Boolean
+ Function Verify(SenderKey As libsodium.PKI.PublicKey, Signature As MemoryBlock) As Boolean
 ```
 
 ## Remarks
