@@ -2,7 +2,7 @@
 
 ## Module declaration
 ```realbasic
- Module libsodium
+ Protected Module libsodium
 ```
 
 ## Remarks
