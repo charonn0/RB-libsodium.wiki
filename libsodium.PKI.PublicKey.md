@@ -6,9 +6,7 @@
 ```
 
 ## Remarks
-This class contains the public half of a PKI signature or encryption key pair. It has no relationship to the concept of the same name in database management systems.
-
-You use this class to import other users' public keys, and to export the public halves of your keys.
+This class contains the public half of a PKI signature or encryption key pair. You use this class to import other users' public keys, and to export the public halves of your keys.
 
 ## Example
 This example exports the public half of an EncryptionKey:
