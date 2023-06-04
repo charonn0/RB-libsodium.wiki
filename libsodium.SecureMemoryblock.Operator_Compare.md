@@ -24,4 +24,4 @@ This method returns `0` if `OtherMB` and `Self` are identical.
 ## Remarks
 This method overloads the comparison operator (`=`) allowing direct comparisons between instances of `SecureMemoryBlock` or instances of `SecureMemoryBlock` and Strings. 
 
-The comparison operation itself is a [constant-time binary comparison](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StrComp) of password strings.
+The comparison operation itself is a [constant-time binary comparison](https://github.com/charonn0/RB-libsodium/wiki/libsodium.StrComp).
