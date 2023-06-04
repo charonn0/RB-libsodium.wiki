@@ -2,21 +2,21 @@
 
 ## Method Signatures
 ```realbasic
- Function UShortValue(Offset As UInt64) As UShort
- Sub UShortValue(Offset As UInt64, Assigns NewUShort As UShort)
+ Function UShortValue(Offset As UInt64) As UInt16
+ Sub UShortValue(Offset As UInt64, Assigns NewInt As UInt16)
 ```
 
 ## Parameters
-#### `UShortValue(UInt64) As UShort`
+#### `UShortValue(UInt64) As UInt16`
 |Name|Type|Comment|
 |----|----|-------|
-|Offset|UInt64|The offset, in bytes, to read a UShort at.|
+|Offset|UInt64|The offset, in bytes, to read a UInt16 at.|
 
-#### `UShortValue(UInt64, Assigns UShort)`
+#### `UShortValue(UInt64, Assigns UInt16)`
 |Name|Type|Comment|
 |----|----|-------|
-|Offset|UInt64|The offset, in bytes, to write a UShort at.|
-|NewUShort|Color|The UShort to write.|
+|Offset|UInt64|The offset, in bytes, to write a UInt16 at.|
+|NewInt|UInt16|The UInt16 to write.|
 
 
 ## Remarks
