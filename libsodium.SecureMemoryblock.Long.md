@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|ULong|The offset, in bytes, to write a Long at.|
-|NewLong|Color|The Long to write.|
+|NewLong|Long|The Long to write.|
 
 
 ## Remarks
