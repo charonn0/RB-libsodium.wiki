@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Single at.|
-|NewSingle|Color|The Single to write.|
+|NewSingle|Single|The Single to write.|
 
 
 ## Remarks
