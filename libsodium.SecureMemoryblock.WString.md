@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a WString at.|
-|NewString|Color|The WString to write.|
+|NewString|WString|The WString to write.|
 
 
 ## Remarks
