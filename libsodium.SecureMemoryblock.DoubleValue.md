@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Double at.|
-|NewDouble|Color|The Double to write.|
+|NewDouble|Double|The Double to write.|
 
 
 ## Remarks
