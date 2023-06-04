@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a PString at.|
-|NewString|Color|The PString to write.|
+|NewString|PString|The PString to write.|
 
 
 ## Remarks
