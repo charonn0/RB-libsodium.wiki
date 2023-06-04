@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Int32 at.|
-|NewInt32|Color|The Int32 to write.|
+|NewInt32|Int32|The Int32 to write.|
 
 
 ## Remarks
