@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Int16 at.|
-|NewInt16|Color|The Int16 to write.|
+|NewInt16|Int16|The Int16 to write.|
 
 
 ## Remarks
