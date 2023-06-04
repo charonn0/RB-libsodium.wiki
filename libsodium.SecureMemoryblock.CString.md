@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a CString at.|
-|NewString|Color|The CString to write.|
+|NewString|CString|The CString to write.|
 
 
 ## Remarks
