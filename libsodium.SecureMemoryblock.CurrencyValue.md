@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Currency at.|
-|NewCurrency|Color|The Currency to write.|
+|NewCurrency|Currency|The Currency value to write.|
 
 
 ## Remarks
