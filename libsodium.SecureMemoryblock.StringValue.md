@@ -18,7 +18,7 @@
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a string at.|
 |Length|UInt64|The length, in bytes, to write at `Offset`.|
-|NewMemoryBlock|Color|The string to write.|
+|NewMemoryBlock|MemoryBlock|The string to write.|
 
 
 ## Remarks
