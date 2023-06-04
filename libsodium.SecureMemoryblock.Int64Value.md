@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a Int64 at.|
-|NewInt64|Color|The Int64 to write.|
+|NewInt64|Int64|The Int64 to write.|
 
 
 ## Remarks
