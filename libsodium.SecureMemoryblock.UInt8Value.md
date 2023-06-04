@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a UInt8 at.|
-|NewUInt8|Color|The UInt8 to write.|
+|NewUInt8|UInt8|The UInt8 to write.|
 
 
 ## Remarks
