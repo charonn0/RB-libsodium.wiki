@@ -16,7 +16,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|UInt64|The offset, in bytes, to write a byte value at.|
-|NewBool|Boolean|The byte value to write.|
+|NewByte|Byte|The byte value to write.|
 
 
 ## Remarks
