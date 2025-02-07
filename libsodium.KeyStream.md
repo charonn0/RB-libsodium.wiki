@@ -11,7 +11,7 @@ A key stream is a cryptographic primitive, not a complete tool. For general purp
 
 ***
 
-This class provides a key stream: a pseudorandom stream of bytes generated from a key and a nonce. The key stream, viewed as a function of the nonce for a uniform random key, is designed to meet the standard notion of unpredictability ("PRF"). For a formal definition see, e.g., Section 2.3 of Bellare, Kilian, and Rogaway, _"The security of the cipher block chaining message authentication code,"_ Journal of Computer and System Sciences 61 (2000), 362–399; http://www-cse.ucsd.edu/~mihir/papers/cbc.html.
+This class provides a key stream: a pseudorandom stream of bytes generated from a key and a nonce. The key stream, viewed as a function of the nonce for a uniform random key, is designed to meet the standard notion of unpredictability ("PRF"). For a formal definition see, e.g., Section 2.3 of Bellare, Kilian, and Rogaway, _"[The security of the cipher block chaining message authentication code](https://web.archive.org/web/20160304033206/https://cseweb.ucsd.edu//~mihir/papers/cbc.html),"_ Journal of Computer and System Sciences 61 (2000), 362–399.
 
 This means that an attacker cannot distinguish this function from a uniform random function. Consequently, if a series of messages is encrypted by the [Process](https://github.com/charonn0/RB-libsodium/wiki/libsodium.KeyStream.Process) method with a different nonce for each message, the ciphertexts are indistinguishable from uniform random strings of the same length.
 
