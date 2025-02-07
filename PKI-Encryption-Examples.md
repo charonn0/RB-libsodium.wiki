@@ -23,6 +23,34 @@ Use the same password, salt, and resource limits to generate the same key
   Dim key As New libsodium.PKI.EncryptionKey(passwd, passwd.RandomSalt, libsodium.ResourceLimits.Interactive)
 ```
 
+### Export a private encryption key
+```realbasic
+  Dim key As libsodium.PKI.EncryptionKey
+  key = key.Generate() ' random key for example
+  Dim publickey As New libsodium.PKI.PublicKey(key)
+  Dim exportedkey As MemoryBlock = publickey.Export()
+```
+
+### Import a private encryption key
+```realbasic
+  Dim importedkey As libsodium.PKI.EncryptionKey
+  importedkey = libsodium.PKI.EncryptionKey.Import(exportedkey)
+```
+
+### Export a public encryption key
+```realbasic
+  Dim key As libsodium.PKI.EncryptionKey
+  key = key.Generate() ' random key for example
+  Dim publickey As New libsodium.PKI.PublicKey(key)
+  Dim exportedkey As MemoryBlock = publickey.Export()
+```
+
+### Import a public encryption key
+```realbasic
+  Dim publickey As libsodium.PKI.PublicKey
+  publickey = libsodium.PKI.PublicKey.Import(exportedkey)
+```
+
 ### Encrypt data
 ```realbasic
   Dim mykey As libsodium.PKI.EncryptionKey
