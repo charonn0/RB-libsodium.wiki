@@ -10,27 +10,27 @@ This class is included in the "Extras" folder of the source code repository ([so
 Class CompressedSecretStream
 Inherits libsodium.SKI.SecretStream
 
-    Private Property mCompressor As zlib.Deflater
+    Private Property mCompressor As zlib.Compressor
 
-    Private Property mDecompressor As zlib.Inflater
+    Private Property mDecompressor As zlib.Decompressor
 
     Sub Close()
         If mCompressor <> Nil Then
-            Dim data As String = mCompressor.Deflate("", zlib.Z_FINISH)
+            Dim data As String = mCompressor.Process("", zlib.Z_FINISH)
             mWriteBuffer = mWriteBuffer + data
         End If
         Super.Close()
     End Sub
 
     Protected Sub Constructor(InputStream As Readable, Key As MemoryBlock, Header As MemoryBlock)
-        mDecompressor = New zlib.Inflater(zlib.GZIP_ENCODING)
+        mDecompressor = New zlib.Decompressor(zlib.GZIP_ENCODING)
         // Calling the overridden superclass constructor.
         // Constructor(InputStream As Readable, Key As MemoryBlock, Header As MemoryBlock) -- From SecretStream
         Super.Constructor(InputStream, Key, Header)      
     End Sub
 
     Protected Sub Constructor(OutputStream As Writeable, Key As MemoryBlock)
-        mCompressor = New zlib.Deflater(zlib.Z_DEFAULT_COMPRESSION, zlib.Z_DEFAULT_STRATEGY, zlib.GZIP_ENCODING)
+        mCompressor = New zlib.Compressor(zlib.Z_DEFAULT_COMPRESSION, zlib.Z_DEFAULT_STRATEGY, zlib.GZIP_ENCODING)
         // Calling the overridden superclass constructor.
         // Constructor(OutputStream As Writeable, Key As MemoryBlock) -- From SecretStream
         Super.Constructor(OutputStream, Key)    
@@ -59,12 +59,12 @@ Inherits libsodium.SKI.SecretStream
 
     Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
         Dim data As String = Super.Read(Count, encoding)
-        If mDecompressor <> Nil Then data = mDecompressor.Inflate(data)
+        If mDecompressor <> Nil Then data = mDecompressor.Process(data)
         Return DefineEncoding(data, encoding)
     End Function
 
     Sub Write(text As String)
-        If mCompressor <> Nil Then text = mCompressor.Deflate(text, zlib.Z_NO_FLUSH)
+        If mCompressor <> Nil Then text = mCompressor.Process(text, zlib.Z_NO_FLUSH)
         Super.Write(text)
     End Sub
 
